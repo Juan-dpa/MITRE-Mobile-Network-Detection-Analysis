@@ -1,0 +1,20 @@
+{
+  "fecha": "2026-11-28",
+  "snort": "2.9.20 GRE (Build 82), Linux x86_64",
+  "suricata": "8.0.8 RELEASE",
+  "origen_sha256": "037C6F38A9A16E7D5562157E5EE5D752ECD0B209AC2B05B0E0D9960BE8FCED7B",
+  "traduccion_sha256": "DDE3B59D9B9F40BA7A85D43241083FA2DC0BD48D07142254A96D130CFEEA94BF",
+  "reglas_origen": 994,
+  "reglas_snort": 1923,
+  "snort_t": {"cargadas": 1923, "fallidas": 0},
+  "configuracion_prueba": "Los recuentos masivos de Snort se repitieron con la configuración completa adaptada, incluidos sus preprocesadores: 994 UDP positivos, 929 DNS TCP positivos y cero alertas en ambos conjuntos de subdominios negativos.",
+  "pcaps_sinteticos": {
+    "udp_positivos": {"esperados": 994, "snort": 994, "suricata": 994},
+    "udp_subdominios_negativos": {"probados": 928, "snort": 0, "suricata": 0},
+    "tcp_dominios_positivos": {"esperados": 929, "snort": 929, "suricata": 929},
+    "tcp_subdominios_negativos": {"probados": 928, "snort": 0, "suricata": 0}
+  },
+  "pcaps_reales_ataque": {"procesados": 33, "snort_alertas": 0, "suricata_alertas": 0, "fallos": 0, "alcance": "Snort se ejecutó como usuario normal con configuración mínima; Suricata con configuración local. Sirve para probar lectura y ausencia observada, no como comparación final con configuración común."},
+  "ejecutor": "Pruebas con un PCAP positivo y otro benigno en ambos motores; SID TCP 13600001 normalizado a 3600001 en Snort.",
+  "limites": "Las pruebas no cubren consultas DNS fuera del puerto 53, nombres comprimidos, múltiples preguntas DNS ni toda la variabilidad de capturas reales. Los 33 ataques Mobile actuales no contienen indicadores Echap detectados por ninguno de los dos motores."
+}

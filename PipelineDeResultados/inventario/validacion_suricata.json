@@ -1,0 +1,14 @@
+{
+  "fecha": "2026-11-29",
+  "motor": "Suricata 8.0.8 RELEASE (Windows para Echap/ET Open/Talos base; Linux aislado para Talos CD)",
+  "comando": "suricata -T --init-errors-fatal -c suricata.yaml -S <ruleset>",
+  "redes": "HOME_NET y EXTERNAL_NET compartidos con Snort mediante redes_mobile.py; cuatro rulesets base/CD disponibles repetidos con esa configuración.",
+  "rulesets": {
+    "echap": {"candidatas": 994, "cargadas": 994, "fallidas": 0},
+    "talos": {"candidatas_texto": 10764, "excluidas": 45, "cargadas": 10719, "fallidas": 0, "avisos": "Seis flowbits consultados sin regla que los establezca; revisar impacto de reglas SO/preprocesador excluidas."},
+    "talos_cd": {"candidatas_texto": 49414, "excluidas": 542, "cargadas": 48872, "fallidas": 0, "sha256_reglas_compatibles": "949A2881A672D84297DA22851F307097586265B64CDFFCB49C0CA9BE30AD70BC", "exclusiones": "inventario/talos_suricata_cd_exclusiones.json", "avisos": "11 flowbits consultados sin regla que los establezca; 28 avisos detect-replace en modo IDS; una dirección de una regla deshabilitada. Repetir -T en la VM final."},
+    "etopen": {"candidatas": 51835, "excluidas": 9, "cargadas": 51826, "fallidas": 0},
+    "etopen_cd": {"candidatas": 68020, "excluidas": 9, "cargadas": 68011, "fallidas": 0}
+  },
+  "nota": "Todos los rulesets cargaron localmente con -T tras las exclusiones indicadas. Talos CD se generó y comprobó en WSL/Linux porque Windows bloqueó su fichero de texto. Repetir con configuración, versión y archivos finales de la VM."
+}
