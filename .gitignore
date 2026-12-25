@@ -63,8 +63,17 @@ Muestras/
 !/PipelineDeResultados/rulesets/suricata/etopen/.gitkeep
 /PipelineDeResultados/rulesets/suricata/echap/*
 !/PipelineDeResultados/rulesets/suricata/echap/.gitkeep
-/PipelineDeResultados/resultados/*
+/PipelineDeResultados/resultados/**
 !/PipelineDeResultados/resultados/.gitkeep
+# CSV intermedios de las corridas: evidencia pequeña y revisable en Git normal.
+# Se reabren solo los directorios; el resto de ficheros sigue excluido.
+!/PipelineDeResultados/resultados/**/
+!/PipelineDeResultados/resultados/**/intermedios/**/*.csv
+!/PipelineDeResultados/resultados/**/README.md
 /PipelineDeResultados/validacion/*
 !/PipelineDeResultados/validacion/.gitkeep
 /PipelineDeResultados/tmp/
+/PipelineDeResultados/config/ejecucion_wsl.local.json
+
+# Copias temporales de validación del libro Mobile
+/tmp/

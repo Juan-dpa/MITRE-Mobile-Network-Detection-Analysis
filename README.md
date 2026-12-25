@@ -23,5 +23,6 @@ El estudio se puede descomponer en las siguientes fases:
 - [PCAPs](PCAPs/): capturas organizadas por laboratorios Python, Android, SS7, phishing y tráfico benigno.
 - [Excel](Excel/): tablas de trabajo para clasificar las técnicas y recoger los resultados de la comparación.
 - [JSON-MITRE](JSON-MITRE/): datos de MITRE ATT&CK Mobile utilizados como referencia.
+- [Plan de revisión del tutor](PLAN_REVISION_TUTOR_MOBILE.md): prioridades, hallazgos contrastados y criterios para corregir y publicar el estudio.
 
 Por su tamaño, los datasets de tráfico benigno quedan fuera de Git. Su procedencia se conserva en [PCAPs/Benigno/Fuente.md](PCAPs/Benigno/Fuente.md).
