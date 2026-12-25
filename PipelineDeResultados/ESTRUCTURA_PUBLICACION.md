@@ -12,6 +12,8 @@ La referencia para este mapa es `Estructura_del_repositorio.docx`, facilitado po
 | `04-scripts` | `codigo/mobile/` | Ejecución, generación de reglas, agregación, validación e integración histórica del Excel. |
 | Suricata, ausente en la referencia ICS | `rulesets/suricata/`, `config/historica/<corrida>/suricata_mobile.yaml`, `resultados/<corrida>/resultados/suricata/` | Mismas funciones y separación que Snort. |
 
+Las pruebas preliminares y de carga `-T` se entregan aparte en `validacion/evidencia_validacion_2026.tar.gz`; no forman parte de los recuentos de la matriz principal.
+
 ## Obtención y verificación
 
 Tras clonar, ejecutar `git lfs pull` para obtener los ficheros grandes. El índice `inventario/artefactos_publicacion.csv` contiene ruta, bytes y SHA-256. `inventario/rulesets.json` registra URLs y hashes de los paquetes fuente. El usuario con acceso legítimo a Talos Registered debe descargar el paquete exacto y verificar su huella antes de generar sus variantes locales con los scripts de `codigo/mobile/`. Nunca se necesita incluir el Oinkcode en el repositorio.

@@ -46,6 +46,9 @@ def main() -> None:
     artifacts[PIPELINE / "resultados" / "matriz-20261206T134649Z" / "matriz-original.tar.gz"] = (
         "lfs", "Evidencia original",
     )
+    artifacts[PIPELINE / "validacion" / "evidencia_validacion_2026.tar.gz"] = (
+        "git", "Pruebas previas",
+    )
     artifacts[ROOT / "Excel" / "Tablas 2, 3, 4, 5 MOBILE (con FG-PA).xlsx"] = (
         "git", "Libro histórico",
     )
