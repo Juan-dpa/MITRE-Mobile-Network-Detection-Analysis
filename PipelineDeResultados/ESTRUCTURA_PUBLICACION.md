@@ -1,0 +1,21 @@
+# Estructura de publicación Mobile
+
+La referencia para este mapa es `Estructura_del_repositorio.docx`, facilitado por el tutor. La web `https://ait18.us.es/enterprise/` no estaba accesible durante esta revisión. Se conservan las rutas del pipeline Mobile para no romper el ejecutor, el inventario ni el Excel. Los nombres de PCAP permanecen estables en inventario, logs y CSV; las 36 filas académicas del Excel se relacionan con 33 PCAP únicos mediante `inventario/mapa_ataques_tecnicas.csv`.
+
+| Función de la estructura de referencia | Ruta Mobile publicada | Estado |
+| --- | --- | --- |
+| `01-traffic/attacks`, `01-traffic/clear` | `../PCAPs/`, `inventario/pcaps.csv`, `inventario/mapa_ataques_tecnicas.csv` | PCAP preparados e inventario; el marcado manual de flujos sigue pendiente. No se renombran las capturas para simular que existe. |
+| `01-logs/attacks`, `01-logs/clear` | `resultados/matriz-20261206T134649Z/matriz-original.tar.gz`, dentro de `resultados/<motor>/logs/` y `ejecuciones/` | Evidencia histórica íntegra en Git LFS: logs, estados y manifiestos de Snort y Suricata, segregados por motor. FG/PA aún no ejecutados. |
+| `02-alerts/IDs`, `02-alerts/number` | `resultados/matriz-20261206T134649Z/resultados/<motor>/intermedios/` | 76 CSV de firmas, alertas por PCAP y resúmenes. Los CSV históricos de SID no incorporan GID. |
+| `03-pruning` | Código de optimización en `codigo/mobile/` | La poda Mobile requiere corregir los hallazgos del plan y una corrida nueva; no se publican tablas de poda como si estuvieran validadas. |
+| `03-snort/config`, `03-snort/rules` | `config/`, `config/historica/<corrida>/`, `rulesets/snort/` | Configuraciones exactas e históricas; ET Open y Echap publicados. Talos Registered se identifica por versión y SHA-256, pero el paquete y sus derivados no se redistribuyen públicamente. |
+| `04-scripts` | `codigo/mobile/` | Ejecución, generación de reglas, agregación, validación e integración histórica del Excel. |
+| Suricata, ausente en la referencia ICS | `rulesets/suricata/`, `config/historica/<corrida>/suricata_mobile.yaml`, `resultados/<corrida>/resultados/suricata/` | Mismas funciones y separación que Snort. |
+
+## Obtención y verificación
+
+Tras clonar, ejecutar `git lfs pull` para obtener los ficheros grandes. El índice `inventario/artefactos_publicacion.csv` contiene ruta, bytes y SHA-256. `inventario/rulesets.json` registra URLs y hashes de los paquetes fuente. El usuario con acceso legítimo a Talos Registered debe descargar el paquete exacto y verificar su huella antes de generar sus variantes locales con los scripts de `codigo/mobile/`. Nunca se necesita incluir el Oinkcode en el repositorio.
+
+Las configuraciones de `config/historica/<corrida>/` son una fotografía de la corrida y contienen las rutas de aquella instalación WSL; sus hashes se comparan con los manifiestos de ejecución. Para repetirla en otra máquina se adaptan esas rutas y se vuelve a registrar el nuevo hash, sin sobrescribir la fotografía. `config/ejecucion_wsl.local.json` contiene rutas de máquina y permanece ignorado. La nueva configuración no puede reclamar identidad binaria con la corrida histórica si cambian Snort, Suricata, reglas o dependencias.
+
+El libro Excel está en `../Excel/`, fuera de las entradas del replay. La versión publicada es histórica y sigue sometida a las correcciones metodológicas de `../PLAN_REVISION_TUTOR_MOBILE.md`.

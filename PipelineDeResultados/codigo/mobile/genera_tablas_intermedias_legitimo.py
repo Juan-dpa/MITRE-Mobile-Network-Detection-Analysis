@@ -1,10 +1,12 @@
 import os
 import re
+import argparse
+from pathlib import Path
 import openpyxl
 from openpyxl.styles import Font, Alignment, PatternFill, Border, Side
 from openpyxl.utils import get_column_letter
 from collections import defaultdict
-from parametros_mobile import cargar_totales, carpeta_logs_snort
+from parametros_mobile import cargar_totales, carpeta_logs, validar_logs_completos
 
 # --- CONSTANTES GLOBALES ---
 TOTAL_LEG_FLOWS = cargar_totales()[1]
@@ -124,7 +126,13 @@ def format_percentage(value):
 
 
 def main():
-    os.chdir(carpeta_logs_snort())
+    parser = argparse.ArgumentParser(description="Métricas benignas Mobile por prioridad")
+    parser.add_argument("--motor", choices=["snort", "suricata"], required=True)
+    parser.add_argument("--logs", type=Path, help="Salida WSL: resultados/<motor>/logs")
+    args = parser.parse_args()
+    logs = args.logs or carpeta_logs(args.motor)
+    validar_logs_completos(logs)
+    os.chdir(logs)
     print("=== TFG: GENERADOR DE TABLAS BASE DE LEGÍTIMO (SIN PRUNING) ===\n")
 
     print("[*] Escaneando Logs RAW de Snort (RS1-RS9)...")
@@ -250,6 +258,11 @@ def main():
         # ==========================================
         fw_col_start = 11
         for i, engine in enumerate(['FG', 'PA']):
+            if not Path(engine, 'Legitimo').is_dir():
+                for col in (fw_col_start + i * 2, fw_col_start + i * 2 + 1):
+                    for row in range(2, 10):
+                        ws.cell(row=row, column=col, value="N/A")
+                continue
             fw_events_dict = fg_data if engine == 'FG' else pa_data
 
             # --- Columna IPS Only ---
@@ -344,7 +357,7 @@ def main():
                     max_len = max(max_len, len(str(cell.value)))
             ws.column_dimensions[col_letter].width = min(max(max_len + 2, 12), 45)
 
-    output_filename = "Resultados_Legitimo_Base.xlsx"
+    output_filename = f"Resultados_Legitimo_Base_{args.motor}.xlsx"
     wb.save(output_filename)
     print(f"\n✅ ¡PROCESO COMPLETADO! Tablas generadas en: {output_filename}")
 

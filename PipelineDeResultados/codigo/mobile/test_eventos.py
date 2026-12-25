@@ -57,7 +57,7 @@ class AdaptadoresTests(unittest.TestCase):
                     d = raiz / "bases" / base / tipo
                     d.mkdir(parents=True)
                     (d / "a.log").write_text(f"{base}\n", encoding="utf-8")
-            fusionar(raiz, {"RS3": ["talos", "etopen"]})
+            fusionar(raiz, {"descripcion": "Metadatos Mobile", "RS3": ["talos", "etopen"]})
             self.assertIn("talos\n# INICIO etopen\netopen", (raiz / "RS3" / "Legitimo" / "a.log").read_text(encoding="utf-8"))
 
 

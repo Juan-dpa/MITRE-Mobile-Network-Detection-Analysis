@@ -1,12 +1,14 @@
 import os
 import re
+import argparse
+from pathlib import Path
 import pandas as pd
 import math
 import openpyxl
 from openpyxl.styles import Font, Alignment, PatternFill, Border, Side
 from openpyxl.utils import get_column_letter
 from collections import defaultdict, Counter
-from parametros_mobile import cargar_totales, carpeta_logs_snort
+from parametros_mobile import cargar_totales, carpeta_logs, validar_logs_completos
 
 def calc_metrics(test_sids, atk_data_pcap, leg_data_flow, total_atk_pcaps, total_leg_flows,
                  atk_alert_counts, leg_alert_counts, atk_diff_counts, leg_diff_counts):
@@ -30,7 +32,13 @@ def calc_metrics(test_sids, atk_data_pcap, leg_data_flow, total_atk_pcaps, total
     return tpr, gm, alerts_tp, alerts_tp_diff, alerts_fp, alerts_fp_diff
 
 def main():
-    os.chdir(carpeta_logs_snort())
+    parser = argparse.ArgumentParser(description="Pruning conservador Mobile sobre logs normalizados")
+    parser.add_argument("--motor", choices=["snort", "suricata"], required=True)
+    parser.add_argument("--logs", type=Path, help="Salida WSL: resultados/<motor>/logs")
+    args = parser.parse_args()
+    logs = args.logs or carpeta_logs(args.motor)
+    validar_logs_completos(logs)
+    os.chdir(logs)
     print("=== TFG: CONSERVATIVE GENERALIZED PRUNING - LOG PARSER & EXCEL GENERATOR ===\n")
 
     TOTAL_ATK_PCAPS, TOTAL_LEG_FLOWS = cargar_totales()
@@ -42,10 +50,6 @@ def main():
     # Detectar carpetas RS de manera dinámica
     carpetas_rs = sorted([d for d in os.listdir('.') if os.path.isdir(d) and d.startswith('RS')],
                          key=lambda x: int(re.findall(r'\d+', x)[0]) if re.findall(r'\d+', x) else 0)
-
-    if not carpetas_rs:
-        # Si no detecta carpetas, forzamos la lista para crear la estructura vacía/rellenable
-        carpetas_rs = [f"RS{i}" for i in range(1, 10)]
 
     # Estructura de almacenamiento de resultados indexada por prioridad y por RS
     escenarios = [4, 3, 2, 1]
@@ -271,7 +275,7 @@ def main():
         # Forzar columna A más ancha para las etiquetas de métricas
         ws.column_dimensions['A'].width = 42
 
-    output_filename = "Snort_Conservative_Generalized_Pruning.xlsx"
+    output_filename = f"{args.motor}_Conservative_Generalized_Pruning.xlsx"
     wb.save(output_filename)
     print(f"\n✅ EXCEL PROCESADO Y GUARDADO CON ÉXITO: {output_filename}")
 

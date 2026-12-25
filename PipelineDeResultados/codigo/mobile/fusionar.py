@@ -11,6 +11,8 @@ BASE = {"RS1": "talos", "RS2": "etopen", "RS4": "talos_cd", "RS5": "etopen_cd", 
 
 def fusionar(raiz, composicion, esperados=None):
     for rs, bases in composicion.items():
+        if not rs.startswith("RS"):
+            continue
         if rs in BASE:
             continue
         for tipo in ("Ataques", "Legitimo"):
@@ -41,7 +43,11 @@ def main():
     parser.add_argument("--composicion", type=Path, required=True)
     parser.add_argument("--inventario", type=Path, default=RAIZ / "inventario/pcaps.csv")
     args = parser.parse_args()
-    fusionar(args.raiz, json.loads(args.composicion.read_text(encoding="utf-8")), nombres_pcaps(args.inventario))
+    composicion = json.loads(args.composicion.read_text(encoding="utf-8"))
+    definidos = {clave for clave in composicion if clave.startswith("RS")}
+    if definidos != {f"RS{i}" for i in range(1, 10)}:
+        parser.error(f"Composición RS1-RS9 incompleta: {sorted(definidos)}")
+    fusionar(args.raiz, composicion, nombres_pcaps(args.inventario))
 
 
 if __name__ == "__main__":

@@ -55,14 +55,20 @@ Muestras/
 !/PipelineDeResultados/rulesets/snort/talos/.gitkeep
 /PipelineDeResultados/rulesets/snort/etopen/*
 !/PipelineDeResultados/rulesets/snort/etopen/.gitkeep
+!/PipelineDeResultados/rulesets/snort/etopen/*.rules
+!/PipelineDeResultados/rulesets/snort/etopen/*.rules.tar.gz
 /PipelineDeResultados/rulesets/snort/echap/*
 !/PipelineDeResultados/rulesets/snort/echap/.gitkeep
+!/PipelineDeResultados/rulesets/snort/echap/*.rules
 /PipelineDeResultados/rulesets/suricata/talos/*
 !/PipelineDeResultados/rulesets/suricata/talos/.gitkeep
 /PipelineDeResultados/rulesets/suricata/etopen/*
 !/PipelineDeResultados/rulesets/suricata/etopen/.gitkeep
+!/PipelineDeResultados/rulesets/suricata/etopen/*.rules
+!/PipelineDeResultados/rulesets/suricata/etopen/*.rules.tar.gz
 /PipelineDeResultados/rulesets/suricata/echap/*
 !/PipelineDeResultados/rulesets/suricata/echap/.gitkeep
+!/PipelineDeResultados/rulesets/suricata/echap/*.rules
 /PipelineDeResultados/resultados/**
 !/PipelineDeResultados/resultados/.gitkeep
 # CSV intermedios de las corridas: evidencia pequeña y revisable en Git normal.
@@ -70,6 +76,7 @@ Muestras/
 !/PipelineDeResultados/resultados/**/
 !/PipelineDeResultados/resultados/**/intermedios/**/*.csv
 !/PipelineDeResultados/resultados/**/README.md
+!/PipelineDeResultados/resultados/**/matriz-original.tar.gz
 /PipelineDeResultados/validacion/*
 !/PipelineDeResultados/validacion/.gitkeep
 /PipelineDeResultados/tmp/

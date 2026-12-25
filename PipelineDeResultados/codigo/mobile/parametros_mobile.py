@@ -31,7 +31,27 @@ def nombres_pcaps(inventario=RAIZ / "inventario/pcaps.csv"):
 
 
 def carpeta_logs_snort():
-    carpeta = RAIZ / "resultados/snort/logs"
+    return carpeta_logs("snort")
+
+
+def carpeta_logs(motor):
+    if motor not in {"snort", "suricata"}:
+        raise ValueError(f"Motor no soportado: {motor}")
+    carpeta = RAIZ / "resultados" / motor / "logs"
     if not carpeta.is_dir():
-        raise FileNotFoundError(f"Primero ejecuta los RS de Snort: {carpeta}")
+        raise FileNotFoundError(f"Primero ejecuta los RS de {motor}: {carpeta}")
     return carpeta
+
+
+def validar_logs_completos(carpeta, inventario=RAIZ / "inventario/pcaps.csv"):
+    """Impide calcular métricas con una matriz parcial o restos de otra corrida."""
+    esperados = nombres_pcaps(inventario)
+    for numero in range(1, 10):
+        for tipo, nombres in esperados.items():
+            directorio = Path(carpeta) / f"RS{numero}" / tipo
+            encontrados = {p.name for p in directorio.glob("*.log")} if directorio.is_dir() else set()
+            if encontrados != nombres:
+                raise ValueError(
+                    f"Logs incompletos en {directorio}: "
+                    f"faltan {len(nombres - encontrados)}, sobran {len(encontrados - nombres)}"
+                )

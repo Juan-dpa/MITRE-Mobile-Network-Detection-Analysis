@@ -1,9 +1,11 @@
 import os
 import re
+import argparse
+from pathlib import Path
 import pandas as pd
 import math
 from collections import defaultdict, Counter
-from parametros_mobile import cargar_totales, carpeta_logs_snort
+from parametros_mobile import cargar_totales, carpeta_logs, validar_logs_completos
 
 
 def calc_metrics(test_sids, atk_data_pcap, leg_data_flow, total_atk_pcaps, total_leg_flows,
@@ -63,8 +65,14 @@ def report_block(rf, title, test_sids, removed_ids, atk_data_pcap, leg_data_flow
 
 
 def main():
-    os.chdir(carpeta_logs_snort())
-    print("=== TFG: SNORT RULES G-MEAN OPTIMIZER (v3 - Diff/Flow Dynamic Sort) ===\n")
+    parser = argparse.ArgumentParser(description="Optimizador G-Mean Mobile sobre logs normalizados")
+    parser.add_argument("--motor", choices=["snort", "suricata"], required=True)
+    parser.add_argument("--logs", type=Path, help="Salida WSL: resultados/<motor>/logs")
+    args = parser.parse_args()
+    logs = args.logs or carpeta_logs(args.motor)
+    validar_logs_completos(logs)
+    os.chdir(logs)
+    print(f"=== TFG: {args.motor.upper()} RULES G-MEAN OPTIMIZER ===\n")
 
     TOTAL_ATK_PCAPS, TOTAL_LEG_FLOWS = cargar_totales()
 
@@ -76,7 +84,7 @@ def main():
     carpetas_rs = sorted(carpetas_rs,
                          key=lambda x: int(re.findall(r'\d+', x)[0]) if re.findall(r'\d+', x) else 0)
 
-    master_out_dir = "Resultados_Snort_GM"
+    master_out_dir = f"Resultados_{args.motor}_GM"
     os.makedirs(master_out_dir, exist_ok=True)
 
     for rs in carpetas_rs:
@@ -86,20 +94,7 @@ def main():
         atk_master_flows = defaultdict(list)  # TRACKEO PARA FLUJOS EN ATAQUE
         leg_master_dict = defaultdict(list)
 
-        # --- A) LEER LISTA EXTERNA DE SIDs ORDENADA ---
-        ordered_sids_from_csv = []
-        sids_csv_path = os.path.join(rs, "Ataques", "resultados_logs", f"SIDs_Ataques_{rs}.csv")
-
-        if os.path.exists(sids_csv_path):
-            try:
-                df_sids = pd.read_csv(sids_csv_path)
-                col_name = 'SID' if 'SID' in df_sids.columns else df_sids.columns[0]
-                ordered_sids_from_csv = df_sids[col_name].astype(str).str.strip().tolist()
-                print(f"  [+] Loaded {len(ordered_sids_from_csv)} SIDs from '{sids_csv_path}'")
-            except Exception as e:
-                print(f"  [!] Error reading {sids_csv_path}: {e}")
-
-        # --- B) LEER LOGS ATAQUE ---
+        # --- A) LEER LOGS ATAQUE ---
         ruta_ataques = os.path.join(rs, "Ataques")
         if os.path.exists(ruta_ataques):
             for f in os.listdir(ruta_ataques):
@@ -127,7 +122,7 @@ def main():
                                 unique_flow_id = f"{pcap_name}__{flow_id}"
                                 atk_master_flows[unique_flow_id].append((sid, pri))
 
-        # --- C) LEER LOGS LEGÍTIMO ---
+        # --- B) LEER LOGS LEGÍTIMO ---
         ruta_legitimo = os.path.join(rs, "Legitimo")
         if os.path.exists(ruta_legitimo):
             for f in os.listdir(ruta_legitimo):
@@ -205,10 +200,6 @@ def main():
                 sids_ataque = set(sid for sids in atk_filtered.values() for sid in sids)
                 sids_legitimo = set(sid for sids in leg_filtered.values() for sid in sids)
                 sids_activos = sids_ataque.union(sids_legitimo)
-
-                if not sids_activos:
-                    print("      -> Skip: No active rules.")
-                    continue
 
                 # =============================================================
                 # GENERACIÓN DE LAS FASES DE PRUNING PARALELAS Y SECUENCIALES
@@ -302,7 +293,7 @@ def main():
                     rf.write("=== G-MEAN OPTIMIZATION SUMMARY ===\n")
                     rf.write(f"Ruleset: {rs}\n")
                     rf.write(f"Scenario: Priority <= {pri_limit}\n")
-                    rf.write("Method: External CSV Ordered Backward Elimination + Static Pruning\n\n")
+                    rf.write("Method: Flow-based G-Mean elimination + static pruning\n\n")
 
                     report_block(rf, "PRUNING 500", sids_pre500, removed_pre500, atk_filtered, leg_filtered,
                                  TOTAL_ATK_PCAPS, TOTAL_LEG_FLOWS, atk_alert_counts, leg_alert_counts,
@@ -323,7 +314,7 @@ def main():
                                  leg_filtered, TOTAL_ATK_PCAPS, TOTAL_LEG_FLOWS, atk_alert_counts,
                                  leg_alert_counts, atk_diff_counts, leg_diff_counts)
 
-    print("\n✅ OPTIMIZACIÓN COMPLETADA. Revisa la carpeta 'Resultados_Snort_GM'.")
+    print(f"\nOPTIMIZACIÓN COMPLETADA. Revisa la carpeta '{master_out_dir}'.")
 
 
 if __name__ == "__main__":
