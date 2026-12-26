@@ -1,0 +1,8 @@
+# INICIO talos_cd
+2026-08-22T13:44:18.177817+0200  [**] [1:53431:2] SERVER-MAIL OpenSMTPD smtp_mailaddr command injection attempt [**] [Priority: 1] {TCP} 172.22.0.1:57635 -> 10.230.30.25:25
+2026-08-22T13:44:18.177817+0200  [**] [1:66592:1] SERVER-MAIL OpenSMTPD smtp_mailaddr command injection attempt [**] [Priority: 1] {TCP} 172.22.0.1:57635 -> 10.230.30.25:25
+# INICIO etopen_cd
+2026-08-22T13:44:18.110791+0200  [**] [1:2002752:4] ET INFO Reserved Internal IP Traffic [**] [Priority: 2] {TCP} 172.22.0.1:57635 -> 10.230.30.25:25
+2026-08-22T13:44:18.111665+0200  [**] [1:2002752:4] ET INFO Reserved Internal IP Traffic [**] [Priority: 2] {TCP} 10.230.30.25:25 -> 172.22.0.1:57635
+2026-08-22T13:44:18.177817+0200  [**] [1:2031621:1] ET EXPLOIT Possible OpenSMTPD RCE Inbound (CVE-2020-7247) [**] [Priority: 1] {TCP} 172.22.0.1:57635 -> 10.230.30.25:25
+# INICIO echap

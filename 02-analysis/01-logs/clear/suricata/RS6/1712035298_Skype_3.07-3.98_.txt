@@ -1,0 +1,65 @@
+# INICIO talos_cd
+2024-04-02T07:27:12.089690+0200  [**] [1:52626:1] SERVER-OTHER OpenSSL anonymous ECDH denial of service attempt [**] [Priority: 2] {TCP} 20.202.23.62:443 -> 192.168.137.192:57984
+2024-04-02T07:27:10.804737+0200  [**] [1:52626:1] SERVER-OTHER OpenSSL anonymous ECDH denial of service attempt [**] [Priority: 2] {TCP} 20.202.23.62:443 -> 192.168.137.192:57986
+2024-04-02T07:27:12.112491+0200  [**] [1:41907:5] POLICY-OTHER SSL/TLS weak RC4 cipher suite use attempt [**] [Priority: 1] {TCP} 20.202.23.62:443 -> 192.168.137.192:57984
+2024-04-02T07:27:10.820473+0200  [**] [1:41907:5] POLICY-OTHER SSL/TLS weak RC4 cipher suite use attempt [**] [Priority: 1] {TCP} 20.202.23.62:443 -> 192.168.137.192:57986
+2024-04-02T07:27:12.112491+0200  [**] [1:52626:1] SERVER-OTHER OpenSSL anonymous ECDH denial of service attempt [**] [Priority: 2] {TCP} 20.202.23.62:443 -> 192.168.137.192:57984
+2024-04-02T07:27:10.820473+0200  [**] [1:52626:1] SERVER-OTHER OpenSSL anonymous ECDH denial of service attempt [**] [Priority: 2] {TCP} 20.202.23.62:443 -> 192.168.137.192:57986
+2024-04-02T07:27:45.376027+0200  [**] [1:52626:1] SERVER-OTHER OpenSSL anonymous ECDH denial of service attempt [**] [Priority: 2] {TCP} 20.202.26.3:443 -> 192.168.137.192:58136
+2024-04-02T07:27:45.376056+0200  [**] [1:52626:1] SERVER-OTHER OpenSSL anonymous ECDH denial of service attempt [**] [Priority: 2] {TCP} 20.202.26.3:443 -> 192.168.137.192:58134
+2024-04-02T07:27:45.411078+0200  [**] [1:41907:5] POLICY-OTHER SSL/TLS weak RC4 cipher suite use attempt [**] [Priority: 1] {TCP} 20.202.26.3:443 -> 192.168.137.192:58134
+2024-04-02T07:27:45.411078+0200  [**] [1:52626:1] SERVER-OTHER OpenSSL anonymous ECDH denial of service attempt [**] [Priority: 2] {TCP} 20.202.26.3:443 -> 192.168.137.192:58134
+2024-04-02T07:27:45.411263+0200  [**] [1:41907:5] POLICY-OTHER SSL/TLS weak RC4 cipher suite use attempt [**] [Priority: 1] {TCP} 20.202.26.3:443 -> 192.168.137.192:58136
+2024-04-02T07:27:45.411263+0200  [**] [1:52626:1] SERVER-OTHER OpenSSL anonymous ECDH denial of service attempt [**] [Priority: 2] {TCP} 20.202.26.3:443 -> 192.168.137.192:58136
+# INICIO etopen_cd
+2024-04-02T07:21:58.108290+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 13.107.246.57:443 -> 192.168.137.192:41498
+2024-04-02T07:22:01.386228+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 13.70.79.200:443 -> 192.168.137.192:45752
+2024-04-02T07:22:06.502737+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 93.184.215.201:443 -> 192.168.137.192:49914
+2024-04-02T07:22:06.542538+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 142.250.115.113:443 -> 192.168.137.192:59834
+2024-04-02T07:22:07.867895+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 23.205.110.152:443 -> 192.168.137.192:54070
+2024-04-02T07:22:09.752232+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 142.250.190.67:443 -> 192.168.137.192:34170
+2024-04-02T07:22:11.700212+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 142.250.115.139:443 -> 192.168.137.192:49228
+2024-04-02T07:22:13.145882+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 142.250.138.105:443 -> 192.168.137.192:57654
+2024-04-02T07:22:56.128913+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 13.107.246.45:443 -> 192.168.137.192:53666
+2024-04-02T07:25:34.247757+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 20.189.173.15:443 -> 192.168.137.192:60460
+2024-04-02T07:25:32.643752+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 142.250.113.95:443 -> 192.168.137.192:35394
+2024-04-02T07:25:37.024734+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 13.107.213.57:443 -> 192.168.137.192:37928
+2024-04-02T07:25:37.028234+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 13.107.246.57:443 -> 192.168.137.192:41862
+2024-04-02T07:26:06.106673+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 142.250.115.138:443 -> 192.168.137.192:51678
+2024-04-02T07:27:10.806147+0200  [**] [1:2031491:2] ET INFO TLSv1.0 Used in Session [**] [Priority: 3] {TCP} 192.168.137.192:57986 -> 20.202.23.62:443
+2024-04-02T07:27:12.091535+0200  [**] [1:2031491:2] ET INFO TLSv1.0 Used in Session [**] [Priority: 3] {TCP} 192.168.137.192:57984 -> 20.202.23.62:443
+2024-04-02T07:27:26.858267+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 13.107.213.57:443 -> 192.168.137.192:38204
+2024-04-02T07:27:31.269160+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 52.182.143.215:443 -> 192.168.137.192:55170
+2024-04-02T07:27:33.126064+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 142.250.115.113:443 -> 192.168.137.192:60466
+2024-04-02T07:27:31.249428+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 52.182.143.215:443 -> 192.168.137.192:55182
+2024-04-02T07:27:36.222953+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 13.107.213.57:443 -> 192.168.137.192:38290
+2024-04-02T07:27:37.649414+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 142.250.72.131:443 -> 192.168.137.192:36854
+2024-04-02T07:27:45.382440+0200  [**] [1:2031491:2] ET INFO TLSv1.0 Used in Session [**] [Priority: 3] {TCP} 192.168.137.192:58136 -> 20.202.26.3:443
+2024-04-02T07:27:45.383223+0200  [**] [1:2031491:2] ET INFO TLSv1.0 Used in Session [**] [Priority: 3] {TCP} 192.168.137.192:58134 -> 20.202.26.3:443
+2024-04-02T07:27:46.979094+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 142.250.115.138:443 -> 192.168.137.192:52002
+2024-04-02T07:28:37.548354+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 13.107.213.47:443 -> 192.168.137.192:60326
+2024-04-02T07:28:41.855106+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 104.208.16.89:443 -> 192.168.137.192:52500
+2024-04-02T07:28:39.912405+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 142.250.72.131:443 -> 192.168.137.192:37318
+2024-04-02T07:28:43.871158+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 23.37.92.191:443 -> 192.168.137.192:57546
+2024-04-02T07:29:06.989092+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 142.250.115.113:443 -> 192.168.137.192:32768
+2024-04-02T07:29:28.438993+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 13.107.213.46:443 -> 192.168.137.192:60498
+2024-04-02T07:29:31.021597+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 13.105.221.22:443 -> 192.168.137.192:34670
+2024-04-02T07:30:09.108922+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 23.205.110.153:443 -> 192.168.137.192:60564
+2024-04-02T07:30:09.119359+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 13.107.246.40:443 -> 192.168.137.192:57980
+2024-04-02T07:30:27.928418+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 142.251.116.113:443 -> 192.168.137.192:55198
+2024-04-02T07:30:36.121155+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 20.50.80.210:443 -> 192.168.137.192:43756
+2024-04-02T07:31:34.500147+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 13.107.246.57:443 -> 192.168.137.192:43124
+2024-04-02T07:31:32.655731+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 13.107.246.57:443 -> 192.168.137.192:43118
+2024-04-02T07:31:51.555370+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 142.251.116.95:443 -> 192.168.137.192:47100
+2024-04-02T07:32:41.341297+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 142.250.186.99:443 -> 192.168.137.192:52846
+2024-04-02T07:32:44.799450+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 13.107.246.57:443 -> 192.168.137.192:43224
+2024-04-02T07:32:51.687263+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 142.251.116.113:443 -> 192.168.137.192:55436
+2024-04-02T07:32:55.253739+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 13.89.179.10:443 -> 192.168.137.192:40446
+2024-04-02T07:32:56.235096+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 13.89.179.10:443 -> 192.168.137.192:40456
+2024-04-02T07:33:34.013794+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 142.250.186.99:443 -> 192.168.137.192:53008
+2024-04-02T07:33:37.414866+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 13.107.246.57:443 -> 192.168.137.192:43414
+2024-04-02T07:33:43.627840+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 142.251.116.113:443 -> 192.168.137.192:55642
+2024-04-02T07:21:38.268232+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 142.250.115.113:443 -> 192.168.137.192:60368
+2024-04-02T07:21:38.268232+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 13.107.213.57:443 -> 192.168.137.192:38150
+2024-04-02T07:21:38.268232+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 13.107.213.57:443 -> 192.168.137.192:38166
+2024-04-02T07:21:38.268232+0200  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Priority: 3] {TCP} 142.250.72.131:443 -> 192.168.137.192:37384

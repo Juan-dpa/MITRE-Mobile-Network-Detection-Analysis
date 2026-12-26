@@ -1,0 +1,6 @@
+08/21/26-09:32:35.841883  [**] [1:19415:6] MALWARE-CNC vsFTPd 2.3.4 backdoor connection [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 10.29.9.10:53588 -> 10.29.9.20:21
+08/21/26-09:32:35.948800  [**] [129:12:2] Consecutive TCP small segments exceeding threshold [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.29.9.20:21 -> 10.29.9.10:53588
+08/21/26-09:32:35.948800  [**] [1:13360:9] APP-DETECT FTP 530 Login failed response [**] [Classification: Misc activity] [Priority: 3] {TCP} 10.29.9.20:21 -> 10.29.9.10:53588
+08/21/26-09:32:35.948800  [**] [1:491:15] PROTOCOL-FTP Bad login [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.29.9.20:21 -> 10.29.9.10:53588
+08/21/26-09:32:36.205373  [**] [1:498:11] INDICATOR-COMPROMISE id check returned root [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.29.9.20:6200 -> 10.29.9.10:60432
+08/21/26-09:32:36.205373  [**] [1:1882:20] INDICATOR-COMPROMISE id check returned userid [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.29.9.20:6200 -> 10.29.9.10:60432

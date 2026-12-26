@@ -1,0 +1,5 @@
+# INICIO talos
+08/24/26-10:27:22.228494  [**] [1:31978:5] OS-OTHER Bash CGI environment variable injection attempt [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 172.22.0.1:58997 -> 10.230.31.30:80
+# INICIO etopen
+08/24/26-10:27:22.228494  [**] [1:2022028:1] ET WEB_SERVER Possible CVE-2014-6271 Attempt [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 172.22.0.1:58997 -> 10.230.31.30:80
+08/24/26-10:27:22.229842  [**] [1:2019284:1] ET ATTACK_RESPONSE Output of id command from HTTP server [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.230.31.30:80 -> 172.22.0.1:58997

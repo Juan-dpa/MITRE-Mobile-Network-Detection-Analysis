@@ -1,0 +1,7 @@
+# INICIO talos
+08/23/26-20:11:02.550181  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 172.22.0.1:54206 -> 10.230.39.11:443
+08/23/26-20:11:02.551499  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.230.39.11:443 -> 172.22.0.1:54206
+08/23/26-20:11:02.551499  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.230.39.11:443 -> 172.22.0.1:54206
+# INICIO etopen
+08/23/26-20:11:02.551499  [**] [1:2071343:1] ET INFO Server Hello with Downgrade Request to TLS 1.1 or Lower [**] [Classification: Misc activity] [Priority: 3] {TCP} 10.230.39.11:443 -> 172.22.0.1:54206
+08/23/26-20:11:02.551499  [**] [1:2071343:1] ET INFO Server Hello with Downgrade Request to TLS 1.1 or Lower [**] [Classification: Misc activity] [Priority: 3] {TCP} 10.230.39.11:443 -> 172.22.0.1:54206

@@ -1,0 +1,883 @@
+# INICIO talos
+08/07/24-20:46:48.719754  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:45478 -> 13.107.42.16:443
+08/07/24-20:46:48.833252  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.42.16:443 -> 192.168.137.172:45478
+08/07/24-20:46:48.833252  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.42.16:443 -> 192.168.137.172:45478
+08/07/24-20:46:48.953151  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:36174 -> 23.44.141.39:443
+08/07/24-20:46:49.049283  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 23.44.141.39:443 -> 192.168.137.172:36174
+08/07/24-20:46:49.049283  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 23.44.141.39:443 -> 192.168.137.172:36174
+08/07/24-20:46:49.360316  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:45490 -> 13.107.42.16:443
+08/07/24-20:46:49.487238  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.42.16:443 -> 192.168.137.172:45490
+08/07/24-20:46:49.487238  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.42.16:443 -> 192.168.137.172:45490
+08/07/24-20:46:49.661672  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:45100 -> 20.190.177.148:443
+08/07/24-20:46:49.765953  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 20.190.177.148:443 -> 192.168.137.172:45100
+08/07/24-20:46:49.765953  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 20.190.177.148:443 -> 192.168.137.172:45100
+08/07/24-20:46:49.673923  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:42342 -> 20.42.65.85:443
+08/07/24-20:46:50.007911  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 20.42.65.85:443 -> 192.168.137.172:42342
+08/07/24-20:46:50.007911  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 20.42.65.85:443 -> 192.168.137.172:42342
+08/07/24-20:46:49.877144  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:33564 -> 20.223.35.26:443
+08/07/24-20:46:50.026920  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 20.223.35.26:443 -> 192.168.137.172:33564
+08/07/24-20:46:50.026920  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 20.223.35.26:443 -> 192.168.137.172:33564
+08/07/24-20:46:49.999368  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:52298 -> 23.44.141.39:443
+08/07/24-20:46:50.080498  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 23.44.141.39:443 -> 192.168.137.172:52298
+08/07/24-20:46:50.197934  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:50534 -> 40.90.128.17:443
+08/07/24-20:46:50.368260  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 40.90.128.17:443 -> 192.168.137.172:50534
+08/07/24-20:46:50.368260  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 40.90.128.17:443 -> 192.168.137.172:50534
+08/07/24-20:46:50.080498  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 23.44.141.39:443 -> 192.168.137.172:52298
+08/07/24-20:46:50.566819  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:40114 -> 52.109.68.130:443
+08/07/24-20:46:50.668397  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 52.109.68.130:443 -> 192.168.137.172:40114
+08/07/24-20:46:50.668397  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 52.109.68.130:443 -> 192.168.137.172:40114
+08/07/24-20:46:50.952705  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:45108 -> 20.190.177.148:443
+08/07/24-20:46:51.061717  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 20.190.177.148:443 -> 192.168.137.172:45108
+08/07/24-20:46:51.061717  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 20.190.177.148:443 -> 192.168.137.172:45108
+08/07/24-20:46:51.280366  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:40126 -> 52.109.68.130:443
+08/07/24-20:46:51.382644  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 52.109.68.130:443 -> 192.168.137.172:40126
+08/07/24-20:46:51.382644  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 52.109.68.130:443 -> 192.168.137.172:40126
+08/07/24-20:46:51.283911  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:45114 -> 20.190.177.148:443
+08/07/24-20:46:51.415800  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 20.190.177.148:443 -> 192.168.137.172:45114
+08/07/24-20:46:51.415800  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 20.190.177.148:443 -> 192.168.137.172:45114
+08/07/24-20:46:51.541310  [**] [129:12:2] Consecutive TCP small segments exceeding threshold [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:40126 -> 52.109.68.130:443
+08/07/24-20:46:51.439800  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:47902 -> 13.107.137.11:443
+08/07/24-20:46:51.601100  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:47902
+08/07/24-20:46:51.601363  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:47928
+08/07/24-20:46:51.601100  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:47902
+08/07/24-20:46:51.490844  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:47950 -> 13.107.137.11:443
+08/07/24-20:46:51.619659  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:47950
+08/07/24-20:46:51.489790  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:47918 -> 13.107.137.11:443
+08/07/24-20:46:51.619781  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:47918
+08/07/24-20:46:51.640603  [**] [129:12:2] Consecutive TCP small segments exceeding threshold [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 52.109.68.130:443 -> 192.168.137.172:40126
+08/07/24-20:46:51.490075  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:47934 -> 13.107.137.11:443
+08/07/24-20:46:51.655813  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:47934
+08/07/24-20:46:51.601363  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:47928
+08/07/24-20:46:51.619659  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:47950
+08/07/24-20:46:51.619781  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:47918
+08/07/24-20:46:51.655813  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:47934
+08/07/24-20:46:51.679025  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:42292 -> 20.42.65.85:443
+08/07/24-20:46:51.868413  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 20.42.65.85:443 -> 192.168.137.172:42292
+08/07/24-20:46:51.868413  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 20.42.65.85:443 -> 192.168.137.172:42292
+08/07/24-20:46:51.780135  [**] [119:14:2] (http_inspect) NON-RFC DEFINED CHAR [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:60298 -> 40.99.157.2:443
+08/07/24-20:46:51.906302  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 40.99.157.2:443 -> 192.168.137.172:60298
+08/07/24-20:46:51.906302  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 40.99.157.2:443 -> 192.168.137.172:60298
+08/07/24-20:46:51.984204  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:52304 -> 23.44.141.39:443
+08/07/24-20:46:52.060755  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 23.44.141.39:443 -> 192.168.137.172:52304
+08/07/24-20:46:51.870777  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:60304 -> 40.99.157.2:443
+08/07/24-20:46:52.060831  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 40.99.157.2:443 -> 192.168.137.172:60304
+08/07/24-20:46:52.060831  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 40.99.157.2:443 -> 192.168.137.172:60304
+08/07/24-20:46:51.949268  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:57182 -> 68.220.193.245:443
+08/07/24-20:46:52.205565  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 68.220.193.245:443 -> 192.168.137.172:57182
+08/07/24-20:46:52.205565  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 68.220.193.245:443 -> 192.168.137.172:57182
+08/07/24-20:46:52.218111  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:44376 -> 13.107.42.12:443
+08/07/24-20:46:52.439648  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.42.12:443 -> 192.168.137.172:44376
+08/07/24-20:46:52.439648  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.42.12:443 -> 192.168.137.172:44376
+08/07/24-20:46:52.060755  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 23.44.141.39:443 -> 192.168.137.172:52304
+08/07/24-20:46:52.594932  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:45122 -> 20.190.177.148:443
+08/07/24-20:46:52.730928  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 20.190.177.148:443 -> 192.168.137.172:45122
+08/07/24-20:46:52.607864  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:45136 -> 20.190.177.148:443
+08/07/24-20:46:52.737847  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 20.190.177.148:443 -> 192.168.137.172:45136
+08/07/24-20:46:52.730928  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 20.190.177.148:443 -> 192.168.137.172:45122
+08/07/24-20:46:52.737847  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 20.190.177.148:443 -> 192.168.137.172:45136
+08/07/24-20:46:52.684826  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:35388 -> 52.109.89.19:443
+08/07/24-20:46:52.792541  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 52.109.89.19:443 -> 192.168.137.172:35388
+08/07/24-20:46:52.792541  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 52.109.89.19:443 -> 192.168.137.172:35388
+08/07/24-20:46:53.141098  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:57184 -> 68.220.193.245:443
+08/07/24-20:46:53.330653  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 68.220.193.245:443 -> 192.168.137.172:57184
+08/07/24-20:46:53.330653  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 68.220.193.245:443 -> 192.168.137.172:57184
+08/07/24-20:46:53.635972  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:40136 -> 52.109.68.130:443
+08/07/24-20:46:53.737185  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 52.109.68.130:443 -> 192.168.137.172:40136
+08/07/24-20:46:53.737185  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 52.109.68.130:443 -> 192.168.137.172:40136
+08/07/24-20:46:54.151440  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:45150 -> 20.190.177.148:443
+08/07/24-20:46:54.261742  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 20.190.177.148:443 -> 192.168.137.172:45150
+08/07/24-20:46:54.261742  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 20.190.177.148:443 -> 192.168.137.172:45150
+08/07/24-20:46:54.753386  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:42300 -> 20.42.65.85:443
+08/07/24-20:46:54.921946  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 20.42.65.85:443 -> 192.168.137.172:42300
+08/07/24-20:46:54.921946  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 20.42.65.85:443 -> 192.168.137.172:42300
+08/07/24-20:46:55.266703  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:60320 -> 40.99.157.2:443
+08/07/24-20:46:55.445944  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 40.99.157.2:443 -> 192.168.137.172:60320
+08/07/24-20:46:55.445944  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 40.99.157.2:443 -> 192.168.137.172:60320
+08/07/24-20:46:55.322956  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:60316 -> 40.99.157.2:443
+08/07/24-20:46:55.487545  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 40.99.157.2:443 -> 192.168.137.172:60316
+08/07/24-20:46:55.487545  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 40.99.157.2:443 -> 192.168.137.172:60316
+08/07/24-20:46:55.950207  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:45490 -> 13.107.42.16:443
+08/07/24-20:46:56.345259  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52304 -> 23.44.141.39:443
+08/07/24-20:46:56.345259  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52304 -> 23.44.141.39:443
+08/07/24-20:46:56.347512  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:57196 -> 68.220.193.245:443
+08/07/24-20:46:56.543380  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 68.220.193.245:443 -> 192.168.137.172:57196
+08/07/24-20:46:56.543380  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 68.220.193.245:443 -> 192.168.137.172:57196
+08/07/24-20:47:06.506804  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52298 -> 23.44.141.39:443
+08/07/24-20:47:16.964011  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:32952 -> 20.42.65.85:443
+08/07/24-20:47:17.223434  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 20.42.65.85:443 -> 192.168.137.172:32952
+08/07/24-20:47:17.223434  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 20.42.65.85:443 -> 192.168.137.172:32952
+08/07/24-20:47:24.593127  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:36134 -> 13.107.137.11:443
+08/07/24-20:47:24.886537  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:36134
+08/07/24-20:47:24.593127  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:36142 -> 13.107.137.11:443
+08/07/24-20:47:24.895340  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:36142
+08/07/24-20:47:24.886537  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:36134
+08/07/24-20:47:24.895340  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:36142
+08/07/24-20:47:25.706205  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:50522 -> 142.250.180.138:443
+08/07/24-20:47:26.170112  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.250.180.138:443 -> 192.168.137.172:50522
+08/07/24-20:47:26.170112  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.250.180.138:443 -> 192.168.137.172:50522
+08/07/24-20:47:26.522588  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:45150 -> 20.190.177.148:443
+08/07/24-20:47:26.522588  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:60316 -> 40.99.157.2:443
+08/07/24-20:47:26.522588  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:60320 -> 40.99.157.2:443
+08/07/24-20:47:36.931833  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:58360 -> 13.69.116.107:443
+08/07/24-20:47:37.159443  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.69.116.107:443 -> 192.168.137.172:58360
+08/07/24-20:47:37.159443  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.69.116.107:443 -> 192.168.137.172:58360
+08/07/24-20:48:06.511724  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:57378 -> 13.89.179.10:443
+08/07/24-20:48:06.933513  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.89.179.10:443 -> 192.168.137.172:57378
+08/07/24-20:48:06.933513  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.89.179.10:443 -> 192.168.137.172:57378
+08/07/24-20:48:35.462857  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 13.107.137.11:443 -> 192.168.137.172:36142
+08/07/24-20:48:35.735853  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 13.107.137.11:443 -> 192.168.137.172:36142
+08/07/24-20:50:17.567141  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:57758 -> 13.107.137.11:443
+08/07/24-20:50:17.676238  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:57758
+08/07/24-20:50:17.569736  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:57754 -> 13.107.137.11:443
+08/07/24-20:50:17.681418  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:57754
+08/07/24-20:50:17.568476  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:57736 -> 13.107.137.11:443
+08/07/24-20:50:17.683302  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:57736
+08/07/24-20:50:17.676238  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:57758
+08/07/24-20:50:17.683302  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:57736
+08/07/24-20:50:17.681418  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:57754
+08/07/24-20:50:17.574120  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:17.691857  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:57776
+08/07/24-20:50:17.570142  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:57718 -> 13.107.137.11:443
+08/07/24-20:50:17.696050  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:57718
+08/07/24-20:50:17.696050  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:57718
+08/07/24-20:50:17.580747  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:17.717147  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:57760
+08/07/24-20:50:17.691857  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:57776
+08/07/24-20:50:17.600407  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:57734 -> 13.107.137.11:443
+08/07/24-20:50:17.751003  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:57734
+08/07/24-20:50:17.751003  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:57734
+08/07/24-20:50:17.717147  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:57760
+08/07/24-20:50:17.626304  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:57738 -> 13.107.137.11:443
+08/07/24-20:50:17.791895  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:57738
+08/07/24-20:50:17.791895  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:57738
+08/07/24-20:50:18.017097  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57736 -> 13.107.137.11:443
+08/07/24-20:50:18.017418  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57736 -> 13.107.137.11:443
+08/07/24-20:50:18.017418  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57736 -> 13.107.137.11:443
+08/07/24-20:50:18.035272  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57718 -> 13.107.137.11:443
+08/07/24-20:50:18.036252  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57718 -> 13.107.137.11:443
+08/07/24-20:50:18.038107  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57718 -> 13.107.137.11:443
+08/07/24-20:50:18.038107  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57718 -> 13.107.137.11:443
+08/07/24-20:50:18.039059  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57718 -> 13.107.137.11:443
+08/07/24-20:50:18.163579  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57734 -> 13.107.137.11:443
+08/07/24-20:50:18.173974  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57734 -> 13.107.137.11:443
+08/07/24-20:50:18.174274  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57734 -> 13.107.137.11:443
+08/07/24-20:50:25.658865  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:55744 -> 20.189.173.18:443
+08/07/24-20:50:25.945503  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 20.189.173.18:443 -> 192.168.137.172:55744
+08/07/24-20:50:25.945503  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 20.189.173.18:443 -> 192.168.137.172:55744
+08/07/24-20:50:26.193661  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:41792 -> 13.107.137.11:443
+08/07/24-20:50:26.309054  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:41792
+08/07/24-20:50:26.318180  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:41782
+08/07/24-20:50:26.215402  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:41772 -> 13.107.137.11:443
+08/07/24-20:50:26.364227  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:41772
+08/07/24-20:50:26.309054  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:41792
+08/07/24-20:50:26.318180  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:41782
+08/07/24-20:50:26.364227  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:41772
+08/07/24-20:50:33.375826  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:54758 -> 13.107.136.10:443
+08/07/24-20:50:33.495986  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.136.10:443 -> 192.168.137.172:54758
+08/07/24-20:50:33.495986  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.136.10:443 -> 192.168.137.172:54758
+08/07/24-20:50:34.795693  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:55744 -> 20.189.173.18:443
+08/07/24-20:50:42.454551  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:49096 -> 20.42.73.28:443
+08/07/24-20:50:42.713199  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 20.42.73.28:443 -> 192.168.137.172:49096
+08/07/24-20:50:42.713199  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 20.42.73.28:443 -> 192.168.137.172:49096
+08/07/24-20:50:46.492343  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.492343  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.492343  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.492343  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.492343  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.492343  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.492343  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.492343  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.492343  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.492343  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.492343  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.492343  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.492343  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.492343  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.493665  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.493665  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.493665  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.493665  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.493665  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.493665  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.493665  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.493665  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.493665  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.493665  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.493665  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.493665  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.493665  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.493665  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.493665  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.493665  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.494688  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.494688  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.494688  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.494688  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.494688  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.494688  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.494688  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.494688  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.494688  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.494688  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.494688  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.494688  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.494688  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.494688  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.494688  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.494688  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.495733  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.495733  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.495733  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.495733  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.495733  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.495733  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.495733  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.495733  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.496655  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.496655  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.496655  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.496655  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.496655  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.496655  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.496655  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.496655  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.496655  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.496655  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.496655  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.496655  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.496655  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.496655  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.496655  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.498382  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.498382  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.498382  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.498382  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.498382  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.498382  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.498382  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.498382  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.498382  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.498382  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.498382  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.498382  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.498382  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.498382  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.498382  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.498382  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.503221  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.503221  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.503221  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.507597  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.507597  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.507597  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.507597  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.507597  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.507597  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.507597  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.507597  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.507597  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.507597  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.507597  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.507597  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.507597  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.507597  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.507597  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.507597  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.509042  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.509042  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.509042  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.509042  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.509042  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.509042  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.509042  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.509042  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.509042  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.509042  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.509042  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.509042  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.509042  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.509042  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.547625  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.547935  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.549323  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.549323  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.549323  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.549323  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.549323  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.549323  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.549323  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.550954  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.550954  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.550954  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.551487  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.551487  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.552383  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.552383  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.552383  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.552383  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.552383  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.552383  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.552383  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.552911  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.552911  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.553231  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.553231  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.553231  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.553231  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.553231  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.553231  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.553231  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.553231  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.553231  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.555821  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.555821  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.589758  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.590127  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.598171  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.598171  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.598171  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.598171  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.598171  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.598171  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.598171  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.598171  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.598171  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.598171  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.598171  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.598171  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.598171  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.598171  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.599718  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.599718  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.599718  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.599718  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.599718  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.599718  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.599718  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.600390  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.604849  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.604849  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.604849  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.604849  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.604849  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.604849  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.604849  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.604849  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.604849  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.604849  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.604849  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.604849  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.604849  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.604849  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.604849  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.604849  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.606276  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.606276  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.606276  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.606678  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.608530  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.608530  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.608530  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.608530  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.608530  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.608530  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.608530  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.608530  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.608530  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.608530  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.608530  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.616258  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.616472  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.616472  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.616472  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.616472  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.616472  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.616472  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.616472  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.621499  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.621499  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.622703  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.622703  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.622703  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.622703  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.622703  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.624738  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.624738  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.624738  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.624738  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.624738  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.624738  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.624738  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.624738  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.625422  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.626542  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.626542  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.626542  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.626542  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.626542  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.626542  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.626542  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.626542  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.626542  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.626542  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.626542  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.626542  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.626542  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.626542  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.626542  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.626542  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.627953  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.627953  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.650529  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.650860  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.653501  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.653501  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.653501  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.653979  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.654770  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.654770  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.654770  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.654770  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.655228  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.655809  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.655809  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.655809  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.655809  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.655809  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.656453  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.656975  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.656975  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.657611  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.658135  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.658135  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.658135  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.658135  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.658135  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.658135  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.658135  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.658135  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.659250  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.659705  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.715936  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.726547  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.726801  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.728370  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.728370  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.728370  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.728370  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.728370  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.728370  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.728370  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.728370  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.728370  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.728370  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.728370  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.728370  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.728370  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.728370  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.728370  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.728370  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.729110  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.729110  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.729110  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.729110  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.729110  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.729110  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.729110  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.729110  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.729110  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.729110  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.729110  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.729110  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.735443  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.736383  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.741596  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.741596  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.741596  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.741596  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.741596  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.741596  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.741596  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.741596  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.741596  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.741596  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.741596  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.741596  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.741596  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.741596  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.741596  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.741596  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.742578  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.742578  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.742578  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.742578  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.742578  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.742578  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.742578  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.742578  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.742578  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.742578  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.742578  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.742578  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.742578  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.742578  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.742578  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.816265  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.816462  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.818569  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.818569  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.818569  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.818569  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.818569  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.818569  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.818569  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.818569  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.818569  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.818569  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.818569  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.818569  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.818569  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.818569  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.818569  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.822223  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.822223  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.822223  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.822223  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.822223  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.822223  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.822223  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.822223  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:46.822223  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.822223  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.822223  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.822223  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.822223  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.822223  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.822223  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.822223  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.823226  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.827649  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.828032  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.831642  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.831642  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.831642  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.831642  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.831642  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.831642  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.831642  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.831642  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.831642  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.831642  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.831642  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.831642  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.831642  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.831642  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.831642  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.831642  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.832950  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.832950  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.832950  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.832950  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.832950  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.832950  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.832950  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.832950  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.832950  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.832950  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.832950  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:46.832950  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.093748  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.093973  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.096298  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.096298  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.096298  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.096298  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.096298  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.096298  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.096298  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.096298  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.096298  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.096298  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.096298  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.096298  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.096298  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.096298  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.096298  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.096298  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.097039  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.097039  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.097039  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.097039  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.097039  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.097039  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.097039  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.097039  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.098611  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.099573  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.099974  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.099974  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.099974  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.099974  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.099974  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.099974  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.117702  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.126451  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.126451  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.128390  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.128390  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.128390  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.128390  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.128390  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.128390  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.128390  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.128390  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.128390  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.128390  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.128390  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.128390  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.128390  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.128390  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.128390  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.128390  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.129111  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.129111  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.129111  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.129111  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.129111  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.129111  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.129111  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.132277  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.132277  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.132876  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.132876  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.132876  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.132876  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.132876  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.132876  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.176614  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.176899  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.182453  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.182453  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.182453  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.182453  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.182453  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.182453  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.182453  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.182453  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.182453  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.182453  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.182453  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.182453  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:47.182453  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57776 -> 13.107.137.11:443
+08/07/24-20:50:47.182453  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.182453  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.182453  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.183764  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.183764  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.183764  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.183764  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.183764  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.183764  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.183764  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.183764  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.183764  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.183764  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.183764  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.185583  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.186004  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.189409  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.189409  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.189409  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.189409  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.189409  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.189409  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.189409  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.189409  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.189409  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.189409  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.189409  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.189409  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.189409  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.189409  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.189409  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.189409  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.190634  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.190634  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.190634  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.190634  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.190634  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.190634  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.190634  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:50:47.190634  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:57760 -> 13.107.137.11:443
+08/07/24-20:51:06.219090  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:35230 -> 104.46.162.224:443
+08/07/24-20:51:06.618086  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 104.46.162.224:443 -> 192.168.137.172:35230
+08/07/24-20:51:06.618086  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 104.46.162.224:443 -> 192.168.137.172:35230
+08/07/24-20:51:09.011010  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:36580 -> 13.107.137.11:443
+08/07/24-20:51:09.142901  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:36580
+08/07/24-20:51:09.142901  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.137.11:443 -> 192.168.137.172:36580
+08/07/24-20:51:24.834850  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 104.46.162.224:443 -> 192.168.137.172:60448
+08/07/24-20:51:30.429555  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:55348 -> 13.89.178.27:443
+08/07/24-20:51:30.636448  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.89.178.27:443 -> 192.168.137.172:55348
+08/07/24-20:51:30.636448  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.89.178.27:443 -> 192.168.137.172:55348
+08/07/24-20:52:24.221312  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 13.107.137.11:443 -> 192.168.137.172:36580
+08/07/24-20:52:24.224166  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:36580 -> 13.107.137.11:443
+08/07/24-20:52:24.310077  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 13.107.137.11:443 -> 192.168.137.172:36580
+08/07/24-20:52:24.395343  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 13.107.137.11:443 -> 192.168.137.172:36580
+08/07/24-20:52:30.663177  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 13.107.137.11:443 -> 192.168.137.172:41772
+08/07/24-20:52:30.795607  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 13.107.137.11:443 -> 192.168.137.172:41772
+08/07/24-20:52:30.852661  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 13.107.137.11:443 -> 192.168.137.172:41772
+08/07/24-20:52:31.237122  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:60636 -> 13.107.139.11:443
+08/07/24-20:52:31.393415  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:60636
+08/07/24-20:52:31.393415  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:60636
+08/07/24-20:52:32.022788  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:60638 -> 13.107.139.11:443
+08/07/24-20:52:32.146644  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:60638
+08/07/24-20:52:32.146644  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:60638
+08/07/24-20:52:32.167698  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:60640 -> 13.107.139.11:443
+08/07/24-20:52:32.274050  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:60640
+08/07/24-20:52:32.204137  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:60652 -> 13.107.139.11:443
+08/07/24-20:52:32.308168  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:60652
+08/07/24-20:52:32.274050  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:60640
+08/07/24-20:52:32.308168  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:60652
+08/07/24-20:52:54.699705  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:35610 -> 13.107.139.11:443
+08/07/24-20:52:54.894873  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:35610
+08/07/24-20:52:54.894873  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:35610
+08/07/24-20:53:33.356386  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 13.107.139.11:443 -> 192.168.137.172:60652
+08/07/24-20:54:13.473102  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 13.107.139.11:443 -> 192.168.137.172:60636
+08/07/24-20:54:13.475438  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 13.107.139.11:443 -> 192.168.137.172:60636
+08/07/24-20:56:21.736086  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:52508 -> 13.107.139.11:443
+08/07/24-20:56:21.865980  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:52508
+08/07/24-20:56:21.865980  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:52508
+08/07/24-20:56:22.557031  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:52528 -> 13.107.139.11:443
+08/07/24-20:56:22.667226  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:52528
+08/07/24-20:56:22.667226  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:52528
+08/07/24-20:56:22.587050  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:22.740904  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:52524
+08/07/24-20:56:22.740904  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:52524
+08/07/24-20:56:22.697841  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:52568 -> 13.107.139.11:443
+08/07/24-20:56:22.802574  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:52568
+08/07/24-20:56:22.698120  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:52566 -> 13.107.139.11:443
+08/07/24-20:56:22.814391  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:52566
+08/07/24-20:56:22.722723  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:52536 -> 13.107.139.11:443
+08/07/24-20:56:22.855957  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:52536
+08/07/24-20:56:22.722924  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:52542 -> 13.107.139.11:443
+08/07/24-20:56:22.856105  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:52542
+08/07/24-20:56:22.756722  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:52570 -> 13.107.139.11:443
+08/07/24-20:56:22.864585  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:52570
+08/07/24-20:56:22.761559  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:52576 -> 13.107.139.11:443
+08/07/24-20:56:22.872927  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:52576
+08/07/24-20:56:22.771705  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:52592 -> 13.107.139.11:443
+08/07/24-20:56:22.874688  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:52592
+08/07/24-20:56:22.872927  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:52576
+08/07/24-20:56:22.725138  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:52558 -> 13.107.139.11:443
+08/07/24-20:56:22.891939  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:52558
+08/07/24-20:56:22.855957  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:52536
+08/07/24-20:56:22.856105  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:52542
+08/07/24-20:56:22.891939  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:52558
+08/07/24-20:56:26.370634  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.370933  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.392102  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.392102  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.417179  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.417692  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.420426  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.430984  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.432001  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.432360  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.433347  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.433347  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.433347  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.433347  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.433347  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.466684  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.466684  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.467999  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.467999  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.467999  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.467999  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.467999  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.467999  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.467999  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.467999  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.467999  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.467999  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.467999  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.467999  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.467999  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.467999  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.467999  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.467999  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.468372  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.468372  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.468372  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.468372  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.468372  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.468372  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.468372  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.468372  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.468372  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.468372  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.468372  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.468372  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.468372  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.468372  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.468372  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.468372  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.468756  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.468756  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.468756  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.468756  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.468756  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.468756  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:26.468756  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:52524 -> 13.107.139.11:443
+08/07/24-20:56:29.952860  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:37876 -> 52.182.143.208:443
+08/07/24-20:56:30.194957  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 52.182.143.208:443 -> 192.168.137.172:37876
+08/07/24-20:56:30.194957  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 52.182.143.208:443 -> 192.168.137.172:37876
+08/07/24-20:56:39.424186  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:37876 -> 52.182.143.208:443
+08/07/24-20:56:40.304167  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 52.182.143.208:443 -> 192.168.137.172:37876
+08/07/24-20:56:40.426654  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:37876 -> 52.182.143.208:443
+08/07/24-20:56:47.797590  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:42790 -> 52.182.143.208:443
+08/07/24-20:56:48.079418  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 52.182.143.208:443 -> 192.168.137.172:42790
+08/07/24-20:56:48.079418  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 52.182.143.208:443 -> 192.168.137.172:42790
+08/07/24-20:57:02.710104  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:36766 -> 13.107.139.11:443
+08/07/24-20:57:02.818111  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:36766
+08/07/24-20:57:02.709705  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:36748 -> 13.107.139.11:443
+08/07/24-20:57:02.827235  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:36748
+08/07/24-20:57:02.818111  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:36766
+08/07/24-20:57:02.718275  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:36756 -> 13.107.139.11:443
+08/07/24-20:57:02.827749  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:36756
+08/07/24-20:57:02.827235  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:36748
+08/07/24-20:57:02.827749  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:36756
+08/07/24-20:57:02.718275  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:36742 -> 13.107.139.11:443
+08/07/24-20:57:02.839368  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:36742
+08/07/24-20:57:02.725293  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:36762 -> 13.107.139.11:443
+08/07/24-20:57:02.841510  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:36762
+08/07/24-20:57:02.839368  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:36742
+08/07/24-20:57:02.841510  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:36762
+08/07/24-20:57:02.727372  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:36734 -> 13.107.139.11:443
+08/07/24-20:57:02.867047  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:36734
+08/07/24-20:57:02.867047  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:36734
+08/07/24-20:57:03.115074  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:36748 -> 13.107.139.11:443
+08/07/24-20:57:03.117754  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:36748 -> 13.107.139.11:443
+08/07/24-20:57:03.144625  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 13.107.139.11:443 -> 192.168.137.172:36756
+08/07/24-20:57:03.144890  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 13.107.139.11:443 -> 192.168.137.172:36742
+08/07/24-20:57:03.148359  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:36748 -> 13.107.139.11:443
+08/07/24-20:57:03.149739  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:36748 -> 13.107.139.11:443
+08/07/24-20:57:03.149928  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:36756 -> 13.107.139.11:443
+08/07/24-20:57:03.151266  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:36748 -> 13.107.139.11:443
+08/07/24-20:57:03.151266  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:36756 -> 13.107.139.11:443
+08/07/24-20:57:03.190043  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:36734 -> 13.107.139.11:443
+08/07/24-20:57:14.675725  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:49044 -> 23.34.79.40:443
+08/07/24-20:57:14.913266  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 23.34.79.40:443 -> 192.168.137.172:49044
+08/07/24-20:57:14.679178  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:49056 -> 23.34.79.40:443
+08/07/24-20:57:14.913815  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 23.34.79.40:443 -> 192.168.137.172:49056
+08/07/24-20:57:14.913815  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 23.34.79.40:443 -> 192.168.137.172:49056
+08/07/24-20:57:14.931756  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.172:49058 -> 23.34.79.40:443
+08/07/24-20:57:14.913266  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 23.34.79.40:443 -> 192.168.137.172:49044
+08/07/24-20:57:15.084299  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 23.34.79.40:443 -> 192.168.137.172:49058
+08/07/24-20:57:15.104458  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.172:49056 -> 23.34.79.40:443
+08/07/24-20:57:26.740234  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 13.107.139.11:443 -> 192.168.137.172:52558
+08/07/24-20:56:22.814391  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:52566
+08/07/24-20:56:22.864585  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:52570
+08/07/24-20:56:22.874688  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:52592
+08/07/24-20:56:22.802574  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 13.107.139.11:443 -> 192.168.137.172:52568
+# INICIO etopen

@@ -1,0 +1,15 @@
+{
+  "fecha": "2026-11-29",
+  "motor": "Snort 2.9.20 GRE (Build 82), Linux x86_64",
+  "modo": "snort -T con la plantilla única config/snort_mobile_base.conf y HOME_NET explícito",
+  "rulesets": {
+    "echap": {"cargadas": 1923, "fallidas": 0},
+    "talos_texto_base": {"cargadas": 10764, "fallidas": 0, "parcial": "No incluye reglas SO ni de preprocesador del paquete."},
+    "talos_texto_cd": {"cargadas": 49414, "fallidas": 0, "parcial": "No incluye reglas SO ni de preprocesador; archivo generado en Linux por bloqueo del archivo Windows. Memoria máxima observada aproximada: 3.8 GB."},
+    "talos_nativo_base": {"cargadas": 16042, "fallidas": 0, "reglas_texto": 10764, "reglas_so": 4830, "reglas_preprocesador": 448, "modulos_so": 36, "prueba": "Usuario normal, configuración completa adaptada con respuesta activa deshabilitada; SO precompilados Ubuntu 22.04 cargados en Ubuntu 24.04 local."},
+    "talos_nativo_cd": {"cargadas": 54693, "fallidas": 0, "reglas_texto": 49414, "reglas_so": 4830, "reglas_preprocesador": 449, "modulos_so": 36, "memoria_maxima_kb_aprox": 4577312, "prueba": "Usuario normal, plantilla Mobile final con preprocesadores requeridos por Talos CD; repetir en la VM final."},
+    "etopen": {"cargadas": 51368, "fallidas": 0},
+    "etopen_cd": {"cargadas": 67519, "fallidas": 0}
+  },
+  "talos_so": "La revisión automática rechazó ejecutar SO como root; se validaron como usuario normal con respuesta activa deshabilitada. La plantilla Mobile final pasó -T con Echap, ET Open base/CD y Talos nativo base/CD. Repetir -T en la VM final con los binarios SO compatibles antes de iniciar PCAPs."
+}

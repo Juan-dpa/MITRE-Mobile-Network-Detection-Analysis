@@ -1,0 +1,82 @@
+# INICIO talos_cd
+05/21/24-13:38:47.429688  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.2.4:44712 -> 34.120.195.249:443
+05/21/24-13:38:48.526922  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 34.120.195.249:443 -> 192.168.2.4:44712
+05/21/24-13:38:48.526922  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 34.120.195.249:443 -> 192.168.2.4:44712
+05/21/24-13:38:48.740652  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 34.120.195.249:443 -> 192.168.2.4:44712
+05/21/24-13:38:48.513545  [**] [119:14:2] (http_inspect) NON-RFC DEFINED CHAR [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.2.4:47862 -> 108.156.133.83:443
+05/21/24-13:38:49.428704  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 108.156.133.83:443 -> 192.168.2.4:47862
+05/21/24-13:38:48.783325  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.2.4:44724 -> 34.120.195.249:443
+05/21/24-13:38:49.437149  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 34.120.195.249:443 -> 192.168.2.4:44724
+05/21/24-13:38:49.437149  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 34.120.195.249:443 -> 192.168.2.4:44724
+05/21/24-13:38:48.976969  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.2.4:45060 -> 108.156.133.87:443
+05/21/24-13:38:49.726078  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 108.156.133.87:443 -> 192.168.2.4:45060
+05/21/24-13:38:48.979762  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.2.4:45064 -> 108.156.133.87:443
+05/21/24-13:38:49.842919  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 108.156.133.87:443 -> 192.168.2.4:45064
+05/21/24-13:38:50.032925  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 108.156.133.87:443 -> 192.168.2.4:45060
+05/21/24-13:38:50.089074  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 108.156.133.87:443 -> 192.168.2.4:45064
+05/21/24-13:38:50.089628  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.2.4:60926 -> 108.156.133.87:443
+05/21/24-13:38:50.769351  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 108.156.133.87:443 -> 192.168.2.4:60926
+05/21/24-13:38:50.769351  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 108.156.133.87:443 -> 192.168.2.4:60926
+05/21/24-13:38:51.024865  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 108.156.133.87:443 -> 192.168.2.4:60926
+05/21/24-13:38:51.025001  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.2.4:55314 -> 108.156.133.97:443
+05/21/24-13:38:51.718903  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 108.156.133.97:443 -> 192.168.2.4:55314
+05/21/24-13:38:51.097121  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.2.4:41348 -> 108.156.133.20:443
+05/21/24-13:38:51.766444  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 108.156.133.20:443 -> 192.168.2.4:41348
+05/21/24-13:38:51.097180  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.2.4:41350 -> 108.156.133.20:443
+05/21/24-13:38:51.770789  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 108.156.133.20:443 -> 192.168.2.4:41350
+05/21/24-13:38:52.200507  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 108.156.133.97:443 -> 192.168.2.4:55314
+05/21/24-13:38:52.981739  [**] [129:12:2] Consecutive TCP small segments exceeding threshold [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.2.4:59176 -> 54.167.155.208:9339
+05/21/24-13:38:55.948827  [**] [129:12:2] Consecutive TCP small segments exceeding threshold [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 54.167.155.208:9339 -> 192.168.2.4:59176
+05/21/24-13:39:49.821889  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 108.156.133.83:443 -> 192.168.2.4:47862
+05/21/24-13:39:52.206044  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 108.156.133.20:443 -> 192.168.2.4:41350
+05/21/24-13:39:52.415408  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 108.156.133.20:443 -> 192.168.2.4:41348
+05/21/24-13:39:52.682666  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.2.4:35114 -> 108.156.133.20:443
+05/21/24-13:39:53.357305  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 108.156.133.20:443 -> 192.168.2.4:35114
+05/21/24-13:39:53.357305  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 108.156.133.20:443 -> 192.168.2.4:35114
+05/21/24-13:40:01.097920  [**] [129:12:2] Consecutive TCP small segments exceeding threshold [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 54.167.155.208:9339 -> 192.168.2.4:59176
+05/21/24-13:42:51.386164  [**] [129:12:2] Consecutive TCP small segments exceeding threshold [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 54.167.155.208:9339 -> 192.168.2.4:59176
+05/21/24-13:43:40.705332  [**] [129:12:2] Consecutive TCP small segments exceeding threshold [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.2.4:59176 -> 54.167.155.208:9339
+05/21/24-13:43:56.785286  [**] [129:12:2] Consecutive TCP small segments exceeding threshold [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 54.167.155.208:9339 -> 192.168.2.4:59176
+05/21/24-13:44:08.291358  [**] [129:12:2] Consecutive TCP small segments exceeding threshold [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 54.167.155.208:9339 -> 192.168.2.4:59176
+05/21/24-13:44:51.813735  [**] [129:12:2] Consecutive TCP small segments exceeding threshold [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 54.167.155.208:9339 -> 192.168.2.4:59176
+05/21/24-13:45:11.952861  [**] [129:12:2] Consecutive TCP small segments exceeding threshold [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 54.167.155.208:9339 -> 192.168.2.4:59176
+05/21/24-13:45:36.651834  [**] [129:12:2] Consecutive TCP small segments exceeding threshold [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 54.167.155.208:9339 -> 192.168.2.4:59176
+05/21/24-13:45:54.637661  [**] [129:12:2] Consecutive TCP small segments exceeding threshold [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 54.167.155.208:9339 -> 192.168.2.4:59176
+05/21/24-13:45:55.105145  [**] [129:12:2] Consecutive TCP small segments exceeding threshold [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 54.167.155.208:9339 -> 192.168.2.4:59176
+05/21/24-13:46:11.831690  [**] [129:12:2] Consecutive TCP small segments exceeding threshold [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 54.167.155.208:9339 -> 192.168.2.4:59176
+05/21/24-13:46:21.415040  [**] [129:12:2] Consecutive TCP small segments exceeding threshold [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.2.4:59176 -> 54.167.155.208:9339
+05/21/24-13:46:25.787802  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.2.4:34294 -> 34.120.195.249:443
+05/21/24-13:46:26.674514  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 34.120.195.249:443 -> 192.168.2.4:34294
+05/21/24-13:46:26.674514  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 34.120.195.249:443 -> 192.168.2.4:34294
+05/21/24-13:46:28.638710  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 34.200.112.22:443 -> 192.168.2.4:39656
+05/21/24-13:46:28.638710  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 34.200.112.22:443 -> 192.168.2.4:39656
+05/21/24-13:46:29.276665  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.2.4:38578 -> 34.200.112.22:443
+05/21/24-13:46:30.355049  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 34.200.112.22:443 -> 192.168.2.4:38578
+05/21/24-13:46:30.355049  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 34.200.112.22:443 -> 192.168.2.4:38578
+05/21/24-13:46:31.768416  [**] [129:12:2] Consecutive TCP small segments exceeding threshold [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 54.167.155.208:9339 -> 192.168.2.4:59176
+05/21/24-13:47:29.143726  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 34.200.112.22:443 -> 192.168.2.4:39656
+05/21/24-13:47:38.279150  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.2.4:39476 -> 108.157.254.38:443
+05/21/24-13:47:39.045912  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 108.157.254.38:443 -> 192.168.2.4:39476
+05/21/24-13:47:39.045912  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 108.157.254.38:443 -> 192.168.2.4:39476
+05/21/24-13:47:42.323381  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.2.4:41016 -> 52.203.205.97:443
+05/21/24-13:47:43.798084  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 52.203.205.97:443 -> 192.168.2.4:41016
+05/21/24-13:47:43.798084  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 52.203.205.97:443 -> 192.168.2.4:41016
+05/21/24-13:48:38.790974  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 108.156.133.20:443 -> 192.168.2.4:35114
+05/21/24-13:48:40.307533  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 34.120.195.249:443 -> 192.168.2.4:34294
+05/21/24-13:48:40.307603  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 34.200.112.22:443 -> 192.168.2.4:38578
+05/21/24-13:48:40.307685  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 108.157.254.38:443 -> 192.168.2.4:39476
+05/21/24-13:48:40.307773  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 52.203.205.97:443 -> 192.168.2.4:41016
+# INICIO etopen_cd
+05/21/24-13:38:47.423127  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 34.120.195.249:443 -> 192.168.2.4:44712
+05/21/24-13:38:48.506746  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 108.156.133.83:443 -> 192.168.2.4:47862
+05/21/24-13:38:48.965904  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 54.167.155.208:9339 -> 192.168.2.4:59176
+05/21/24-13:38:48.968954  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 108.156.133.87:443 -> 192.168.2.4:45060
+05/21/24-13:38:51.013914  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 108.156.133.97:443 -> 192.168.2.4:55314
+05/21/24-13:38:51.089893  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 108.156.133.20:443 -> 192.168.2.4:41348
+05/21/24-13:44:48.717274  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 54.167.155.208:9339 -> 192.168.2.4:59176
+05/21/24-13:44:54.783983  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 108.156.133.20:443 -> 192.168.2.4:35114
+05/21/24-13:46:25.780627  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 34.120.195.249:443 -> 192.168.2.4:34294
+05/21/24-13:46:27.587148  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 34.200.112.22:443 -> 192.168.2.4:39656
+05/21/24-13:47:38.274040  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 108.157.254.38:443 -> 192.168.2.4:39476
+05/21/24-13:47:42.314720  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 52.203.205.97:443 -> 192.168.2.4:41016
+# INICIO echap

@@ -1,0 +1,10 @@
+# INICIO talos
+08/21/26-09:33:27.802911  [**] [129:12:2] Consecutive TCP small segments exceeding threshold [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.40.7.10:47604 -> 185.117.89.238:17185
+08/21/26-09:33:27.805128  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.40.7.10:37912 -> 185.117.89.238:443
+08/21/26-09:33:27.808721  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.117.89.238:443 -> 10.40.7.10:37912
+08/21/26-09:33:27.808721  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.117.89.238:443 -> 10.40.7.10:37912
+08/21/26-09:33:27.817525  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.117.89.238:38538 -> 23.208.220.69:443
+08/21/26-09:33:27.822486  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 23.208.220.69:443 -> 185.117.89.238:38538
+08/21/26-09:33:27.822486  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 23.208.220.69:443 -> 185.117.89.238:38538
+# INICIO etopen
+# INICIO echap

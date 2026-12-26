@@ -1,0 +1,117 @@
+# INICIO talos
+06/03/26-18:50:05.097002  [**] [129:5:1] Bad segment, adjusted size <= 0 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.127.0.35:54784 -> 216.239.36.223:443
+06/03/26-18:50:05.097002  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.127.0.35:54784 -> 216.239.36.223:443
+06/03/26-18:50:05.103340  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 216.239.36.223:443 -> 10.127.0.35:54784
+06/03/26-18:50:05.168224  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.127.0.35:33660 -> 216.239.36.223:443
+06/03/26-18:50:05.239851  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 216.239.36.223:443 -> 10.127.0.35:33660
+06/03/26-18:50:05.239851  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 216.239.36.223:443 -> 10.127.0.35:33660
+06/03/26-18:50:05.305317  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 142.251.29.95:443 -> 10.127.0.35:49734
+06/03/26-18:50:05.310082  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 216.239.36.223:443 -> 10.127.0.35:58016
+06/03/26-18:50:05.369899  [**] [3:19187:7] PROTOCOL-DNS TMG Firewall Client long host entry exploit attempt [**] [Classification: Attempted User Privilege Gain] [Priority: 1] {UDP} 1.1.1.1:53 -> 10.127.0.35:39397
+06/03/26-18:50:05.369262  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.127.0.35:50144 -> 142.251.29.95:443
+06/03/26-18:50:05.439088  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.251.29.95:443 -> 10.127.0.35:50144
+06/03/26-18:50:05.439088  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.251.29.95:443 -> 10.127.0.35:50144
+06/03/26-18:50:05.619296  [**] [3:19187:7] PROTOCOL-DNS TMG Firewall Client long host entry exploit attempt [**] [Classification: Attempted User Privilege Gain] [Priority: 1] {UDP} 1.1.1.1:53 -> 10.127.0.35:63426
+06/03/26-18:50:05.695895  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.127.0.35:50158 -> 142.251.29.95:443
+06/03/26-18:50:05.764362  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.251.29.95:443 -> 10.127.0.35:50158
+06/03/26-18:50:05.764362  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.251.29.95:443 -> 10.127.0.35:50158
+06/03/26-18:50:06.014408  [**] [3:19187:7] PROTOCOL-DNS TMG Firewall Client long host entry exploit attempt [**] [Classification: Attempted User Privilege Gain] [Priority: 1] {UDP} 1.1.1.1:53 -> 10.127.0.35:6308
+06/03/26-18:50:06.079811  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.127.0.35:41422 -> 192.178.223.100:443
+06/03/26-18:50:06.150343  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.178.223.100:443 -> 10.127.0.35:41422
+06/03/26-18:50:06.150343  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.178.223.100:443 -> 10.127.0.35:41422
+06/03/26-18:50:07.983722  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.178.223.95:443 -> 10.127.0.35:38782
+06/03/26-18:50:08.048924  [**] [3:19187:7] PROTOCOL-DNS TMG Firewall Client long host entry exploit attempt [**] [Classification: Attempted User Privilege Gain] [Priority: 1] {UDP} 1.1.1.1:53 -> 10.127.0.35:62512
+06/03/26-18:50:08.006022  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.127.0.35:51904 -> 172.217.76.84:443
+06/03/26-18:50:08.074543  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 172.217.76.84:443 -> 10.127.0.35:51904
+06/03/26-18:50:08.111961  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.127.0.35:40650 -> 142.250.140.95:443
+06/03/26-18:50:08.180012  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.250.140.95:443 -> 10.127.0.35:40650
+06/03/26-18:50:08.180012  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.250.140.95:443 -> 10.127.0.35:40650
+06/03/26-18:50:08.308369  [**] [119:14:2] (http_inspect) NON-RFC DEFINED CHAR [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.127.0.35:42888 -> 89.163.155.33:443
+06/03/26-18:50:08.400684  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 89.163.155.33:443 -> 10.127.0.35:42888
+06/03/26-18:50:08.389739  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.127.0.35:42904 -> 89.163.155.33:443
+06/03/26-18:50:08.481432  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 89.163.155.33:443 -> 10.127.0.35:42904
+06/03/26-18:50:08.074543  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 172.217.76.84:443 -> 10.127.0.35:51904
+06/03/26-18:50:08.681020  [**] [3:19187:7] PROTOCOL-DNS TMG Firewall Client long host entry exploit attempt [**] [Classification: Attempted User Privilege Gain] [Priority: 1] {UDP} 1.1.1.1:53 -> 10.127.0.35:62846
+06/03/26-18:50:08.745565  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.127.0.35:44418 -> 142.250.129.95:443
+06/03/26-18:50:08.815903  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.250.129.95:443 -> 10.127.0.35:44418
+06/03/26-18:50:08.815903  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.250.129.95:443 -> 10.127.0.35:44418
+06/03/26-18:50:08.858960  [**] [3:19187:7] PROTOCOL-DNS TMG Firewall Client long host entry exploit attempt [**] [Classification: Attempted User Privilege Gain] [Priority: 1] {UDP} 1.1.1.1:53 -> 10.127.0.35:31153
+06/03/26-18:50:08.481432  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 89.163.155.33:443 -> 10.127.0.35:42904
+06/03/26-18:50:08.941164  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.127.0.35:42912 -> 89.163.155.33:443
+06/03/26-18:50:09.031425  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 89.163.155.33:443 -> 10.127.0.35:42912
+06/03/26-18:50:09.031425  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 89.163.155.33:443 -> 10.127.0.35:42912
+06/03/26-18:50:08.941622  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.127.0.35:42930 -> 89.163.155.33:443
+06/03/26-18:50:09.035057  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 89.163.155.33:443 -> 10.127.0.35:42930
+06/03/26-18:50:08.941297  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.127.0.35:42918 -> 89.163.155.33:443
+06/03/26-18:50:09.035775  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 89.163.155.33:443 -> 10.127.0.35:42918
+06/03/26-18:50:09.035775  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 89.163.155.33:443 -> 10.127.0.35:42918
+06/03/26-18:50:08.955355  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.127.0.35:42936 -> 89.163.155.33:443
+06/03/26-18:50:09.046931  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 89.163.155.33:443 -> 10.127.0.35:42936
+06/03/26-18:50:08.400684  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 89.163.155.33:443 -> 10.127.0.35:42888
+06/03/26-18:50:09.189742  [**] [3:19187:7] PROTOCOL-DNS TMG Firewall Client long host entry exploit attempt [**] [Classification: Attempted User Privilege Gain] [Priority: 1] {UDP} 1.1.1.1:53 -> 10.127.0.35:27475
+06/03/26-18:50:09.327391  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.127.0.35:47538 -> 142.250.117.95:443
+06/03/26-18:50:09.396571  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.250.117.95:443 -> 10.127.0.35:47538
+06/03/26-18:50:09.396571  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.250.117.95:443 -> 10.127.0.35:47538
+06/03/26-18:50:10.511401  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.127.0.35:46408 -> 216.239.38.223:443
+06/03/26-18:50:10.581642  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 216.239.38.223:443 -> 10.127.0.35:46408
+06/03/26-18:50:10.581642  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 216.239.38.223:443 -> 10.127.0.35:46408
+06/03/26-18:50:12.598211  [**] [3:19187:7] PROTOCOL-DNS TMG Firewall Client long host entry exploit attempt [**] [Classification: Attempted User Privilege Gain] [Priority: 1] {UDP} 1.1.1.1:53 -> 10.127.0.35:18414
+06/03/26-18:50:12.598585  [**] [3:19187:7] PROTOCOL-DNS TMG Firewall Client long host entry exploit attempt [**] [Classification: Attempted User Privilege Gain] [Priority: 1] {UDP} 1.1.1.1:53 -> 10.127.0.35:60877
+06/03/26-18:50:12.598824  [**] [3:19187:7] PROTOCOL-DNS TMG Firewall Client long host entry exploit attempt [**] [Classification: Attempted User Privilege Gain] [Priority: 1] {UDP} 1.1.1.1:53 -> 10.127.0.35:22678
+06/03/26-18:50:12.661787  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.127.0.35:47862 -> 162.159.61.3:443
+06/03/26-18:50:12.729783  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 162.159.61.3:443 -> 10.127.0.35:47862
+06/03/26-18:50:12.663323  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.127.0.35:43658 -> 172.64.41.3:443
+06/03/26-18:50:12.731733  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 172.64.41.3:443 -> 10.127.0.35:43658
+06/03/26-18:50:12.732671  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 162.159.61.3:443 -> 10.127.0.35:47864
+06/03/26-18:50:12.731733  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 172.64.41.3:443 -> 10.127.0.35:43658
+06/03/26-18:50:12.732671  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 162.159.61.3:443 -> 10.127.0.35:47864
+06/03/26-18:50:12.729783  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 162.159.61.3:443 -> 10.127.0.35:47862
+06/03/26-18:50:13.651882  [**] [3:19187:7] PROTOCOL-DNS TMG Firewall Client long host entry exploit attempt [**] [Classification: Attempted User Privilege Gain] [Priority: 1] {UDP} 1.1.1.1:53 -> 10.127.0.35:34641
+06/03/26-18:50:13.717204  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.127.0.35:48350 -> 142.250.140.102:443
+06/03/26-18:50:13.789084  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.250.140.102:443 -> 10.127.0.35:48350
+06/03/26-18:50:15.785035  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.127.0.35:54650 -> 216.239.32.223:443
+06/03/26-18:50:15.860363  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 216.239.32.223:443 -> 10.127.0.35:54650
+06/03/26-18:50:15.860363  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 216.239.32.223:443 -> 10.127.0.35:54650
+06/03/26-18:50:17.683545  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.127.0.35:43294 -> 216.239.34.223:443
+06/03/26-18:50:17.751926  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 216.239.34.223:443 -> 10.127.0.35:43294
+06/03/26-18:50:17.751926  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 216.239.34.223:443 -> 10.127.0.35:43294
+06/03/26-18:50:18.009295  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.127.0.35:43306 -> 216.239.34.223:443
+06/03/26-18:50:18.078642  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 216.239.34.223:443 -> 10.127.0.35:43306
+06/03/26-18:50:25.475565  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.127.0.35:44418 -> 142.250.129.95:443
+06/03/26-18:51:07.777329  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.127.0.35:39724 -> 142.251.30.95:443
+06/03/26-18:51:07.846066  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.251.30.95:443 -> 10.127.0.35:39724
+06/03/26-18:51:07.846066  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.251.30.95:443 -> 10.127.0.35:39724
+06/03/26-18:51:07.975621  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.127.0.35:60008 -> 142.250.151.139:443
+06/03/26-18:51:08.043830  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.250.151.139:443 -> 10.127.0.35:60008
+06/03/26-18:51:08.043830  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.250.151.139:443 -> 10.127.0.35:60008
+06/03/26-18:51:09.140158  [**] [139:1:1] (spp_sdf) SDF Combination Alert [**] [Classification: Senstive Data] [Priority: 2] {PROTO:254} 34.104.35.123 -> 10.127.0.35
+06/03/26-18:50:09.046931  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 89.163.155.33:443 -> 10.127.0.35:42936
+06/03/26-18:51:16.806517  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.127.0.35:42912 -> 89.163.155.33:443
+06/03/26-18:51:16.806580  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.127.0.35:42930 -> 89.163.155.33:443
+06/03/26-18:51:16.806634  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.127.0.35:42904 -> 89.163.155.33:443
+06/03/26-18:51:16.806687  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.127.0.35:42888 -> 89.163.155.33:443
+06/03/26-18:51:16.879357  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.127.0.35:60008 -> 142.250.151.139:443
+06/03/26-18:51:17.396998  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.127.0.35:37898 -> 142.250.151.139:443
+06/03/26-18:51:17.465836  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.250.151.139:443 -> 10.127.0.35:37898
+06/03/26-18:51:17.465836  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.250.151.139:443 -> 10.127.0.35:37898
+06/03/26-18:51:18.946689  [**] [139:1:1] (spp_sdf) SDF Combination Alert [**] [Classification: Senstive Data] [Priority: 2] {PROTO:254} 34.104.35.123 -> 10.127.0.35
+06/03/26-18:51:19.127894  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.127.0.35:37908 -> 142.250.151.139:443
+06/03/26-18:51:19.199197  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.250.151.139:443 -> 10.127.0.35:37908
+06/03/26-18:51:19.199197  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.250.151.139:443 -> 10.127.0.35:37908
+06/03/26-18:51:26.129282  [**] [129:12:2] Consecutive TCP small segments exceeding threshold [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.127.0.35:35884 -> 142.251.151.119:443
+06/03/26-18:51:26.138278  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 142.251.151.119:443 -> 10.127.0.35:35884
+06/03/26-18:51:26.201219  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.127.0.35:54938 -> 142.251.151.119:443
+06/03/26-18:51:26.269322  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.251.151.119:443 -> 10.127.0.35:54938
+06/03/26-18:51:26.269322  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.251.151.119:443 -> 10.127.0.35:54938
+06/03/26-18:51:26.563511  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.127.0.35:46024 -> 216.239.38.223:443
+06/03/26-18:51:26.633539  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 216.239.38.223:443 -> 10.127.0.35:46024
+06/03/26-18:51:26.633539  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 216.239.38.223:443 -> 10.127.0.35:46024
+06/03/26-18:52:09.485587  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.127.0.35:39160 -> 89.163.155.33:443
+06/03/26-18:52:09.574844  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 89.163.155.33:443 -> 10.127.0.35:39160
+06/03/26-18:52:09.574844  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 89.163.155.33:443 -> 10.127.0.35:39160
+06/03/26-18:52:24.100567  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.127.0.35:51970 -> 216.239.38.223:443
+06/03/26-18:52:24.172417  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 216.239.38.223:443 -> 10.127.0.35:51970
+06/03/26-18:52:24.172417  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 216.239.38.223:443 -> 10.127.0.35:51970
+# INICIO etopen
+06/03/26-18:50:12.661787  [**] [1:2027695:4] ET INFO Observed Cloudflare DNS over HTTPS Domain (cloudflare-dns .com in TLS SNI) [**] [Classification: Misc activity] [Priority: 3] {TCP} 10.127.0.35:47862 -> 162.159.61.3:443
+# INICIO echap

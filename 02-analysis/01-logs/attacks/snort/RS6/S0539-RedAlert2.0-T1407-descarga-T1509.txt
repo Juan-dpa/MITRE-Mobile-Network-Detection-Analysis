@@ -1,0 +1,9 @@
+# INICIO talos_cd
+# INICIO etopen_cd
+08/23/26-20:11:05.261390  [**] [1:2002752:4] ET POLICY Reserved Internal IP Traffic [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 172.22.0.1:54214 -> 192.168.56.20:8060
+08/23/26-20:11:05.261390  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 172.22.0.1:54214 -> 192.168.56.20:8060
+08/23/26-20:11:05.261448  [**] [1:2002752:4] ET POLICY Reserved Internal IP Traffic [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.56.20:8060 -> 172.22.0.1:54214
+08/23/26-20:11:05.261448  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.56.20:8060 -> 172.22.0.1:54214
+08/23/26-20:11:05.263103  [**] [1:2006409:8] ET POLICY HTTP POST on unusual Port Possibly Hostile [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 172.22.0.1:54214 -> 192.168.56.20:8060
+08/23/26-20:11:05.268717  [**] [1:2006409:8] ET POLICY HTTP POST on unusual Port Possibly Hostile [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 172.22.0.1:54215 -> 192.168.56.20:8060
+08/23/26-20:11:05.284872  [**] [1:2006409:8] ET POLICY HTTP POST on unusual Port Possibly Hostile [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 172.22.0.1:54216 -> 192.168.56.20:8060
