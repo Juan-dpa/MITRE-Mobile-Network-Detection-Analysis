@@ -1,6 +1,6 @@
 # Corrida IDS `matriz-20261206T134649Z`
 
-Los 76 CSV de Snort y Suricata proceden de esta corrida histórica y son **preliminares**. El [plan de revisión](../../PLAN_REVISION_TUTOR_MOBILE.md) enumera los hallazgos metodológicos pendientes. Ningún PCAP, regla, configuración o métrica de la corrida se corrige modificando aquí sus resultados.
+Los 76 CSV de Snort y Suricata proceden de esta corrida histórica y son **preliminares**. La [auditoría de resultados](../AUDITORIA.md) documenta los hallazgos metodológicos de la corrida. Ningún PCAP, regla, configuración o métrica de la corrida se corrige modificando aquí sus resultados.
 
 ## Salidas
 

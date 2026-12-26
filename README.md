@@ -25,7 +25,5 @@ El estudio se puede descomponer en las siguientes fases:
 - [05-scripts](05-scripts/): ejecución, validación y análisis de resultados IDS.
 - [Tablas 2, 3, 4, 5 MOBILE (con FG-PA).xlsx](<Tablas 2, 3, 4, 5 MOBILE (con FG-PA).xlsx>): libro principal de resultados.
 - [07-mitre](07-mitre/): datos de MITRE ATT&CK Mobile utilizados como referencia.
-- [Plan de revisión del tutor](PLAN_REVISION_TUTOR_MOBILE.md): prioridades, hallazgos contrastados y criterios para corregir y publicar el estudio.
-- [Estructura de publicación Mobile](ESTRUCTURA_PUBLICACION.md): correspondencia con el esquema del TFG anterior, artefactos históricos y límites de reproducción.
 
 Los PCAP benignos externos no se versionan por su tamaño. Su procedencia se conserva en [01-traffic/clear/Fuente.md](01-traffic/clear/Fuente.md). Los objetos grandes publicados se descargan con `git lfs pull`. El código de los laboratorios de generación y las copias de trabajo no forman parte del árbol publicable.
