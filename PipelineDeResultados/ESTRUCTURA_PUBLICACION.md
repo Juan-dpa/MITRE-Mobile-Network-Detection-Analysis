@@ -4,7 +4,7 @@ La referencia para este mapa es `Estructura_del_repositorio.docx`, facilitado po
 
 | Función de la estructura de referencia | Ruta Mobile publicada | Estado |
 | --- | --- | --- |
-| `01-traffic/attacks`, `01-traffic/clear` | `../PCAPs/`, `inventario/pcaps.csv`, `inventario/mapa_ataques_tecnicas.csv` | PCAP preparados e inventario; el marcado manual de flujos sigue pendiente. No se renombran las capturas para simular que existe. |
+| `01-traffic/attacks`, `01-traffic/clear` | `../PCAPs/`, `inventario/pcaps.csv`, `inventario/mapa_ataques_tecnicas.csv` | Se publicaron 33 PCAP de ataque. Los 537 PCAP benignos constan en el inventario, pero están excluidos de Git por tamaño y deben obtenerse del dataset de origen. Falta `Attack_pcaps.csv` con los campos del modelo y falta un CSV de marcado manual por cada captura de ataque. No se renombran las capturas para simular que existen esos ficheros. |
 | `02-analysis/01-logs/attacks`, `clear` | `resultados/matriz-20261206T134649Z/matriz-original.tar.gz`, dentro de `resultados/<motor>/logs/` y `ejecuciones/` | Evidencia histórica íntegra en Git LFS: logs, estados y manifiestos de Snort y Suricata, segregados por motor. FG/PA aún no ejecutados. |
 | `02-analysis/02-alerts/IDs`, `number` | `resultados/matriz-20261206T134649Z/resultados/<motor>/intermedios/` | 76 CSV de firmas, alertas por PCAP y resúmenes. Los CSV históricos de SID no incorporan GID. |
 | `02-analysis/03-pruning` | Código de optimización en `codigo/mobile/` | La poda Mobile requiere corregir los hallazgos del plan y una corrida nueva; no se publican tablas de poda como si estuvieran validadas. |
@@ -21,3 +21,5 @@ Tras clonar, ejecutar `git lfs pull` para obtener los ficheros grandes. El índi
 Las configuraciones de `config/historica/<corrida>/` son una fotografía de la corrida y contienen las rutas de aquella instalación WSL; sus hashes se comparan con los manifiestos de ejecución. Para repetirla en otra máquina se adaptan esas rutas y se vuelve a registrar el nuevo hash, sin sobrescribir la fotografía. `config/ejecucion_wsl.local.json` contiene rutas de máquina y permanece ignorado. La nueva configuración no puede reclamar identidad binaria con la corrida histórica si cambian Snort, Suricata, reglas o dependencias.
 
 El libro Excel está en `../Excel/`, fuera de las entradas del replay. La versión publicada es histórica y sigue sometida a las correcciones metodológicas de `../PLAN_REVISION_TUTOR_MOBILE.md`.
+
+La correspondencia de esta tabla es funcional y no constituye una réplica literal de la jerarquía web. La revisión de resultados IDS puede comenzar con Excel, CSV y logs publicados; la revisión plena de capturas, flujos marcados y reproducción autónoma permanece incompleta por los elementos indicados arriba y por la licencia de Talos Registered.
