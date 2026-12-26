@@ -1,0 +1,18 @@
+{
+  "pcaps": "/ruta/absoluta/al/repositorio/01-traffic",
+  "inventario": "/ruta/absoluta/al/repositorio/02-analysis/metadata/inventario/pcaps.csv",
+  "rulesets": "/ruta/absoluta/al/runtime/rulesets",
+  "resultados": "/ruta/absoluta/al/runtime/resultados",
+  "motores": {
+    "snort": {
+      "binario": "/ruta/absoluta/a/snort-2.9.20/bin/snort",
+      "configuraciones": "/ruta/absoluta/al/runtime/config"
+    },
+    "suricata": {
+      "binario": "/ruta/absoluta/a/suricata-8.0.8/bin/suricata",
+      "bibliotecas": "/ruta/absoluta/a/suricata-8.0.8/lib",
+      "configuracion": "/ruta/absoluta/al/runtime/config/suricata_mobile.yaml"
+    }
+  },
+  "excel": "/ruta/absoluta/al/repositorio/Tablas 2, 3, 4, 5 MOBILE (con FG-PA).xlsx"
+}

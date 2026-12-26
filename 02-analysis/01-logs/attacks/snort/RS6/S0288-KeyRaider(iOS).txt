@@ -1,0 +1,9 @@
+# INICIO talos_cd
+08/21/26-09:32:21.625200  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.28.8.10:40620 -> 17.8.136.178:443
+08/21/26-09:32:21.631165  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 17.8.136.178:443 -> 10.28.8.10:40620
+08/21/26-09:32:21.631165  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 17.8.136.178:443 -> 10.28.8.10:40620
+# INICIO etopen_cd
+08/21/26-09:32:21.613351  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {UDP} 8.8.8.8:53 -> 10.28.8.10:60520
+08/21/26-09:32:21.622595  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 17.8.136.178:443 -> 10.28.8.10:40620
+08/21/26-09:32:21.683503  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 113.10.174.167:80 -> 10.28.8.10:41802
+08/21/26-09:32:21.683831  [**] [1:2012887:2] ET POLICY HTTP POST contains pass= in cleartext [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 10.28.8.10:41802 -> 113.10.174.167:80

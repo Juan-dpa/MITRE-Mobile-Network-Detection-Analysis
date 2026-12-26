@@ -1,0 +1,11 @@
+# INICIO talos_cd
+08/22/26-11:44:18.168107  [**] [129:12:2] Consecutive TCP small segments exceeding threshold [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.230.30.25:25 -> 172.22.0.1:57635
+08/22/26-11:44:18.175763  [**] [1:53431:2] SERVER-MAIL OpenSMTPD smtp_mailaddr command injection attempt [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 172.22.0.1:57635 -> 10.230.30.25:25
+08/22/26-11:44:18.175763  [**] [1:66592:1] SERVER-MAIL OpenSMTPD smtp_mailaddr command injection attempt [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 172.22.0.1:57635 -> 10.230.30.25:25
+08/22/26-11:44:18.177817  [**] [129:12:2] Consecutive TCP small segments exceeding threshold [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 172.22.0.1:57635 -> 10.230.30.25:25
+# INICIO etopen_cd
+08/22/26-11:44:18.110791  [**] [1:2002752:4] ET POLICY Reserved Internal IP Traffic [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 172.22.0.1:57635 -> 10.230.30.25:25
+08/22/26-11:44:18.110791  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 172.22.0.1:57635 -> 10.230.30.25:25
+08/22/26-11:44:18.111665  [**] [1:2002752:4] ET POLICY Reserved Internal IP Traffic [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.230.30.25:25 -> 172.22.0.1:57635
+08/22/26-11:44:18.111665  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.230.30.25:25 -> 172.22.0.1:57635
+08/22/26-11:44:18.175763  [**] [1:2031621:2] ET EXPLOIT Possible OpenSMTPD RCE Inbound (CVE-2020-7247) [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 172.22.0.1:57635 -> 10.230.30.25:25

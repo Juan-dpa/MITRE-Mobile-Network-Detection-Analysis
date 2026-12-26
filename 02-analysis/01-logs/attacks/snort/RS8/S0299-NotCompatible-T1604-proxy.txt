@@ -1,0 +1,11 @@
+# INICIO talos
+08/21/26-09:32:35.138619  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 173.242.124.163:443 -> 10.29.9.10:47978
+08/21/26-09:32:35.138619  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 173.242.124.163:443 -> 10.29.9.10:47978
+08/21/26-09:32:35.562791  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 5.45.65.100:80 -> 10.29.9.10:33274
+08/21/26-09:32:35.583307  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 5.45.65.100:80 -> 10.29.9.10:33274
+08/21/26-09:32:35.734579  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 5.45.65.100:80 -> 10.29.9.10:33274
+08/21/26-09:32:35.735936  [**] [129:12:2] Consecutive TCP small segments exceeding threshold [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.29.9.10:33274 -> 5.45.65.100:80
+08/21/26-09:32:35.736803  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 5.45.65.100:80 -> 10.29.9.10:33274
+08/21/26-09:32:35.562791  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 5.45.65.100:80 -> 10.29.9.10:33274
+# INICIO etopen
+# INICIO echap

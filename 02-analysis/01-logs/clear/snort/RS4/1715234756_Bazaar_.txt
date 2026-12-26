@@ -1,0 +1,420 @@
+05/09/24-06:06:08.114896  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:42446 -> 80.158.58.171:443
+05/09/24-06:06:08.374539  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 80.158.58.171:443 -> 192.168.137.18:42446
+05/09/24-06:06:08.114896  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53458 -> 185.166.104.4:443
+05/09/24-06:06:08.376922  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53458
+05/09/24-06:06:08.376922  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53458
+05/09/24-06:06:08.374539  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 80.158.58.171:443 -> 192.168.137.18:42446
+05/09/24-06:06:08.666074  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:41742 -> 185.166.104.95:443
+05/09/24-06:06:08.886217  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:41742
+05/09/24-06:06:08.683229  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:41740 -> 185.166.104.95:443
+05/09/24-06:06:08.888728  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:41740
+05/09/24-06:06:08.886217  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:41742
+05/09/24-06:06:08.888728  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:41740
+05/09/24-06:06:08.841754  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:41746 -> 185.166.104.95:443
+05/09/24-06:06:09.096973  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:41746
+05/09/24-06:06:08.856452  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:33718 -> 79.127.42.69:443
+05/09/24-06:06:09.100778  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 79.127.42.69:443 -> 192.168.137.18:33718
+05/09/24-06:06:08.856452  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:33716 -> 79.127.42.69:443
+05/09/24-06:06:09.109910  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 79.127.42.69:443 -> 192.168.137.18:33716
+05/09/24-06:06:08.963041  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53486 -> 185.166.104.4:443
+05/09/24-06:06:09.203937  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53486
+05/09/24-06:06:09.096973  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:41746
+05/09/24-06:06:09.100778  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 79.127.42.69:443 -> 192.168.137.18:33718
+05/09/24-06:06:09.109910  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 79.127.42.69:443 -> 192.168.137.18:33716
+05/09/24-06:06:09.203937  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53486
+05/09/24-06:06:09.298037  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:35556 -> 80.158.17.115:443
+05/09/24-06:06:09.514543  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 80.158.17.115:443 -> 192.168.137.18:35556
+05/09/24-06:06:09.514543  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 80.158.17.115:443 -> 192.168.137.18:35556
+05/09/24-06:06:09.687297  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53496 -> 185.166.104.4:443
+05/09/24-06:06:09.942624  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53496
+05/09/24-06:06:09.942624  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53496
+05/09/24-06:06:11.268282  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:41786 -> 185.166.104.95:443
+05/09/24-06:06:11.536936  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:41786
+05/09/24-06:06:11.536936  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:41786
+05/09/24-06:06:11.267339  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:60064 -> 185.166.104.3:443
+05/09/24-06:06:11.602871  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.3:443 -> 192.168.137.18:60064
+05/09/24-06:06:11.267015  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:41784 -> 185.166.104.95:443
+05/09/24-06:06:11.603184  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:41784
+05/09/24-06:06:11.706304  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:41780
+05/09/24-06:06:11.706304  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:41780
+05/09/24-06:06:11.603184  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:41784
+05/09/24-06:06:11.602871  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.3:443 -> 192.168.137.18:60064
+05/09/24-06:06:12.533637  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:35584 -> 80.158.17.115:443
+05/09/24-06:06:12.750546  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 80.158.17.115:443 -> 192.168.137.18:35584
+05/09/24-06:06:12.750546  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 80.158.17.115:443 -> 192.168.137.18:35584
+05/09/24-06:06:19.010754  [**] [1:25521:4] OS-MOBILE Android User-Agent detected [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.137.18:56340 -> 185.166.104.4:80
+05/09/24-06:06:19.009781  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53532 -> 185.166.104.4:443
+05/09/24-06:06:19.224290  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53532
+05/09/24-06:06:19.009781  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53534 -> 185.166.104.4:443
+05/09/24-06:06:19.227763  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53534
+05/09/24-06:06:19.008157  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53530 -> 185.166.104.4:443
+05/09/24-06:06:19.228404  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53530
+05/09/24-06:06:19.224290  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53532
+05/09/24-06:06:19.227763  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53534
+05/09/24-06:06:19.228404  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53530
+05/09/24-06:06:20.345575  [**] [139:1:1] (spp_sdf) SDF Combination Alert [**] [Classification: Senstive Data] [Priority: 2] {PROTO:254} 185.166.104.4 -> 192.168.137.18
+05/09/24-06:06:20.454839  [**] [1:25521:4] OS-MOBILE Android User-Agent detected [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.137.18:56344 -> 185.166.104.4:80
+05/09/24-06:06:20.542214  [**] [1:25521:4] OS-MOBILE Android User-Agent detected [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.137.18:56348 -> 185.166.104.4:80
+05/09/24-06:06:20.558340  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:33892 -> 185.239.107.127:443
+05/09/24-06:06:20.820893  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.239.107.127:443 -> 192.168.137.18:33892
+05/09/24-06:06:20.820893  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.239.107.127:443 -> 192.168.137.18:33892
+05/09/24-06:06:21.608465  [**] [139:1:1] (spp_sdf) SDF Combination Alert [**] [Classification: Senstive Data] [Priority: 2] {PROTO:254} 185.166.104.4 -> 192.168.137.18
+05/09/24-06:06:21.695687  [**] [139:1:1] (spp_sdf) SDF Combination Alert [**] [Classification: Senstive Data] [Priority: 2] {PROTO:254} 185.166.104.4 -> 192.168.137.18
+05/09/24-06:06:24.191717  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:41824 -> 185.166.104.95:443
+05/09/24-06:06:24.448563  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:41824
+05/09/24-06:06:24.448563  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:41824
+05/09/24-06:06:25.578885  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:41828 -> 185.166.104.95:443
+05/09/24-06:06:25.931048  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:41828
+05/09/24-06:06:25.931048  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:41828
+05/09/24-06:06:25.905775  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:41832 -> 185.166.104.95:443
+05/09/24-06:06:26.133513  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:41832
+05/09/24-06:06:26.133513  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:41832
+05/09/24-06:06:48.659738  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53572 -> 185.166.104.4:443
+05/09/24-06:06:48.924822  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53572
+05/09/24-06:06:48.668558  [**] [119:14:2] (http_inspect) NON-RFC DEFINED CHAR [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53576 -> 185.166.104.4:443
+05/09/24-06:06:48.926931  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53576
+05/09/24-06:06:48.926931  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53576
+05/09/24-06:06:48.924822  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53572
+05/09/24-06:07:00.449069  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53580 -> 185.166.104.4:443
+05/09/24-06:07:00.796086  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53580
+05/09/24-06:07:00.796086  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53580
+05/09/24-06:07:04.939238  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:41856 -> 185.166.104.95:443
+05/09/24-06:07:05.217156  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:41856
+05/09/24-06:07:05.217156  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:41856
+05/09/24-06:07:13.186309  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:35654 -> 80.158.17.115:443
+05/09/24-06:07:13.432863  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 80.158.17.115:443 -> 192.168.137.18:35654
+05/09/24-06:07:13.432863  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 80.158.17.115:443 -> 192.168.137.18:35654
+05/09/24-06:07:14.547767  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:33828 -> 79.127.42.69:443
+05/09/24-06:07:14.792496  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 79.127.42.69:443 -> 192.168.137.18:33828
+05/09/24-06:07:14.792496  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 79.127.42.69:443 -> 192.168.137.18:33828
+05/09/24-06:07:15.807151  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:60150 -> 185.166.104.3:443
+05/09/24-06:07:16.055032  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.3:443 -> 192.168.137.18:60150
+05/09/24-06:07:16.055032  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.3:443 -> 192.168.137.18:60150
+05/09/24-06:07:23.009884  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53600 -> 185.166.104.4:443
+05/09/24-06:07:23.358123  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53600
+05/09/24-06:07:23.358123  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53600
+05/09/24-06:07:26.996397  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53604 -> 185.166.104.4:443
+05/09/24-06:07:27.247829  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53604
+05/09/24-06:07:27.247829  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53604
+05/09/24-06:07:28.226342  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53604 -> 185.166.104.4:443
+05/09/24-06:07:28.226342  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53604 -> 185.166.104.4:443
+05/09/24-06:07:28.226342  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53604 -> 185.166.104.4:443
+05/09/24-06:07:28.226342  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53604 -> 185.166.104.4:443
+05/09/24-06:07:28.226342  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53604 -> 185.166.104.4:443
+05/09/24-06:07:28.152400  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53608 -> 185.166.104.4:443
+05/09/24-06:07:28.479229  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53608
+05/09/24-06:07:28.479229  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53608
+05/09/24-06:07:30.103072  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53612 -> 185.166.104.4:443
+05/09/24-06:07:30.378709  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53612
+05/09/24-06:07:30.378709  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53612
+05/09/24-06:07:32.649338  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53616 -> 185.166.104.4:443
+05/09/24-06:07:33.079870  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53616
+05/09/24-06:07:33.079870  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53616
+05/09/24-06:07:36.594165  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:35686 -> 80.158.17.115:443
+05/09/24-06:07:37.176655  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 80.158.17.115:443 -> 192.168.137.18:35686
+05/09/24-06:07:37.176655  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 80.158.17.115:443 -> 192.168.137.18:35686
+05/09/24-06:07:40.048964  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53624 -> 185.166.104.4:443
+05/09/24-06:07:40.308817  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53624
+05/09/24-06:07:40.308817  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53624
+05/09/24-06:07:40.759156  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53628 -> 185.166.104.4:443
+05/09/24-06:07:41.032729  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53628
+05/09/24-06:07:41.032729  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53628
+05/09/24-06:07:41.397344  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53632 -> 185.166.104.4:443
+05/09/24-06:07:41.665029  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53632
+05/09/24-06:07:41.665029  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53632
+05/09/24-06:07:44.535726  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:35702 -> 80.158.17.115:443
+05/09/24-06:07:45.114415  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 80.158.17.115:443 -> 192.168.137.18:35702
+05/09/24-06:07:45.114415  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 80.158.17.115:443 -> 192.168.137.18:35702
+05/09/24-06:07:53.097307  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53624 -> 185.166.104.4:443
+05/09/24-06:07:53.097307  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53624 -> 185.166.104.4:443
+05/09/24-06:07:53.097307  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53624 -> 185.166.104.4:443
+05/09/24-06:07:53.097307  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53624 -> 185.166.104.4:443
+05/09/24-06:07:53.097307  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53624 -> 185.166.104.4:443
+05/09/24-06:07:53.097307  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53624 -> 185.166.104.4:443
+05/09/24-06:07:53.097307  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53624 -> 185.166.104.4:443
+05/09/24-06:07:55.603447  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53646 -> 185.166.104.4:443
+05/09/24-06:07:55.846817  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53646
+05/09/24-06:07:55.846817  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53646
+05/09/24-06:08:01.772034  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53616 -> 185.166.104.4:443
+05/09/24-06:08:01.772034  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53632 -> 185.166.104.4:443
+05/09/24-06:08:01.772034  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53616 -> 185.166.104.4:443
+05/09/24-06:08:01.857380  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53616 -> 185.166.104.4:443
+05/09/24-06:08:01.857380  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53616 -> 185.166.104.4:443
+05/09/24-06:08:01.857380  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53616 -> 185.166.104.4:443
+05/09/24-06:08:01.857380  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53616 -> 185.166.104.4:443
+05/09/24-06:08:01.857380  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53616 -> 185.166.104.4:443
+05/09/24-06:08:01.857380  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53616 -> 185.166.104.4:443
+05/09/24-06:08:01.857380  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53616 -> 185.166.104.4:443
+05/09/24-06:08:01.857380  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53616 -> 185.166.104.4:443
+05/09/24-06:08:01.857380  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53616 -> 185.166.104.4:443
+05/09/24-06:08:01.857380  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53616 -> 185.166.104.4:443
+05/09/24-06:08:01.857580  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53628 -> 185.166.104.4:443
+05/09/24-06:08:01.857580  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53628 -> 185.166.104.4:443
+05/09/24-06:08:01.857580  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53628 -> 185.166.104.4:443
+05/09/24-06:08:01.857580  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53628 -> 185.166.104.4:443
+05/09/24-06:08:01.857778  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53628 -> 185.166.104.4:443
+05/09/24-06:08:01.857778  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53628 -> 185.166.104.4:443
+05/09/24-06:08:01.866980  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53628 -> 185.166.104.4:443
+05/09/24-06:08:01.866980  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53628 -> 185.166.104.4:443
+05/09/24-06:08:05.096615  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53646 -> 185.166.104.4:443
+05/09/24-06:08:05.096615  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53646 -> 185.166.104.4:443
+05/09/24-06:08:05.098275  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53646 -> 185.166.104.4:443
+05/09/24-06:08:05.098275  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53646 -> 185.166.104.4:443
+05/09/24-06:08:05.098275  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53646 -> 185.166.104.4:443
+05/09/24-06:08:05.098275  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53646 -> 185.166.104.4:443
+05/09/24-06:08:13.661475  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53650 -> 185.166.104.4:443
+05/09/24-06:08:13.913213  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53650
+05/09/24-06:08:13.913213  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53650
+05/09/24-06:08:14.721304  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:41926 -> 185.166.104.95:443
+05/09/24-06:08:14.964759  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:41926
+05/09/24-06:08:14.729881  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:41930 -> 185.166.104.95:443
+05/09/24-06:08:14.968258  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:41930
+05/09/24-06:08:14.964759  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:41926
+05/09/24-06:08:14.968258  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:41930
+05/09/24-06:08:30.613671  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:34588 -> 185.143.234.229:443
+05/09/24-06:08:30.748924  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.143.234.229:443 -> 192.168.137.18:34588
+05/09/24-06:08:30.748924  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.143.234.229:443 -> 192.168.137.18:34588
+05/09/24-06:08:46.803129  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:33902 -> 79.127.42.69:443
+05/09/24-06:08:47.037561  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 79.127.42.69:443 -> 192.168.137.18:33902
+05/09/24-06:08:47.037561  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 79.127.42.69:443 -> 192.168.137.18:33902
+05/09/24-06:08:49.201383  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:35740 -> 80.158.17.115:443
+05/09/24-06:08:49.420023  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 80.158.17.115:443 -> 192.168.137.18:35740
+05/09/24-06:08:49.420023  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 80.158.17.115:443 -> 192.168.137.18:35740
+05/09/24-06:09:16.630384  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53688 -> 185.166.104.4:443
+05/09/24-06:09:16.899478  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53688
+05/09/24-06:09:16.899478  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53688
+05/09/24-06:09:33.153407  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:60246 -> 185.166.104.3:443
+05/09/24-06:09:33.392356  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.3:443 -> 192.168.137.18:60246
+05/09/24-06:09:33.392356  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.3:443 -> 192.168.137.18:60246
+05/09/24-06:09:35.860827  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53696 -> 185.166.104.4:443
+05/09/24-06:09:36.154476  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53696
+05/09/24-06:09:35.862796  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53700 -> 185.166.104.4:443
+05/09/24-06:09:36.215457  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53700
+05/09/24-06:09:36.154476  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53696
+05/09/24-06:09:36.215457  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53700
+05/09/24-06:09:39.527759  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:60246 -> 185.166.104.3:443
+05/09/24-06:09:39.528429  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:60246 -> 185.166.104.3:443
+05/09/24-06:09:39.528429  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:60246 -> 185.166.104.3:443
+05/09/24-06:09:39.528429  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:60246 -> 185.166.104.3:443
+05/09/24-06:09:39.528429  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:60246 -> 185.166.104.3:443
+05/09/24-06:09:39.528429  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:60246 -> 185.166.104.3:443
+05/09/24-06:09:39.528670  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:60246 -> 185.166.104.3:443
+05/09/24-06:09:39.528670  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:60246 -> 185.166.104.3:443
+05/09/24-06:09:39.528670  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:60246 -> 185.166.104.3:443
+05/09/24-06:09:39.530369  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:60246 -> 185.166.104.3:443
+05/09/24-06:09:49.869468  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:41976 -> 185.166.104.95:443
+05/09/24-06:09:50.252518  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:41976
+05/09/24-06:09:50.252518  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:41976
+05/09/24-06:10:08.827998  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 185.166.104.4:443 -> 192.168.137.18:53700
+05/09/24-06:10:08.899337  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53700 -> 185.166.104.4:443
+05/09/24-06:10:10.255343  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:33948 -> 79.127.42.69:443
+05/09/24-06:10:10.492878  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 79.127.42.69:443 -> 192.168.137.18:33948
+05/09/24-06:10:10.492878  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 79.127.42.69:443 -> 192.168.137.18:33948
+05/09/24-06:10:23.828555  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 185.166.104.4:443 -> 192.168.137.18:53700
+05/09/24-06:10:23.832466  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53700 -> 185.166.104.4:443
+05/09/24-06:10:25.181844  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53736 -> 185.166.104.4:443
+05/09/24-06:10:25.638382  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53736
+05/09/24-06:10:25.638382  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53736
+05/09/24-06:10:25.588794  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53740 -> 185.166.104.4:443
+05/09/24-06:10:25.858198  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53740
+05/09/24-06:10:25.858198  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53740
+05/09/24-06:10:26.323153  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53744 -> 185.166.104.4:443
+05/09/24-06:10:26.568683  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53744
+05/09/24-06:10:26.847063  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53740 -> 185.166.104.4:443
+05/09/24-06:10:26.847063  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53740 -> 185.166.104.4:443
+05/09/24-06:10:26.847456  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53740 -> 185.166.104.4:443
+05/09/24-06:10:26.847456  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53740 -> 185.166.104.4:443
+05/09/24-06:10:26.847456  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53740 -> 185.166.104.4:443
+05/09/24-06:10:26.847456  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53740 -> 185.166.104.4:443
+05/09/24-06:10:26.847456  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53740 -> 185.166.104.4:443
+05/09/24-06:10:26.847456  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53740 -> 185.166.104.4:443
+05/09/24-06:10:26.847456  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53740 -> 185.166.104.4:443
+05/09/24-06:10:26.847456  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53740 -> 185.166.104.4:443
+05/09/24-06:10:26.568683  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53744
+05/09/24-06:10:26.933626  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53748 -> 185.166.104.4:443
+05/09/24-06:10:27.192607  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53748
+05/09/24-06:10:27.192607  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53748
+05/09/24-06:10:27.676094  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53744 -> 185.166.104.4:443
+05/09/24-06:10:27.676094  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53744 -> 185.166.104.4:443
+05/09/24-06:10:27.676094  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53744 -> 185.166.104.4:443
+05/09/24-06:10:27.676094  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53744 -> 185.166.104.4:443
+05/09/24-06:10:27.676094  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53744 -> 185.166.104.4:443
+05/09/24-06:10:27.676094  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53744 -> 185.166.104.4:443
+05/09/24-06:10:27.676094  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53744 -> 185.166.104.4:443
+05/09/24-06:10:27.677705  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53744 -> 185.166.104.4:443
+05/09/24-06:10:27.677705  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53744 -> 185.166.104.4:443
+05/09/24-06:10:28.717785  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53752 -> 185.166.104.4:443
+05/09/24-06:10:28.962185  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53752
+05/09/24-06:10:28.962185  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53752
+05/09/24-06:10:29.445683  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:42028 -> 185.166.104.95:443
+05/09/24-06:10:29.794705  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42028
+05/09/24-06:10:29.794705  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42028
+05/09/24-06:10:34.566056  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53760 -> 185.166.104.4:443
+05/09/24-06:10:34.914907  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53760
+05/09/24-06:10:34.914907  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53760
+05/09/24-06:10:36.158019  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53764 -> 185.166.104.4:443
+05/09/24-06:10:36.391130  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53764
+05/09/24-06:10:36.391130  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53764
+05/09/24-06:10:38.833134  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 185.166.104.4:443 -> 192.168.137.18:53700
+05/09/24-06:10:38.960419  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53700 -> 185.166.104.4:443
+05/09/24-06:10:39.608559  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:42040 -> 185.166.104.95:443
+05/09/24-06:10:39.823845  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42040
+05/09/24-06:10:39.823845  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42040
+05/09/24-06:10:44.694568  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:41976 -> 185.166.104.95:443
+05/09/24-06:10:44.696839  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:41976 -> 185.166.104.95:443
+05/09/24-06:10:44.701851  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:41976 -> 185.166.104.95:443
+05/09/24-06:10:44.701851  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:41976 -> 185.166.104.95:443
+05/09/24-06:10:44.701851  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:41976 -> 185.166.104.95:443
+05/09/24-06:10:50.781660  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:42044 -> 185.166.104.95:443
+05/09/24-06:10:51.129421  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42044
+05/09/24-06:10:51.129421  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42044
+05/09/24-06:11:20.617841  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53786 -> 185.166.104.4:443
+05/09/24-06:11:20.867989  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53786
+05/09/24-06:11:20.617841  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53788 -> 185.166.104.4:443
+05/09/24-06:11:20.870568  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53788
+05/09/24-06:11:20.734505  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53796 -> 185.166.104.4:443
+05/09/24-06:11:20.973725  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53796
+05/09/24-06:11:20.734505  [**] [119:14:2] (http_inspect) NON-RFC DEFINED CHAR [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53794 -> 185.166.104.4:443
+05/09/24-06:11:20.975090  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53794
+05/09/24-06:11:20.867989  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53786
+05/09/24-06:11:20.870568  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53788
+05/09/24-06:11:20.975090  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53794
+05/09/24-06:11:20.973725  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53796
+05/09/24-06:11:26.587570  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:42072 -> 185.166.104.95:443
+05/09/24-06:11:26.839628  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42072
+05/09/24-06:11:26.586248  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:42076 -> 185.166.104.95:443
+05/09/24-06:11:26.841723  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42076
+05/09/24-06:11:26.839628  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42072
+05/09/24-06:11:26.841723  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42076
+05/09/24-06:11:32.319171  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53688 -> 185.166.104.4:443
+05/09/24-06:11:32.319171  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53688 -> 185.166.104.4:443
+05/09/24-06:11:32.322797  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53688 -> 185.166.104.4:443
+05/09/24-06:11:32.322797  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53688 -> 185.166.104.4:443
+05/09/24-06:11:34.737612  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:35874 -> 80.158.17.115:443
+05/09/24-06:11:34.964539  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 80.158.17.115:443 -> 192.168.137.18:35874
+05/09/24-06:11:34.964539  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 80.158.17.115:443 -> 192.168.137.18:35874
+05/09/24-06:11:46.735087  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53814 -> 185.166.104.4:443
+05/09/24-06:11:46.985503  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53814
+05/09/24-06:11:46.738737  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53818 -> 185.166.104.4:443
+05/09/24-06:11:46.985621  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53818
+05/09/24-06:11:46.985621  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53818
+05/09/24-06:11:46.985503  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53814
+05/09/24-06:11:47.321949  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 185.166.104.4:443 -> 192.168.137.18:53688
+05/09/24-06:11:47.360340  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53688 -> 185.166.104.4:443
+05/09/24-06:11:49.739638  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 185.166.104.4:443 -> 192.168.137.18:53796
+05/09/24-06:11:49.892769  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53796 -> 185.166.104.4:443
+05/09/24-06:11:57.919174  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:42094 -> 185.166.104.95:443
+05/09/24-06:11:58.164944  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42094
+05/09/24-06:11:58.164944  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42094
+05/09/24-06:12:02.196318  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:42098 -> 185.166.104.95:443
+05/09/24-06:12:02.480465  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42098
+05/09/24-06:12:02.480465  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42098
+05/09/24-06:12:07.193902  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53838 -> 185.166.104.4:443
+05/09/24-06:12:07.555879  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53838
+05/09/24-06:12:07.193162  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53836 -> 185.166.104.4:443
+05/09/24-06:12:07.556323  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53836
+05/09/24-06:12:07.193162  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53830 -> 185.166.104.4:443
+05/09/24-06:12:07.556457  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53830
+05/09/24-06:12:07.555879  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53838
+05/09/24-06:12:07.556323  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53836
+05/09/24-06:12:07.556457  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53830
+05/09/24-06:12:08.664084  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:42114 -> 185.166.104.95:443
+05/09/24-06:12:08.913684  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42114
+05/09/24-06:12:08.913684  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42114
+05/09/24-06:12:09.200024  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53846 -> 185.166.104.4:443
+05/09/24-06:12:09.467359  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53846
+05/09/24-06:12:09.207236  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53854 -> 185.166.104.4:443
+05/09/24-06:12:09.469592  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53854
+05/09/24-06:12:09.201410  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53850 -> 185.166.104.4:443
+05/09/24-06:12:09.472115  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53850
+05/09/24-06:12:09.301915  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53858 -> 185.166.104.4:443
+05/09/24-06:12:09.564555  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53858
+05/09/24-06:12:09.469592  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53854
+05/09/24-06:12:09.467359  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53846
+05/09/24-06:12:09.472115  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53850
+05/09/24-06:12:09.564555  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53858
+05/09/24-06:12:10.567444  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:42138 -> 185.166.104.95:443
+05/09/24-06:12:10.793986  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42138
+05/09/24-06:12:10.567444  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:42134 -> 185.166.104.95:443
+05/09/24-06:12:10.794650  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42134
+05/09/24-06:12:10.794650  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42134
+05/09/24-06:12:10.793986  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42138
+05/09/24-06:12:17.344031  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53870 -> 185.166.104.4:443
+05/09/24-06:12:17.592359  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53870
+05/09/24-06:12:17.351438  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53878 -> 185.166.104.4:443
+05/09/24-06:12:17.593903  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53878
+05/09/24-06:12:17.351438  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53876 -> 185.166.104.4:443
+05/09/24-06:12:17.593996  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53876
+05/09/24-06:12:17.593903  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53878
+05/09/24-06:12:17.592359  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53870
+05/09/24-06:12:17.593996  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53876
+05/09/24-06:12:20.893762  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:42154 -> 185.166.104.95:443
+05/09/24-06:12:21.237460  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42154
+05/09/24-06:12:21.237460  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42154
+05/09/24-06:12:21.724978  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 185.143.234.229:443 -> 192.168.137.18:34588
+05/09/24-06:12:21.850535  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:34588 -> 185.143.234.229:443
+05/09/24-06:12:36.731139  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 185.143.234.229:443 -> 192.168.137.18:34588
+05/09/24-06:12:36.750698  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:34588 -> 185.143.234.229:443
+05/09/24-06:12:46.269056  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53886 -> 185.166.104.4:443
+05/09/24-06:12:46.514000  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53886
+05/09/24-06:12:46.272612  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53890 -> 185.166.104.4:443
+05/09/24-06:12:46.518497  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53890
+05/09/24-06:12:46.514000  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53886
+05/09/24-06:12:46.518497  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53890
+05/09/24-06:12:51.735034  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 185.143.234.229:443 -> 192.168.137.18:34588
+05/09/24-06:12:51.897769  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:34588 -> 185.143.234.229:443
+05/09/24-06:13:02.543801  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:34130 -> 79.127.42.69:443
+05/09/24-06:13:02.805394  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 79.127.42.69:443 -> 192.168.137.18:34130
+05/09/24-06:13:02.805394  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 79.127.42.69:443 -> 192.168.137.18:34130
+05/09/24-06:13:09.785048  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:35974 -> 80.158.17.115:443
+05/09/24-06:13:10.022381  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 80.158.17.115:443 -> 192.168.137.18:35974
+05/09/24-06:13:10.022381  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 80.158.17.115:443 -> 192.168.137.18:35974
+05/09/24-06:13:37.461392  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:42204 -> 185.166.104.95:443
+05/09/24-06:13:37.914956  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42204
+05/09/24-06:13:37.455096  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:42196 -> 185.166.104.95:443
+05/09/24-06:13:37.915097  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42196
+05/09/24-06:13:37.455978  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:42200 -> 185.166.104.95:443
+05/09/24-06:13:37.916861  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42200
+05/09/24-06:13:37.914956  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42204
+05/09/24-06:13:37.915097  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42196
+05/09/24-06:13:37.916861  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42200
+05/09/24-06:13:57.720701  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:42208 -> 185.166.104.95:443
+05/09/24-06:13:58.060257  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42208
+05/09/24-06:13:58.060257  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42208
+05/09/24-06:14:16.780364  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 185.166.104.4:443 -> 192.168.137.18:53878
+05/09/24-06:14:16.814140  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53878 -> 185.166.104.4:443
+05/09/24-06:14:29.048920  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:34180 -> 79.127.42.69:443
+05/09/24-06:14:29.288483  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 79.127.42.69:443 -> 192.168.137.18:34180
+05/09/24-06:14:29.288483  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 79.127.42.69:443 -> 192.168.137.18:34180
+05/09/24-06:14:31.790650  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 185.166.104.4:443 -> 192.168.137.18:53878
+05/09/24-06:14:31.850060  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53878 -> 185.166.104.4:443
+05/09/24-06:14:46.793775  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 185.166.104.4:443 -> 192.168.137.18:53878
+05/09/24-06:14:46.606877  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53970 -> 185.166.104.4:443
+05/09/24-06:14:46.873577  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53970
+05/09/24-06:14:46.601282  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53966 -> 185.166.104.4:443
+05/09/24-06:14:46.874610  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53966
+05/09/24-06:14:46.906478  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:53878 -> 185.166.104.4:443
+05/09/24-06:14:46.873577  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53970
+05/09/24-06:14:46.874610  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53966
+05/09/24-06:14:52.749005  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:34180 -> 79.127.42.69:443
+05/09/24-06:14:54.858762  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:42246 -> 185.166.104.95:443
+05/09/24-06:14:55.128162  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42246
+05/09/24-06:14:55.128162  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42246
+05/09/24-06:14:57.377418  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53978 -> 185.166.104.4:443
+05/09/24-06:14:57.698178  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53978
+05/09/24-06:14:57.698178  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53978
+05/09/24-06:15:07.753242  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 79.127.42.69:443 -> 192.168.137.18:34180
+05/09/24-06:15:07.992821  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:34180 -> 79.127.42.69:443
+05/09/24-06:15:22.994784  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 79.127.42.69:443 -> 192.168.137.18:34180
+05/09/24-06:15:23.349724  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:34180 -> 79.127.42.69:443
+05/09/24-06:15:28.677676  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:53982 -> 185.166.104.4:443
+05/09/24-06:15:29.032323  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53982
+05/09/24-06:15:29.032323  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.4:443 -> 192.168.137.18:53982
+05/09/24-06:15:33.198445  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:42258 -> 185.166.104.95:443
+05/09/24-06:15:33.453620  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42258
+05/09/24-06:15:33.453620  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42258
+05/09/24-06:15:37.977717  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.18:42262 -> 185.166.104.95:443
+05/09/24-06:15:38.224777  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42262
+05/09/24-06:15:38.224777  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 185.166.104.95:443 -> 192.168.137.18:42262
+05/09/24-06:15:38.354140  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 79.127.42.69:443 -> 192.168.137.18:34180
+05/09/24-06:15:38.386913  [**] [129:20:1] TCP session without 3-way handshake [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.18:34180 -> 79.127.42.69:443

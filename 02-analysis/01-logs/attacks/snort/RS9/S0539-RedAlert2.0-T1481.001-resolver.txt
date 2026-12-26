@@ -1,0 +1,23 @@
+# INICIO talos_cd
+08/23/26-20:11:02.431103  [**] [1:13249:14] PROTOCOL-DNS dns response for rfc1918 10/8 address detected [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {UDP} 10.230.39.53:53 -> 172.22.0.1:54019
+08/23/26-20:11:02.547159  [**] [1:13249:14] PROTOCOL-DNS dns response for rfc1918 10/8 address detected [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {UDP} 10.230.39.53:53 -> 172.22.0.1:54021
+08/23/26-20:11:02.550181  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 172.22.0.1:54206 -> 10.230.39.11:443
+08/23/26-20:11:02.551499  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.230.39.11:443 -> 172.22.0.1:54206
+08/23/26-20:11:02.551499  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.230.39.11:443 -> 172.22.0.1:54206
+# INICIO etopen_cd
+08/23/26-20:11:02.422861  [**] [1:2002752:4] ET POLICY Reserved Internal IP Traffic [**] [Classification: Potentially Bad Traffic] [Priority: 2] {UDP} 172.22.0.1:54018 -> 10.230.39.53:53
+08/23/26-20:11:02.422861  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {UDP} 172.22.0.1:54018 -> 10.230.39.53:53
+08/23/26-20:11:02.429764  [**] [1:2002752:4] ET POLICY Reserved Internal IP Traffic [**] [Classification: Potentially Bad Traffic] [Priority: 2] {UDP} 10.230.39.53:53 -> 172.22.0.1:54018
+08/23/26-20:11:02.429764  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {UDP} 10.230.39.53:53 -> 172.22.0.1:54018
+08/23/26-20:11:02.434934  [**] [1:2002752:4] ET POLICY Reserved Internal IP Traffic [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.230.39.10:80 -> 172.22.0.1:54205
+08/23/26-20:11:02.434934  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.230.39.10:80 -> 172.22.0.1:54205
+08/23/26-20:11:02.549323  [**] [1:2002752:4] ET POLICY Reserved Internal IP Traffic [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.230.39.11:443 -> 172.22.0.1:54206
+08/23/26-20:11:02.549323  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.230.39.11:443 -> 172.22.0.1:54206
+08/23/26-20:11:02.550181  [**] [1:2031491:2] ET POLICY TLSv1.0 Used in Session [**] [Classification: Misc activity] [Priority: 3] {TCP} 172.22.0.1:54206 -> 10.230.39.11:443
+08/23/26-20:11:02.550181  [**] [1:2020674:4] ET POLICY FREAK Weak Export Suite From Client (CVE-2015-0204) [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 172.22.0.1:54206 -> 10.230.39.11:443
+08/23/26-20:11:02.550181  [**] [1:2020673:3] ET POLICY FREAK Weak Export Suite From Client (CVE-2015-0204) [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 172.22.0.1:54206 -> 10.230.39.11:443
+08/23/26-20:11:02.550181  [**] [1:2020636:4] ET POLICY FREAK Weak Export Suite From Client (CVE-2015-0204) [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 172.22.0.1:54206 -> 10.230.39.11:443
+08/23/26-20:11:02.550181  [**] [1:2020634:4] ET POLICY FREAK Weak Export Suite From Client (CVE-2015-0204) [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 172.22.0.1:54206 -> 10.230.39.11:443
+08/23/26-20:11:02.551499  [**] [1:2071343:1] ET INFO Server Hello with Downgrade Request to TLS 1.1 or Lower [**] [Classification: Misc activity] [Priority: 3] {TCP} 10.230.39.11:443 -> 172.22.0.1:54206
+08/23/26-20:11:02.551499  [**] [1:2071343:1] ET INFO Server Hello with Downgrade Request to TLS 1.1 or Lower [**] [Classification: Misc activity] [Priority: 3] {TCP} 10.230.39.11:443 -> 172.22.0.1:54206
+# INICIO echap

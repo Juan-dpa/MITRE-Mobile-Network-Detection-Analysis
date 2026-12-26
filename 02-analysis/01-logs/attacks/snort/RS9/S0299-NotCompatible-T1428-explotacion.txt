@@ -1,0 +1,19 @@
+# INICIO talos_cd
+08/21/26-09:32:35.841883  [**] [1:19415:6] MALWARE-CNC vsFTPd 2.3.4 backdoor connection [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 10.29.9.10:53588 -> 10.29.9.20:21
+08/21/26-09:32:35.948800  [**] [129:12:2] Consecutive TCP small segments exceeding threshold [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.29.9.20:21 -> 10.29.9.10:53588
+08/21/26-09:32:35.948800  [**] [1:13360:9] APP-DETECT FTP 530 Login failed response [**] [Classification: Misc activity] [Priority: 3] {TCP} 10.29.9.20:21 -> 10.29.9.10:53588
+08/21/26-09:32:35.948800  [**] [1:491:15] PROTOCOL-FTP Bad login [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.29.9.20:21 -> 10.29.9.10:53588
+08/21/26-09:32:36.205373  [**] [1:498:11] INDICATOR-COMPROMISE id check returned root [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.29.9.20:6200 -> 10.29.9.10:60432
+08/21/26-09:32:36.205373  [**] [1:1882:20] INDICATOR-COMPROMISE id check returned userid [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.29.9.20:6200 -> 10.29.9.10:60432
+# INICIO etopen_cd
+08/21/26-09:32:35.738800  [**] [1:2002752:4] ET POLICY Reserved Internal IP Traffic [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.29.9.10:53588 -> 10.29.9.20:21
+08/21/26-09:32:35.738800  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.29.9.10:53588 -> 10.29.9.20:21
+08/21/26-09:32:35.739060  [**] [1:2002752:4] ET POLICY Reserved Internal IP Traffic [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.29.9.20:21 -> 10.29.9.10:53588
+08/21/26-09:32:35.739060  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.29.9.20:21 -> 10.29.9.10:53588
+08/21/26-09:32:35.841883  [**] [1:2013188:4] ET EXPLOIT VSFTPD Backdoor User Login Smiley [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 10.29.9.10:53588 -> 10.29.9.20:21
+08/21/26-09:32:35.841883  [**] [1:2003303:3] ET POLICY FTP Login Attempt (non-anonymous) [**] [Classification: Misc activity] [Priority: 3] {TCP} 10.29.9.10:53588 -> 10.29.9.20:21
+08/21/26-09:32:35.948800  [**] [1:2100491:11] GPL FTP FTP Bad login [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.29.9.20:21 -> 10.29.9.10:53588
+08/21/26-09:32:36.205373  [**] [1:2100498:8] GPL ATTACK_RESPONSE id check returned root [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.29.9.20:6200 -> 10.29.9.10:60432
+08/21/26-09:32:36.205373  [**] [1:2019284:1] ET ATTACK_RESPONSE Output of id command from HTTP server [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.29.9.20:6200 -> 10.29.9.10:60432
+08/21/26-09:32:36.205373  [**] [1:2101882:11] GPL ATTACK_RESPONSE id check returned userid [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.29.9.20:6200 -> 10.29.9.10:60432
+# INICIO echap

@@ -1,0 +1,368 @@
+# INICIO talos_cd
+08/10/24-19:12:13.632054  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.139:46174 -> 216.58.204.234:443
+08/10/24-19:12:13.914428  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46174
+08/10/24-19:12:13.914428  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46174
+08/10/24-19:12:16.711995  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.139:44387 -> 142.251.209.1:443
+08/10/24-19:12:16.885219  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44387
+08/10/24-19:12:16.885219  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44387
+08/10/24-19:12:17.326163  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.139:44389 -> 142.251.209.1:443
+08/10/24-19:12:17.500740  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44389
+08/10/24-19:12:25.748293  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.139:43837 -> 142.251.209.3:443
+08/10/24-19:12:25.895656  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.251.209.3:443 -> 192.168.137.139:43837
+08/10/24-19:12:25.895656  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.251.209.3:443 -> 192.168.137.139:43837
+08/10/24-19:12:17.500740  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44389
+08/10/24-19:14:32.192499  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.139:44394 -> 142.251.209.1:443
+08/10/24-19:14:32.459508  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44394
+08/10/24-19:14:34.545291  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.139:44396 -> 142.251.209.1:443
+08/10/24-19:14:34.726844  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44396
+08/10/24-19:14:34.646268  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.139:45843 -> 216.58.204.138:443
+08/10/24-19:14:34.822897  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 216.58.204.138:443 -> 192.168.137.139:45843
+08/10/24-19:14:34.645997  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.139:44398 -> 142.251.209.1:443
+08/10/24-19:14:34.830761  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44398
+08/10/24-19:14:34.830761  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44398
+08/10/24-19:14:34.822897  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 216.58.204.138:443 -> 192.168.137.139:45843
+08/10/24-19:14:34.726844  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44396
+08/10/24-19:14:32.459508  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44394
+08/10/24-19:15:19.828991  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.139:43849 -> 142.251.209.3:443
+08/10/24-19:15:19.964364  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.251.209.3:443 -> 192.168.137.139:43849
+08/10/24-19:15:19.964364  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.251.209.3:443 -> 192.168.137.139:43849
+08/10/24-19:15:25.277360  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.139:40306 -> 216.58.205.46:443
+08/10/24-19:15:25.611122  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 216.58.205.46:443 -> 192.168.137.139:40306
+08/10/24-19:15:25.277845  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.139:40307 -> 216.58.205.46:443
+08/10/24-19:15:25.626786  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 216.58.205.46:443 -> 192.168.137.139:40307
+08/10/24-19:15:25.611122  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 216.58.205.46:443 -> 192.168.137.139:40306
+08/10/24-19:15:25.626786  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 216.58.205.46:443 -> 192.168.137.139:40307
+08/10/24-19:15:25.849554  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.139:44406 -> 142.251.209.1:443
+08/10/24-19:15:26.115362  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44406
+08/10/24-19:15:26.115362  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44406
+08/10/24-19:15:27.389009  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.139:34768 -> 173.194.6.39:443
+08/10/24-19:15:27.651780  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 173.194.6.39:443 -> 192.168.137.139:34768
+08/10/24-19:15:27.651780  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 173.194.6.39:443 -> 192.168.137.139:34768
+08/10/24-19:15:29.842912  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.139:34770 -> 173.194.6.39:443
+08/10/24-19:15:30.013347  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 173.194.6.39:443 -> 192.168.137.139:34770
+08/10/24-19:15:30.013347  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 173.194.6.39:443 -> 192.168.137.139:34770
+08/10/24-19:15:34.892707  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.139:40436 -> 216.58.204.227:443
+08/10/24-19:15:35.118741  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 216.58.204.227:443 -> 192.168.137.139:40436
+08/10/24-19:15:35.118741  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 216.58.204.227:443 -> 192.168.137.139:40436
+08/10/24-19:16:07.831846  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.139:44317 -> 142.250.180.170:443
+08/10/24-19:16:08.009634  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.250.180.170:443 -> 192.168.137.139:44317
+08/10/24-19:16:08.009634  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.250.180.170:443 -> 192.168.137.139:44317
+08/10/24-19:16:17.568592  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.139:44317 -> 142.250.180.170:443
+08/10/24-19:16:17.668264  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.139:44317 -> 142.250.180.170:443
+08/10/24-19:16:17.668760  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.139:44317 -> 142.250.180.170:443
+08/10/24-19:16:17.670615  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.139:44317 -> 142.250.180.170:443
+08/10/24-19:16:17.670805  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.139:44317 -> 142.250.180.170:443
+08/10/24-19:16:17.671141  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.139:44317 -> 142.250.180.170:443
+08/10/24-19:16:17.671141  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.139:44317 -> 142.250.180.170:443
+08/10/24-19:16:17.671844  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.139:44317 -> 142.250.180.170:443
+08/10/24-19:16:17.671844  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.139:44317 -> 142.250.180.170:443
+08/10/24-19:16:17.672347  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.139:44317 -> 142.250.180.170:443
+08/10/24-19:16:17.672347  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.139:44317 -> 142.250.180.170:443
+08/10/24-19:16:17.672930  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.139:44317 -> 142.250.180.170:443
+08/10/24-19:16:17.672930  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.139:44317 -> 142.250.180.170:443
+08/10/24-19:16:17.770710  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.139:44317 -> 142.250.180.170:443
+08/10/24-19:16:17.771631  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.139:44317 -> 142.250.180.170:443
+08/10/24-19:16:17.772350  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.139:44317 -> 142.250.180.170:443
+08/10/24-19:16:17.772350  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.139:44317 -> 142.250.180.170:443
+08/10/24-19:16:17.772350  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.139:44317 -> 142.250.180.170:443
+08/10/24-19:16:17.772705  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.139:44317 -> 142.250.180.170:443
+08/10/24-19:16:17.772705  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.139:44317 -> 142.250.180.170:443
+08/10/24-19:16:17.773269  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.139:44317 -> 142.250.180.170:443
+08/10/24-19:16:17.773269  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.137.139:44317 -> 142.250.180.170:443
+08/10/24-19:16:18.587294  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.139:46218 -> 216.58.204.234:443
+08/10/24-19:16:18.762835  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:16:18.762835  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.095800  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.095856  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.097897  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.097999  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.098053  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.098097  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.098137  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.098178  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.098218  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.098262  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.098327  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.098388  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.098453  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.098515  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.098578  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.098639  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.098692  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.098746  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.098936  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.098981  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.099004  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.099021  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.099053  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.099096  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.099128  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.099158  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.099188  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.099217  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.099247  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.099329  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.099375  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.099416  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.099459  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.099492  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.099521  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.099563  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.099601  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.099641  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.105490  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.105899  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.186317  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.186578  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.193742  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.193767  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.193781  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.193794  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.193806  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.193818  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.193830  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.193842  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.193854  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.193866  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.193883  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.193896  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.193908  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.193920  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.193932  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.193944  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.193986  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.193999  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.194011  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.194023  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.194035  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.194046  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.194058  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.194070  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.194082  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.194097  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.194109  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.197808  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.197840  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.197855  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.197868  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.197881  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.197893  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.197906  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.197918  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.197931  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.197943  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.197955  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.197972  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.197984  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.197997  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.198009  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.198021  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.198068  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.198092  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.198107  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199219  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199243  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199257  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199269  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199281  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199293  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199306  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199323  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199335  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199347  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199359  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199371  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199382  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199394  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199406  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199418  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199465  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199478  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199494  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199507  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199519  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199530  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199542  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199554  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199566  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199578  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199590  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199602  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199615  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199630  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199642  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199654  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199684  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199697  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199709  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199721  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.199733  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.200024  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.296298  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.298299  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.299732  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.299851  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.299899  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.299942  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.299983  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.300023  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.300063  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.300120  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.300162  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.300214  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.300271  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.300316  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.300358  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.300415  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.300475  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.300533  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.300692  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.300752  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.300794  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.300833  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.300889  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.300931  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.300971  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.301009  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.301048  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.301086  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.301125  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.303795  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.303850  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.303894  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.303936  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.303978  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.304020  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.304064  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.304106  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.304148  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.304190  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.304233  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.304289  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.304332  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.304373  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.304414  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.304455  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.304708  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.304807  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.304871  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.304917  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.304965  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.305022  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.305067  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.305107  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.305150  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.305195  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.305229  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.305288  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.305335  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.305372  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.305405  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.305447  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.305520  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.305568  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.305673  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.305722  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.305768  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.305813  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.305858  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.305915  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.305961  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.306005  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.306052  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.306098  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.306768  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.491175  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.503549  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.503967  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.504070  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.504122  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.504165  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.504209  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.504252  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.504295  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.504337  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.504380  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.504422  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:17:11.504463  [**] [129:4:2] TCP Timestamp is outside of PAWS window [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:19:15.755393  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.139:44438 -> 142.251.209.1:443
+08/10/24-19:19:16.013081  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44438
+08/10/24-19:19:16.013081  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44438
+08/10/24-19:19:26.179179  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.139:52697 -> 142.250.180.138:443
+08/10/24-19:19:26.458752  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.250.180.138:443 -> 192.168.137.139:52697
+08/10/24-19:19:26.458752  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.250.180.138:443 -> 192.168.137.139:52697
+08/10/24-19:19:47.795410  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.139:44443 -> 142.251.209.1:443
+08/10/24-19:19:48.067707  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44443
+08/10/24-19:19:48.067707  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44443
+08/10/24-19:20:29.592092  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.139:44447 -> 142.251.209.1:443
+08/10/24-19:20:29.959238  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44447
+08/10/24-19:20:29.959238  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44447
+08/10/24-19:20:40.138628  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.139:44449 -> 142.251.209.1:443
+08/10/24-19:20:40.289914  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44449
+08/10/24-19:20:40.289914  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44449
+08/10/24-19:20:41.044782  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.139:40470 -> 216.58.204.227:443
+08/10/24-19:20:41.211505  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 216.58.204.227:443 -> 192.168.137.139:40470
+08/10/24-19:20:41.211505  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 216.58.204.227:443 -> 192.168.137.139:40470
+08/10/24-19:21:39.105665  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 192.168.137.139:44453 -> 142.251.209.1:443
+08/10/24-19:21:39.288087  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44453
+08/10/24-19:21:39.288087  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44453
+# INICIO etopen_cd
+08/10/24-19:11:52.696035  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 216.58.204.138:443 -> 192.168.137.139:45786
+08/10/24-19:12:13.581959  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 216.58.204.234:443 -> 192.168.137.139:46174
+08/10/24-19:12:13.914428  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46174
+08/10/24-19:12:13.914428  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46174
+08/10/24-19:12:16.680026  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 142.251.209.1:443 -> 192.168.137.139:44387
+08/10/24-19:12:16.885219  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44387
+08/10/24-19:12:16.885219  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44387
+08/10/24-19:12:17.500740  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44389
+08/10/24-19:12:17.500740  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44389
+08/10/24-19:12:25.697400  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 142.251.209.3:443 -> 192.168.137.139:43837
+08/10/24-19:12:25.895656  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 142.251.209.3:443 -> 192.168.137.139:43837
+08/10/24-19:12:25.895656  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 142.251.209.3:443 -> 192.168.137.139:43837
+08/10/24-19:14:32.459508  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44394
+08/10/24-19:14:32.459508  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44394
+08/10/24-19:14:34.726844  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44396
+08/10/24-19:14:34.726844  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44396
+08/10/24-19:14:34.822897  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 216.58.204.138:443 -> 192.168.137.139:45843
+08/10/24-19:14:34.822897  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 216.58.204.138:443 -> 192.168.137.139:45843
+08/10/24-19:14:34.830761  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44398
+08/10/24-19:14:34.830761  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44398
+08/10/24-19:15:19.964364  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 142.251.209.3:443 -> 192.168.137.139:43849
+08/10/24-19:15:19.964364  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 142.251.209.3:443 -> 192.168.137.139:43849
+08/10/24-19:15:25.201005  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 216.58.205.46:443 -> 192.168.137.139:40306
+08/10/24-19:15:25.611122  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 216.58.205.46:443 -> 192.168.137.139:40306
+08/10/24-19:15:25.611122  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 216.58.205.46:443 -> 192.168.137.139:40306
+08/10/24-19:15:25.626786  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 216.58.205.46:443 -> 192.168.137.139:40307
+08/10/24-19:15:25.626786  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 216.58.205.46:443 -> 192.168.137.139:40307
+08/10/24-19:15:26.115362  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44406
+08/10/24-19:15:26.115362  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44406
+08/10/24-19:15:27.322385  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 173.194.6.39:443 -> 192.168.137.139:34768
+08/10/24-19:15:27.651780  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 173.194.6.39:443 -> 192.168.137.139:34768
+08/10/24-19:15:27.651780  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 173.194.6.39:443 -> 192.168.137.139:34768
+08/10/24-19:15:30.013347  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 173.194.6.39:443 -> 192.168.137.139:34770
+08/10/24-19:15:30.013347  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 173.194.6.39:443 -> 192.168.137.139:34770
+08/10/24-19:15:34.688352  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 216.58.204.227:443 -> 192.168.137.139:40436
+08/10/24-19:15:35.118741  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 216.58.204.227:443 -> 192.168.137.139:40436
+08/10/24-19:15:35.118741  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 216.58.204.227:443 -> 192.168.137.139:40436
+08/10/24-19:16:07.800018  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 142.250.180.170:443 -> 192.168.137.139:44317
+08/10/24-19:16:08.009634  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 142.250.180.170:443 -> 192.168.137.139:44317
+08/10/24-19:16:08.009634  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 142.250.180.170:443 -> 192.168.137.139:44317
+08/10/24-19:16:18.762835  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:16:18.762835  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:18:18.876255  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 216.58.204.234:443 -> 192.168.137.139:46218
+08/10/24-19:19:15.700919  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 142.251.209.1:443 -> 192.168.137.139:44438
+08/10/24-19:19:16.013081  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44438
+08/10/24-19:19:16.013081  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44438
+08/10/24-19:19:26.125520  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 142.250.180.138:443 -> 192.168.137.139:52697
+08/10/24-19:19:26.458752  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 142.250.180.138:443 -> 192.168.137.139:52697
+08/10/24-19:19:26.458752  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 142.250.180.138:443 -> 192.168.137.139:52697
+08/10/24-19:19:48.067707  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44443
+08/10/24-19:19:48.067707  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44443
+08/10/24-19:20:29.959238  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44447
+08/10/24-19:20:29.959238  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44447
+08/10/24-19:20:40.138628  [**] [1:2031491:2] ET POLICY TLSv1.0 Used in Session [**] [Classification: Misc activity] [Priority: 3] {TCP} 192.168.137.139:44449 -> 142.251.209.1:443
+08/10/24-19:20:41.211505  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 216.58.204.227:443 -> 192.168.137.139:40470
+08/10/24-19:20:41.211505  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 216.58.204.227:443 -> 192.168.137.139:40470
+08/10/24-19:21:39.288087  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44453
+08/10/24-19:21:39.288087  [**] [1:2071342:1] ET INFO Server Hello with Downgrade Request to TLS 1.2 [**] [Classification: Misc activity] [Priority: 3] {TCP} 142.251.209.1:443 -> 192.168.137.139:44453
+# INICIO echap

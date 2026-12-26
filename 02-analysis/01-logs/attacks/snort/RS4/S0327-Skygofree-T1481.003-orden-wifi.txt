@@ -1,0 +1,16 @@
+08/21/26-09:32:54.281396  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.32.7.10:47376 -> 172.217.117.4:443
+08/21/26-09:32:54.284442  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 172.217.117.4:443 -> 10.32.7.10:47376
+08/21/26-09:32:54.284442  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 172.217.117.4:443 -> 10.32.7.10:47376
+08/21/26-09:32:54.344444  [**] [129:12:2] Consecutive TCP small segments exceeding threshold [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.32.7.10:59902 -> 172.253.157.188:5228
+08/21/26-09:32:54.350740  [**] [1:50447:1] POLICY-OTHER HTTP request by IPv4 address attempt [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 10.32.7.10:32978 -> 217.194.13.133:80
+08/21/26-09:32:55.944587  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 217.194.13.133:52758 -> 172.217.115.4:443
+08/21/26-09:32:55.947394  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 172.217.115.4:443 -> 217.194.13.133:52758
+08/21/26-09:32:55.947394  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 172.217.115.4:443 -> 217.194.13.133:52758
+08/21/26-09:32:55.951158  [**] [129:12:2] Consecutive TCP small segments exceeding threshold [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 172.253.157.188:5228 -> 10.32.7.10:59902
+08/21/26-09:32:55.956166  [**] [1:50447:1] POLICY-OTHER HTTP request by IPv4 address attempt [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 10.32.7.10:32980 -> 217.194.13.133:80
+08/21/26-09:32:55.959105  [**] [1:50447:1] POLICY-OTHER HTTP request by IPv4 address attempt [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 10.32.7.10:32988 -> 217.194.13.133:80
+08/21/26-09:32:56.402447  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 217.194.13.133:52762 -> 172.217.115.4:443
+08/21/26-09:32:56.404632  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 172.217.115.4:443 -> 217.194.13.133:52762
+08/21/26-09:32:56.404632  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 172.217.115.4:443 -> 217.194.13.133:52762
+08/21/26-09:32:56.411954  [**] [1:50447:1] POLICY-OTHER HTTP request by IPv4 address attempt [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 10.32.7.10:33000 -> 217.194.13.133:80
+08/21/26-09:32:56.428460  [**] [1:50447:1] POLICY-OTHER HTTP request by IPv4 address attempt [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 10.32.7.10:33004 -> 217.194.13.133:80

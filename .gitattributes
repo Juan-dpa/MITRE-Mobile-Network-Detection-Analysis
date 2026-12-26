@@ -1,3 +1,7 @@
-PipelineDeResultados/rulesets/snort/etopen/*.rules filter=lfs diff=lfs merge=lfs -text
-PipelineDeResultados/rulesets/suricata/etopen/*.rules filter=lfs diff=lfs merge=lfs -text
-PipelineDeResultados/resultados/*/matriz-original.tar.gz filter=lfs diff=lfs merge=lfs -text
+03-snort/rules/etopen/*.rules filter=lfs diff=lfs merge=lfs -text
+04-suricata/rules/etopen/*.rules filter=lfs diff=lfs merge=lfs -text
+02-analysis/01-logs/matriz-original.tar.gz filter=lfs diff=lfs merge=lfs -text
+02-analysis/01-logs/**/*.txt -text
+02-analysis/02-alerts/**/*.csv -text
+03-snort/config/historica/** -text
+04-suricata/config/historica/** -text

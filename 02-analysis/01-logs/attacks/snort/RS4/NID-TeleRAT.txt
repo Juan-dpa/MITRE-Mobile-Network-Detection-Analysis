@@ -1,0 +1,10 @@
+08/24/26-11:33:06.515203  [**] [1:63768:1] POLICY-OTHER Telegram Bot API outbound request [**] [Classification: Misc activity] [Priority: 3] {TCP} 172.22.0.1:58545 -> 149.154.167.220:80
+08/24/26-11:33:06.515203  [**] [119:19:2] (http_inspect) LONG HEADER [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 172.22.0.1:58545 -> 149.154.167.220:80
+08/24/26-11:33:09.395733  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 172.22.0.1:58552 -> 149.154.167.220:443
+08/24/26-11:33:09.410467  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 149.154.167.220:443 -> 172.22.0.1:58552
+08/24/26-11:33:09.410467  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 149.154.167.220:443 -> 172.22.0.1:58552
+08/24/26-11:33:16.196990  [**] [1:63768:1] POLICY-OTHER Telegram Bot API outbound request [**] [Classification: Misc activity] [Priority: 3] {TCP} 172.22.0.1:58554 -> 149.154.167.220:80
+08/24/26-11:35:28.508736  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 172.22.0.1:54065 -> 149.154.167.220:443
+08/24/26-11:35:28.508889  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 149.154.167.220:443 -> 172.22.0.1:54065
+08/24/26-11:35:28.508889  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 149.154.167.220:443 -> 172.22.0.1:54065
+08/24/26-11:35:29.872723  [**] [1:63768:1] POLICY-OTHER Telegram Bot API outbound request [**] [Classification: Misc activity] [Priority: 3] {TCP} 172.22.0.1:54066 -> 149.154.167.220:80

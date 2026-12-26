@@ -1,0 +1,12 @@
+# INICIO talos_cd
+08/24/26-10:27:22.228494  [**] [1:31978:5] OS-OTHER Bash CGI environment variable injection attempt [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 172.22.0.1:58997 -> 10.230.31.30:80
+08/24/26-10:27:22.229842  [**] [1:1882:20] INDICATOR-COMPROMISE id check returned userid [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.230.31.30:80 -> 172.22.0.1:58997
+# INICIO etopen_cd
+08/24/26-10:27:22.223652  [**] [1:2002752:4] ET POLICY Reserved Internal IP Traffic [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 172.22.0.1:58997 -> 10.230.31.30:80
+08/24/26-10:27:22.223652  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 172.22.0.1:58997 -> 10.230.31.30:80
+08/24/26-10:27:22.223795  [**] [1:2002752:4] ET POLICY Reserved Internal IP Traffic [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.230.31.30:80 -> 172.22.0.1:58997
+08/24/26-10:27:22.223795  [**] [1:2002749:14] ET POLICY Unallocated IP Space Traffic - Bogon Nets [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.230.31.30:80 -> 172.22.0.1:58997
+08/24/26-10:27:22.228494  [**] [1:2022028:1] ET WEB_SERVER Possible CVE-2014-6271 Attempt [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 172.22.0.1:58997 -> 10.230.31.30:80
+08/24/26-10:27:22.229842  [**] [1:2019284:1] ET ATTACK_RESPONSE Output of id command from HTTP server [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.230.31.30:80 -> 172.22.0.1:58997
+08/24/26-10:27:22.229842  [**] [1:2101882:11] GPL ATTACK_RESPONSE id check returned userid [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.230.31.30:80 -> 172.22.0.1:58997
+08/24/26-10:27:22.229741  [**] [1:2101882:11] GPL ATTACK_RESPONSE id check returned userid [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.230.31.30:80 -> 172.22.0.1:58997

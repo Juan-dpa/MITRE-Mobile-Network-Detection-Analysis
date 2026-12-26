@@ -17,13 +17,15 @@ El estudio se puede descomponer en las siguientes fases:
 
 ## Contenido del repositorio
 
-- [Documentos/Markdowns](Documentos/Markdowns/): objetivos, marco teórico, análisis de las muestras y procedimientos de laboratorio.
-- [Documentos/Memoria-Quarto](Documentos/Memoria-Quarto/): fuentes de la memoria del TFG.
-- [python-labnet](python-labnet/): código y herramientas para preparar los escenarios y capturar sus comunicaciones.
-- [PCAPs](PCAPs/): capturas organizadas por laboratorios Python, Android, SS7, phishing y tráfico benigno.
-- [Excel](Excel/): tablas de trabajo para clasificar las técnicas y recoger los resultados de la comparación.
-- [JSON-MITRE](JSON-MITRE/): datos de MITRE ATT&CK Mobile utilizados como referencia.
+- [06-docs/Markdowns](06-docs/Markdowns/): objetivos, marco teórico y análisis de las muestras.
+- [06-docs/Memoria-Quarto](06-docs/Memoria-Quarto/): fuentes de la memoria del TFG.
+- [01-traffic](01-traffic/): PCAP finales en `attacks/pcaps/new/`, capturas anteriores en `attacks/pcaps/old/` y procedencia del benigno externo en `clear/`.
+- [02-analysis](02-analysis/): logs RS por detector y tipo de tráfico, recuentos CSV, metadatos de la corrida y pruebas de validación.
+- [03-snort](03-snort/) y [04-suricata](04-suricata/): configuraciones y reglas de cada motor.
+- [05-scripts](05-scripts/): ejecución, validación y análisis de resultados IDS.
+- [Tablas 2, 3, 4, 5 MOBILE (con FG-PA).xlsx](<Tablas 2, 3, 4, 5 MOBILE (con FG-PA).xlsx>): libro principal de resultados.
+- [07-mitre](07-mitre/): datos de MITRE ATT&CK Mobile utilizados como referencia.
 - [Plan de revisión del tutor](PLAN_REVISION_TUTOR_MOBILE.md): prioridades, hallazgos contrastados y criterios para corregir y publicar el estudio.
-- [Estructura de publicación Mobile](PipelineDeResultados/ESTRUCTURA_PUBLICACION.md): correspondencia con el esquema del TFG anterior, artefactos históricos y límites de reproducción.
+- [Estructura de publicación Mobile](ESTRUCTURA_PUBLICACION.md): correspondencia con el esquema del TFG anterior, artefactos históricos y límites de reproducción.
 
-Por su tamaño, los datasets de tráfico benigno quedan fuera de Git. Su procedencia se conserva en [PCAPs/Benigno/Fuente.md](PCAPs/Benigno/Fuente.md).
+Los PCAP benignos externos no se versionan por su tamaño. Su procedencia se conserva en [01-traffic/clear/Fuente.md](01-traffic/clear/Fuente.md). Los objetos grandes publicados se descargan con `git lfs pull`. El código de los laboratorios de generación y las copias de trabajo no forman parte del árbol publicable.
