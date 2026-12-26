@@ -1,2 +1,0 @@
-"""Drinik traffic emulator package."""
-
