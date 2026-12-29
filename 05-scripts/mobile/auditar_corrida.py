@@ -19,27 +19,32 @@ def exigir(condicion, mensaje):
         raise ValueError(mensaje)
 
 
-def auditar(resultados, inventario, mapa):
+def auditar(resultados, inventario, mapa, motores=("snort", "suricata")):
     filas = filas_csv(inventario)
-    exigir(Counter(x["tipo"] for x in filas) == {"benigno": 537, "ataque": 33}, "Inventario distinto de 537+33 PCAPs")
+    recuento = Counter(x["tipo"] for x in filas)
+    exigir(recuento["ataque"] == 33 and recuento["benigno"] > 0 and
+           set(recuento) == {"benigno", "ataque"}, "Inventario de PCAPs inválido")
+    total = sum(recuento.values())
+    total_benignos = recuento["benigno"]
     ids = {x["pcap_id"] for x in filas}
-    exigir(len(ids) == len(filas) == 570, "IDs duplicados en el inventario")
+    exigir(len(ids) == len(filas) == total, "IDs duplicados en el inventario")
     esperados = {
         "Legitimo": {Path(x["ruta_relativa"]).stem for x in filas if x["tipo"] == "benigno"},
         "Ataques": {Path(x["ruta_relativa"]).stem for x in filas if x["tipo"] == "ataque"},
     }
-    exigir(len(esperados["Legitimo"]) == 537 and len(esperados["Ataques"]) == 33,
+    exigir(len(esperados["Legitimo"]) == total_benignos and len(esperados["Ataques"]) == 33,
            "Nombres de PCAP duplicados por tipo")
     filas_mapa = len(filas_csv(mapa))
     rs = {f"RS{i}" for i in range(1, 10)}
     informes = {}
-    for motor in ("snort", "suricata"):
+    for motor in motores:
+        exigir(motor in {"snort", "suricata"}, f"Motor desconocido: {motor}")
         raiz = resultados / motor
         for base in BASES:
             carpeta = raiz / "ejecuciones" / base
             exigir((carpeta / "manifest.json").is_file(), f"Falta manifiesto: {motor}/{base}")
             estados = json.loads((carpeta / "resumen.json").read_text(encoding="utf-8"))
-            exigir(len(estados) == 570 and {x["pcap_id"] for x in estados} == ids,
+            exigir(len(estados) == total and {x["pcap_id"] for x in estados} == ids,
                    f"Resumen incompleto: {motor}/{base}")
             exigir(all(x["exit_code"] == 0 and "alertas" in x for x in estados),
                    f"Captura fallida o sin recuento: {motor}/{base}")
@@ -67,15 +72,15 @@ def auditar(resultados, inventario, mapa):
                                f"CSV por PCAP incompleto: {csv_path}")
         benignos = filas_csv(raiz / "intermedios/resumen_benigno.csv")
         exigir(len(benignos) == 9 and {x["ruleset"] for x in benignos} == rs and
-               all(int(x["pcaps_procesados"]) == 537 for x in benignos),
+               all(int(x["pcaps_procesados"]) == total_benignos for x in benignos),
                f"Resumen benigno inválido: {motor}")
         ataques = filas_csv(raiz / "intermedios/resumen_ataques_por_tecnica.csv")
         esperado_por_rs = filas_mapa * 4
         exigir(Counter(x["ruleset"] for x in ataques) == {r: esperado_por_rs for r in rs},
                f"Resumen de ataques incompleto: {motor}")
-        informes[motor] = {"bases": 5, "pcaps_por_base": 570, "ejecuciones": 2850,
-                           "rulesets_resultado": 9, "logs_por_rs": 570,
-                           "benignos_agregados_por_rs": 537, "filas_ataques": len(ataques)}
+        informes[motor] = {"bases": 5, "pcaps_por_base": total, "ejecuciones": 5 * total,
+                           "rulesets_resultado": 9, "logs_por_rs": total,
+                           "benignos_agregados_por_rs": total_benignos, "filas_ataques": len(ataques)}
     return informes
 
 

@@ -7,6 +7,23 @@ El objetivo es ser capaz de mostrar ambas fases en una misma secuencia comunicat
 
 ### Análisis estático
 
+#### Direccionamiento del PCAP publicado
+
+Los PCAP finales del estudio se remapearon después de la captura para evitar que las IP privadas de servicios emulados activen reglas de política. Los comandos, datos del APK y ejemplos históricos que aparecen más abajo describen el laboratorio **original**; no se cambian retroactivamente. Para analizar o citar el PCAP final se usan estas direcciones:
+
+| IP del laboratorio original | IP en el PCAP final |
+| --- | --- |
+| `10.230.30.20` | `11.230.30.20` |
+| `10.230.30.25` | `11.230.30.25` |
+| `10.230.30.53` | `11.230.30.53` |
+
+La transformación conserva paquetes y contenido salvo las direcciones equivalentes de cabecera y, cuando aplica, DNS o literales de aplicación. El mapa y los hashes están en `02-analysis/metadata/inventario/REMAPEO_IPS_PUBLICAS_20261227.md`. Estas IP públicas son sustitutos sintéticos para capturas aisladas, no atribuciones de los servicios reales.
+
+El PCAP final de proxy usa TCP/9002 para SOCKS4, como el escenario descrito abajo. La versión intermedia con TCP/1080 se conserva en `old/`; el cambio y sus hashes figuran en `02-analysis/metadata/inventario/RESTAURACION_PUERTOS_PROXY_20261227.md`. T1509 acompaña a T1604 en esa conexión, como técnica colateral del PCAP.
+
+La trama 43 del PCAP de proxy es un ACK añadido al preparar la captura. No procede del tráfico original ni representa una técnica de ataque.
+
+
 | Artefacto                 | Tipo                                | Identificación                                               | SHA-256                                                            |
 | ------------------------- | ----------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------------ |
 | `DressCode-Reference.apk` | APK de Android con dos archivos DEX | Paquete `cache.system.cleaner`; versión 2.5; API objetivo 22 | `cce98e597f8c21c7ab87d5ecf82601153096614a7041bd9ccebc1104fcd08f87` |

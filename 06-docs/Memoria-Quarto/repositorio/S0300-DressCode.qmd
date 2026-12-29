@@ -4,6 +4,23 @@
 
 ### S0300 -- DressCode
 
+#### Direccionamiento del PCAP publicado
+
+Los PCAP finales del estudio se remapearon después de la captura para evitar que las IP privadas de servicios emulados activen reglas de política. Los comandos, datos del APK y ejemplos históricos que aparecen más abajo describen el laboratorio **original**; no se cambian retroactivamente. Para analizar o citar el PCAP final se usan estas direcciones:
+
+| IP del laboratorio original | IP en el PCAP final |
+| --- | --- |
+| `10.230.30.20` | `11.230.30.20` |
+| `10.230.30.25` | `11.230.30.25` |
+| `10.230.30.53` | `11.230.30.53` |
+
+La transformación conserva paquetes y contenido salvo las direcciones equivalentes de cabecera y, cuando aplica, DNS o literales de aplicación. El mapa y los hashes están en `02-analysis/metadata/inventario/REMAPEO_IPS_PUBLICAS_20261227.md`. Estas IP públicas son sustitutos sintéticos para capturas aisladas, no atribuciones de los servicios reales.
+
+El PCAP final de proxy usa TCP/9002 para SOCKS4, como el escenario descrito abajo. La versión intermedia con TCP/1080 se conserva en `old/`; el cambio y sus hashes figuran en `02-analysis/metadata/inventario/RESTAURACION_PUERTOS_PROXY_20261227.md`. T1509 acompaña a T1604 en esa conexión, como técnica colateral del PCAP.
+
+La trama 43 del PCAP de proxy es un ACK añadido al preparar la captura. No procede del tráfico original ni representa una técnica de ataque.
+
+
 DressCode es una familia de malware para Android que incorpora un proxy usando el protocolo SOCKS. Fue descrito por Trend Micro en su [análisis sobre el impacto potencial de la familia en redes empresariales](https://web.archive.org/web/20211024123823/https://blog.trendmicro.com/trendlabs-security-intelligence/dresscode-potential-impact-enterprises/). La muestra analizada puede convertir el dispositivo infectado en un punto de paso entre el operador y servicios que sean accesibles desde la red de la víctima. Esta capacidad satisface [**T1604 - Proxy Through Victim**](https://attack.mitre.org/techniques/T1604/) y permite construir un flujo para **T1428 - Exploitation of Remote Services**, técnica que [MITRE ATT&CK atribuye expresamente a DressCode](https://attack.mitre.org/software/S0300/). 
 
 ![Uso de un dispositivo infectado por DressCode como proxy para acceder desde el C2 a servicios de la red interna.](<images/Pasted image 20260616122502.png>){#fig-dresscode-pivote fig-alt="Diagrama de un dispositivo Android infectado que conecta el C2 con servidores internos."}

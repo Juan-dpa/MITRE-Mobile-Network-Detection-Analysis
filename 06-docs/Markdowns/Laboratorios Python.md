@@ -1,5 +1,17 @@
 # Laboratorios Python para la generación de PCAP
 
+## Direccionamiento del PCAP publicado
+
+Los PCAP finales del estudio se remapearon después de la captura para evitar que las IP privadas de servicios emulados activen reglas de política. Los comandos, datos del APK y ejemplos históricos que aparecen más abajo describen el laboratorio **original**; no se cambian retroactivamente. Para analizar o citar el PCAP final se usan estas direcciones:
+
+| IP del laboratorio original | IP en el PCAP final |
+| --- | --- |
+| `10.29.9.20` | `11.29.9.20` |
+| `10.106.7.20` | `11.106.7.20` |
+
+La transformación conserva paquetes y contenido salvo las direcciones equivalentes de cabecera y, cuando aplica, DNS o literales de aplicación. El mapa y los hashes están en `02-analysis/metadata/inventario/REMAPEO_IPS_PUBLICAS_20261227.md`. Estas IP públicas son sustitutos sintéticos para capturas aisladas, no atribuciones de los servicios reales.
+
+
 Esta guía centraliza la ejecución de los laboratorios cuyo tráfico se reproduce íntegramente mediante clientes y servidores Python. Los documentos de cada muestra conservan la justificación técnica, las entidades, el direccionamiento y la evidencia que debe aparecer en la captura; aquí se concentra la operativa común, que puede cambiar a medida que evoluciona la automatización.
 
 Los escenarios se ejecutan dentro de Kali WSL sobre topologías aisladas construidas con *network namespaces* e interfaces `veth`. Cada entidad tiene un único nombre lógico, aunque puede disponer de varias combinaciones de dirección, protocolo y puerto. El enrutamiento solo permite los flujos declarados por cada escenario y no proporciona salida a Internet.

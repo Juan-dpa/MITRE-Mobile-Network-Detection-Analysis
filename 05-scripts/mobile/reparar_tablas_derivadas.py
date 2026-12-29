@@ -17,6 +17,7 @@ from openpyxl.formula.translate import Translator
 from openpyxl.utils import get_column_letter
 
 from actualizar_excel_mobile import Q, celda, escribir, hoja, rutas_hojas, serializar_hoja
+from volcar_resultados_excel_integrado import limitar_criterios_cortafuegos
 
 
 MOTORES = {
@@ -196,6 +197,15 @@ def reparar_t2(root, nivel, tabla2, ataques):
                            if col == pct else f"SUM({col}3:{col}10)")
                 poner_formula(root, f"{col}28",
                               f'IF(AND({completos},$D$28>0),{calculo},"")')
+    # La antigua columna de flujos detectados estimaba flujos × detección
+    # por PCAP. Se retira del estudio, también de los rótulos.
+    if nivel < 4:
+        for inicio in (7, 61):
+            for rs in range(9):
+                col = inicio + rs * 6 + 4
+                vaciar_rango(root, range(2, 29), col, col)
+                sid = get_column_letter(inicio + rs * 6 + 2)
+                escribir(root, f"{sid}2", "Suma #SID por PCAP (hist.)")
 
 
 def _col(nombre):
@@ -205,22 +215,19 @@ def _col(nombre):
     return n
 
 
-def metricas_t4(t2, tabla3, col, alerta, distinta, pct, flujo, filas_benignas, pendiente):
+def metricas_t4(t2, tabla3, col, alerta, distinta, pct, filas_benignas, pendiente):
     benignas_alertas, benignas_distintas, fp, tn = filas_benignas
     t = lambda ref: referir_hoja(t2, ref)
     b = lambda ref: referir_hoja(tabla3, ref)
     d28 = t("$D$28")
     base = {
-        6: t(f"{flujo}28"),
         7: f"SUMPRODUCT({t('$D$3:$D$10')},{t(f'{pct}3:{pct}10')})",
-        8: f"$B$3-{col}6",
         9: f"{d28}-{col}7",
         10: t(f"{alerta}28"),
         11: t(f"{distinta}28"),
         12: b(f"{col}{fp}"),
         13: b(f"{col}{tn}"),
         14: b(f"{col}{benignas_alertas}"),
-        15: f'IF(AND(ISNUMBER({col}6),$B$3>0),{col}6/$B$3,"")',
         16: b(f"{col}{benignas_distintas}"),
         17: f'IF(AND(ISNUMBER({col}7),{d28}>0),{col}7/{d28},"")',
         18: f'IF(AND(ISNUMBER({col}12),$B$4>0),{col}12/$B$4,"")',
@@ -228,14 +235,6 @@ def metricas_t4(t2, tabla3, col, alerta, distinta, pct, flujo, filas_benignas, p
         20: (f'IF(AND(ISNUMBER({col}17),ISNUMBER({col}19),'
              f'{col}17>=0,{col}17<=1,{col}19>=0,{col}19<=1),'
              f'SQRT({col}17*(1-{col}19)),"")'),
-        21: f'IF(ISNUMBER({col}15),{col}15,"")',
-        22: f'IF(AND(ISNUMBER({col}6),ISNUMBER({col}12),'
-            f'{col}6+{col}12>0),{col}6/({col}6+{col}12),"")',
-        23: f'IF(ISNUMBER({col}22),{col}22,"")',
-        24: (f'IF(COUNT({col}23,{col}21)=2,'
-             f'IF(SUM({col}23,{col}21)>0,'
-             f'2*({col}23*{col}21)/SUM({col}23,{col}21),""),"")'),
-        25: f'IF(AND(ISNUMBER({col}10),{col}10>0),{col}14/{col}10,"")',
         26: f'IF(AND(ISNUMBER({col}11),{col}11>0),{col}16/{col}11,"")',
     }
     if pendiente:
@@ -257,7 +256,6 @@ def reparar_t4(root, nivel, t2, tabla3):
             alerta = get_column_letter(inicio)
             distinta = get_column_letter(inicio + 1)
             pct = get_column_letter(inicio + 3)
-            flujo = get_column_letter(inicio + 4)
             pendiente = False
         else:
             grupo = FG5_GRUPOS[indice - 11] if nivel == 4 else FG_GRUPOS[indice - 11]
@@ -265,18 +263,17 @@ def reparar_t4(root, nivel, t2, tabla3):
             alerta = get_column_letter(inicio)
             distinta = get_column_letter(inicio + 1)
             pct = grupo[2]
-            flujo = grupo[1]
             pendiente = True
         for fila, expresion in metricas_t4(t2, tabla3, col, alerta, distinta, pct,
-                                          flujo, BENIGNO_FILAS[nivel], pendiente).items():
+                                          BENIGNO_FILAS[nivel], pendiente).items():
             poner_formula(root, f"{col}{fila}", expresion)
-    escribir(root, "A15", "TPR estimada por flujos")
+    vaciar_rango(root, (6, 8, 15, 21, 22, 23, 24, 25), 1, 23)
     escribir(root, "A17", "Detección por filas PCAP")
     escribir(root, "A20", "GM (filas PCAP / flujos benignos)")
-    escribir(root, "A21", "Recall estimado por flujos")
-    escribir(root, "A22", "Precisión estimada por flujos")
-    escribir(root, "A23", "Precisión por flujos (estimación)")
-    escribir(root, "A24", "F1-Score por flujos (estimación)")
+    escribir(root, "A26", "FTTAR (alertas correladas FP / TP)")
+    escribir(root, "A40", "FTTAR (False-to-True Alert Ratio):")
+    escribir(root, "E40", "FTTAR =")
+    escribir(root, "C42", "(salvo FPR y FTTAR, que interesan próximos a 0)")
 
 
 def enlace_t5(t4, col, fila):
@@ -305,20 +302,24 @@ def reparar_t5(root, nivel, t4):
             9: enlace_t5(t4, col, 11),
             10: enlace_t5(t4, col, 14),
             11: enlace_t5(t4, col, 16),
-            12: enlace_t5(t4, col, 25),
+            12: enlace_t5(t4, col, 26),
             13: enlace_t5(t4, col, 26),
-            36: enlace_t5(t4, col, 24),
             37: f'IF(ISNUMBER({col}6),{col}6,"")',
             38: enlace_t5(t4, col, 17),
             39: enlace_t5(t4, col, 10),
             40: enlace_t5(t4, col, 14),
-            41: enlace_t5(t4, col, 25),
+            41: enlace_t5(t4, col, 26),
         }
         if indice >= 11:
             puerta = f"ISNUMBER({t(17)})"
             formulas = {r: f'IF({puerta},{expr},"")' for r, expr in formulas.items()}
         for fila, expresion in formulas.items():
             poner_formula(root, f"{col}{fila}", expresion)
+    vaciar_rango(root, (13, 16, 25, 34, 36, 52, 54, 61), 1, 23)
+    vaciar_rango(root, (51,), 2, 23)
+    escribir(root, "A51", "#Alertas FP (Different/Flow)")
+    for fila in (12, 26, 41, 53):
+        escribir(root, f"A{fila}", "FTTAR (alertas correladas FP / TP)")
     return borradas
 
 
@@ -348,6 +349,9 @@ def reparar(entrada, salida):
                 expandir_compartidas(poda)
                 poda_borrada += reparar_t5(poda, nivel, n_t4)
                 modificadas[rutas[n_t5]] = serializar_hoja(poda)
+        legitimo = hoja(origen, rutas["Tabla 3 (Legítimo)"])
+        limitar_criterios_cortafuegos(rutas, modificadas, legitimo)
+        modificadas[rutas["Tabla 3 (Legítimo)"]] = serializar_hoja(legitimo)
         salida.parent.mkdir(parents=True, exist_ok=True)
         with zipfile.ZipFile(salida, "w") as destino:
             for item in origen.infolist():

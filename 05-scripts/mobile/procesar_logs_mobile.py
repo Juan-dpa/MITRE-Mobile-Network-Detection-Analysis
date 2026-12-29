@@ -13,7 +13,7 @@ from pathlib import Path
 from parametros_mobile import RAIZ, validar_logs_completos
 
 
-SID = re.compile(r"\[\*\*\]\s+\[\d+:(\d+):\d+\]")
+SID = re.compile(r"\[\*\*\]\s+\[(\d+:\d+):\d+\]")
 
 
 def escribir_csv(ruta, cabecera, filas):
@@ -48,10 +48,10 @@ def procesar(logs, salida, inventario):
             por_pcap, sids = contar((logs / rs / tipo).glob("*.log"))
             destino = salida / rs / tipo
             escribir_csv(destino / f"CSV_{rs}.csv", ["Nombre_PCAP", "Alertas_Totales"], por_pcap)
-            orden = sorted(sids.items(), key=lambda item: (-item[1], int(item[0])))
+            orden = sorted(sids.items(), key=lambda item: (-item[1], *map(int, item[0].split(":"))))
             escribir_csv(
                 destino / f"SIDs_{etiqueta}_{rs}.csv",
-                ["SID", "Apariciones_Totales"],
+                ["GID:SID", "Apariciones_Totales"],
                 orden,
             )
 

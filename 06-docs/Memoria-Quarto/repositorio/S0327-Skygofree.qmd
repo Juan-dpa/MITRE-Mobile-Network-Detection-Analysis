@@ -4,6 +4,9 @@
 
 ### S0327 -- Skygofree
 
+> La dirección del AP local `10.32.7.1` permanece privada en el PCAP final: forma parte de la red Wi-Fi controlada y no representa un servicio externo emulado. Las alertas de política ligadas a esa red se informan por separado.
+
+
 Skygofree combina un canal de órdenes basado en Google Cloud Messaging (GCM) con un canal HTTP utilizado para registrar el dispositivo, resolver el panel activo de C&C y comunicar resultados. Estas capacidades se encuentran contextualizadas en el [análisis de Skygofree publicado por Kaspersky](https://securelist.com/skygofree-following-in-the-footsteps-of-hackingteam/83603/). La capacidad estudiada permite también que el operador remita además los parámetros de una red Wi-Fi y que la aplicación la añada a la configuración de Android y solicite su activación.
 
 ![Arquitectura de comunicación de Skygofree: órdenes mediante GCM y registro, resolución del panel, confirmaciones y resultados mediante HTTP.](<images/Imagen de Codex 1 sept 2026, 23_55_01.png>){#fig-skygofree-arquitectura fig-alt="Diagrama con el panel C2, la infraestructura GCM, el panel HTTP y la víctima Android de Skygofree."}

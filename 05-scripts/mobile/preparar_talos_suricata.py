@@ -13,6 +13,7 @@ from pathlib import Path
 
 INICIO = re.compile(r"^\s*(alert|drop|reject|log|pass|sdrop)\s+", re.IGNORECASE)
 SID = re.compile(r"\bsid\s*:\s*(\d+)\s*;")
+MENSAJE_RETIRADA = re.compile(r'\bmsg\s*:\s*"\s*DELETED\b')
 
 
 def extraer(archivo, modo):
@@ -20,7 +21,7 @@ def extraer(archivo, modo):
     sids = set()
     informe = {"modo": modo, "archivos_texto": 0, "reglas_activas": 0, "reglas_descomentadas": 0,
                "reglas_so_excluidas": 0, "reglas_preproc_excluidas": 0, "duplicadas": 0,
-               "sin_sid": 0, "deleted_excluidas": 0}
+               "sin_sid": 0, "deleted_excluidas": 0, "deleted_mensaje_excluidas": 0}
     with tarfile.open(archivo, "r:gz") as tar:
         for miembro in tar.getmembers():
             if not miembro.isfile() or not miembro.name.endswith(".rules"):
@@ -49,6 +50,9 @@ def extraer(archivo, modo):
                 continue
             informe["archivos_texto"] += 1
             for regla, descomentada in candidatas:
+                if MENSAJE_RETIRADA.search(regla):
+                    informe["deleted_mensaje_excluidas"] += 1
+                    continue
                 sid = SID.search(regla)
                 if not sid:
                     informe["sin_sid"] += 1

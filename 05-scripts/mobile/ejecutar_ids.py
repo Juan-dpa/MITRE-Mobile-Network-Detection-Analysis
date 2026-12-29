@@ -16,8 +16,8 @@ from eventos import cargar_mapa, convertir_eve, normalizar_snort
 
 RS_BASE = {"talos": "RS1", "etopen": "RS2", "talos_cd": "RS4", "etopen_cd": "RS5", "echap": "RS7"}
 REGLAS_ESPERADAS = {
-    "snort": {"talos": 16042, "etopen": 51368, "talos_cd": 54693, "etopen_cd": 67519, "echap": 1923},
-    "suricata": {"talos": 10719, "etopen": 51826, "talos_cd": 48872, "etopen_cd": 68011, "echap": 994},
+    "snort": {"talos": 16042, "etopen": 51368, "talos_cd": 54693, "etopen_cd": 67383, "echap": 1923},
+    "suricata": {"talos": 10719, "etopen": 51826, "talos_cd": 48872, "etopen_cd": 67875, "echap": 994},
 }
 
 

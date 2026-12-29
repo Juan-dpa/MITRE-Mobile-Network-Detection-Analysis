@@ -1,7 +1,7 @@
 ruta,bytes,sha256,publicacion,origen
 02-analysis/01-logs/matriz-original.tar.gz,191215606,03450e23ca88f24fd39347c861cf76404caea8dab79d0cfbafd507422e4ce669,lfs,Evidencia original
-02-analysis/metadata/inventario/README_RECUENTOS_ATAQUES.md,4112,ccba7b25acbb6c6af415a7f24ee14f0e867f7954e37f3e7d71727c4575e34bad,git,Criterio y limites de los recuentos
-02-analysis/metadata/inventario/recuentos_ataques_pcap.csv,3639,db066f002aad6b65fc7b946da994fd1f32b0d2d23a5a219c98877a469343fa41,git,Recuentos de mensajes e instancias por PCAP
+02-analysis/metadata/inventario/README_RECUENTOS_ATAQUES.md,5507,39eae582a6b62831d3dfe0c7cd864880b49f3d8c008c4d464c56d33d5f32b895,git,Criterio y limites de los recuentos
+02-analysis/metadata/inventario/recuentos_ataques_pcap.csv,4015,e4db8f463caf73f7b675e709941036495c23e5ecc0d1b81a7bbff1768ab2f986,git,Recuentos de mensajes e instancias por PCAP
 02-analysis/validacion/evidencia_validacion_2026.tar.gz,1015595,f5c8ef48a4c064e846e6a1019f5bedf974b5eec8ad553c1149dce59ca793beb6,git,Pruebas previas
 03-snort/config/historica/matriz-20261206T134649Z/manifest.json,383,29390985d81b3c5a71ab8f8ef8e5b46acbffff4b8cdf0d978bc1efb77c34639f,git,Configuración histórica
 03-snort/config/historica/matriz-20261206T134649Z/snort_echap.conf,25224,acaccf25bf6e9400b20915bad848e9413e9d7342b3a0257a3de014bb65dcccfa,git,Configuración histórica
@@ -24,4 +24,6 @@ ruta,bytes,sha256,publicacion,origen
 04-suricata/rules/etopen/emerging-all.rules.tar.gz,4212502,9a189797f99ae34a73c2b5388cae556617cb6f2dea5660bb7f4d4e58a170a18e,git,ET Open
 04-suricata/rules/talos/talos-candidato.rules,6253639,8845a1ca092a87ad1185657f28024cfabc33b3a46c284adeeab1a1116bb253c3,local-restricted,Talos Registered
 04-suricata/rules/talos/talos-validado.rules,6225031,a8ae4e1715782805644e5ef17a1b75be65e646f7c55f8e50552ac77c844bc235,local-restricted,Talos Registered
-"Tablas 2, 3, 4, 5 MOBILE (con FG-PA).xlsx",5487636,1604879229100a4e07ea4f81ff391fa540b146500ad33ed505aa0cbf6a77a57d,git,Libro Mobile de resultados
+"Tablas 2, 3, 4, 5 MOBILE (con FG-PA).xlsx",5488102,e084f6336d0945cd509a816f8a89d3b9b06cf2d77ecd95d2de137d7fcb71b8e5,git,Libro Mobile de resultados
+02-analysis/metadata/inventario/recuentos_flujos_ataque.csv,6432,0a2e2ca6b281b9cc22284db048da2760e0a6b67af2c0044d103e1e8a0d5c80e2,git,Flujos de ataque por PCAP
+05-scripts/mobile/validar_recuento_flujos_ataque.py,2363,f8607248cc0af77ed28ffed3b94bd96c58d7f9ee30fff2bd9668f0015786ca63,git,Validación de flujos de ataque

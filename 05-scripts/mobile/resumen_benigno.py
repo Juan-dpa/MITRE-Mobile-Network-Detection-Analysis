@@ -7,7 +7,7 @@ from pathlib import Path
 from parametros_mobile import RAIZ, nombres_pcaps
 
 
-SID = re.compile(r"\[\*\*\]\s+\[\d+:(\d+):\d+\]")
+SID = re.compile(r"\[\*\*\]\s+\[(\d+:\d+):\d+\]")
 PRIORIDAD = re.compile(r"\[Priority:\s*(\d+)\]", re.IGNORECASE)
 FLUJO = re.compile(r"\{(.*?)\}\s+(\S+)\s+->\s+(\S+)")
 

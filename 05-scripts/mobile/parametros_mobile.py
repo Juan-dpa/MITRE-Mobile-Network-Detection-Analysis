@@ -24,6 +24,8 @@ def nombres_pcaps(inventario=INVENTARIO / "pcaps.csv"):
     nombres = {"Ataques": set(), "Legitimo": set()}
     with Path(inventario).open(newline="", encoding="utf-8") as archivo:
         for fila in csv.DictReader(archivo):
+            if fila["tipo"] not in {"benigno", "ataque"}:
+                raise ValueError(f"Tipo de PCAP desconocido: {fila['tipo']!r}")
             tipo = "Legitimo" if fila["tipo"] == "benigno" else "Ataques"
             nombre = Path(fila["ruta_relativa"]).stem + ".log"
             if nombre in nombres[tipo]:

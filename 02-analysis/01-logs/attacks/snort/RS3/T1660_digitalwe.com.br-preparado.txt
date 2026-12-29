@@ -1,0 +1,6 @@
+# INICIO talos
+12/23/26-23:17:34.994982  [**] [119:33:2] (http_inspect) UNESCAPED SPACE IN HTTP URI [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 10.127.0.8:48124 -> 50.116.87.74:443
+12/23/26-23:17:35.402101  [**] [120:18:3] (http_inspect) PROTOCOL-OTHER HTTP server response before client request  [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 50.116.87.74:443 -> 10.127.0.8:48124
+12/23/26-23:17:35.402101  [**] [120:3:2] (http_inspect) NO CONTENT-LENGTH OR TRANSFER-ENCODING IN HTTP RESPONSE [**] [Classification: Unknown Traffic] [Priority: 3] {TCP} 50.116.87.74:443 -> 10.127.0.8:48124
+12/23/26-23:17:43.535083  [**] [129:15:2] Reset outside window [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 10.127.0.8:48124 -> 50.116.87.74:443
+# INICIO etopen

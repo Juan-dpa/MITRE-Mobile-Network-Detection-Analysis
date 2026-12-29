@@ -1,0 +1,7 @@
+# Hallazgo 25: identificar cada alerta Snort por GID:SID
+
+En los logs, `[GID:SID:rev]` identifica la regla o el evento. Los procesadores anteriores descartaban GID y agrupaban solo por SID. En los benignos históricos RS1, RS4 y RS9 se observaron cinco SID compartidos por GID distintos; por ejemplo, **119:14** y **129:14** se contaban como un único «SID 14». Esto puede reducir el número de firmas distintas y mezclar las listas de poda, aunque no cambia el número bruto de líneas de alerta.
+
+Se cambió la lectura de logs en `procesar_logs_mobile.py`, `resumen_benigno.py`, `resumen_ataques_mobile.py`, `preparar_metricas_excel.py`, `genera_tablas_intermedias_legitimo.py` y los dos optimizadores Snort. Las claves de firma pasan a ser cadenas `GID:SID`; el nuevo CSV de frecuencias usa esa cabecera y el optimizador G-Mean etiqueta así sus firmas eliminadas. Una prueba pequeña con dos alertas del mismo flujo y SID, pero GID distintos, produjo dos identificadores distintos en los cuatro procesadores principales. Los scripts modificados compilan.
+
+Los CSV y el Excel **ya publicados siguen siendo históricos** y aún contienen las cifras anteriores. No se han reescrito desde los logs antiguos: además de este cambio, varias capturas y reglas ya cambiaron. Al preparar los resultados definitivos hay que regenerar los intermedios desde la nueva corrida, usar `GID:SID` también en las tablas y podas, y comprobar que las alertas brutas permanecen separadas de las firmas únicas. No se lanzó replay en este hallazgo.

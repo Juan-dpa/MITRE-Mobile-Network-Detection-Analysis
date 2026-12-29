@@ -1,5 +1,30 @@
 # Laboratorios Android sobre topologías veth
 
+## Direccionamiento del PCAP publicado
+
+Los PCAP finales del estudio se remapearon después de la captura para evitar que las IP privadas de servicios emulados activen reglas de política. Los comandos, datos del APK y ejemplos históricos que aparecen más abajo describen el laboratorio **original**; no se cambian retroactivamente. Para analizar o citar el PCAP final se usan estas direcciones:
+
+| IP del laboratorio original | IP en el PCAP final |
+| --- | --- |
+| `10.230.30.20` | `11.230.30.20` |
+| `10.230.30.25` | `11.230.30.25` |
+| `10.230.30.53` | `11.230.30.53` |
+| `10.230.31.11` | `11.230.31.11` |
+| `10.230.31.20` | `11.230.31.20` |
+| `10.230.31.30` | `11.230.31.30` |
+| `10.230.31.53` | `11.230.31.53` |
+| `10.230.35.20` | `11.230.35.20` |
+| `10.230.35.53` | `11.230.35.53` |
+| `10.230.39.10` | `11.230.39.10` |
+| `10.230.39.11` | `11.230.39.11` |
+| `10.230.39.53` | `11.230.39.53` |
+| `10.230.70.20` | `11.230.70.20` |
+| `10.230.70.53` | `11.230.70.53` |
+| `192.168.56.20` | `193.168.56.20` |
+
+La transformación conserva paquetes y contenido salvo las direcciones equivalentes de cabecera y, cuando aplica, DNS o literales de aplicación. El mapa y los hashes están en `02-analysis/metadata/inventario/REMAPEO_IPS_PUBLICAS_20261227.md`. Estas IP públicas son sustitutos sintéticos para capturas aisladas, no atribuciones de los servicios reales.
+
+
 Los laboratorios Android mantienen la muestra original dentro de Android Emulator sobre Windows y trasladan a Kali WSL el DNS, el C2 y los demás participantes controlados. El motor comparte con los laboratorios Python la creación de *network namespaces*, interfaces veth, rutas, reglas de flujo y capturas, pero sustituye el cliente automático por una sesión interactiva.
 
 La dirección de origen producida por el NAT del emulador se conserva sin traducción. Windows instala rutas `/32` hacia Kali para cada servidor declarado, por lo que el PCAP mantiene las direcciones asignadas al C2, al DNS, al operador y a los objetivos. Un conjunto temporal de reglas de Windows Firewall limita los ejecutables del emulador a esas direcciones: el complemento IPv4 se expresa mediante prefijos CIDR y direcciones individuales compatibles con el proveedor de Windows. IPv6 queda fuera de la política porque no interviene en estos laboratorios. Las rutas se crean en `ActiveStore` y no sobreviven a un reinicio.

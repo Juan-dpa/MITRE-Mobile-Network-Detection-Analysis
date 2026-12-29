@@ -4,6 +4,32 @@
 
 ### T1430.002 -- Impersonate SS7 Nodes
 
+#### Capturas finales del estudio
+
+| Artefacto | Tipo | SHA-256 |
+| --- | --- | --- |
+| `T1430.002-Location_Tracking-MAP1.pcapng` | PCAPNG final (ATI) | `d0a803ff54a473f9cd9efe52b7f01e87e3bed83321cbd1e23a26222155ab6dfb` |
+| `T1430.002-Location_Tracking-MAP2.pcapng` | PCAPNG final (PSI) | `a14a17acfb3f6ffda8627344c2362613ce2a7c507d7ad73169c17b1429596443` |
+| `T1430.002-Location_Tracking-MAP3.pcapng` | PCAPNG final (SMS) | `ad99a514abf19da573a42dd7b90c5473684c066893859f247b0ae33efb845092` |
+
+El SHA-256 identifica la captura publicada, no la muestra o el simulador.
+
+#### Direccionamiento del PCAP publicado
+
+Los PCAP finales del estudio se remapearon después de la captura para evitar que las IP privadas de servicios emulados activen reglas de política. Los comandos, datos del APK y ejemplos históricos que aparecen más abajo describen el laboratorio **original**; no se cambian retroactivamente. Para analizar o citar el PCAP final se usan estas direcciones:
+
+| IP del laboratorio original | IP en el PCAP final |
+| --- | --- |
+| `10.77.1.1` | `11.77.1.1` |
+| `10.77.2.1` | `11.77.2.1` |
+| `10.77.3.1` | `11.77.3.1` |
+| `10.77.4.1` | `11.77.4.1` |
+| `10.77.5.1` | `11.77.5.1` |
+| `10.77.6.1` | `11.77.6.1` |
+
+La transformación conserva paquetes y contenido salvo las direcciones equivalentes de cabecera y, cuando aplica, DNS o literales de aplicación. El mapa y los hashes están en `02-analysis/metadata/inventario/REMAPEO_IPS_PUBLICAS_20261227.md`. Estas IP públicas son sustitutos sintéticos para capturas aisladas, no atribuciones de los servicios reales.
+
+
 El marco MITRE ATT&CK clasifica el uso malicioso de las redes de telefonía para el rastreo de ubicación de abonados bajo esta técnica específica ([T1430.002](https://attack.mitre.org/techniques/T1430/002/)). La seguridad en redes de telecomunicaciones abarca un campo de estudio vasto y complejo debido a la coexistencia en producción de múltiples generaciones tecnológicas, sustentadas principalmente por los protocolos **SS7 (2G/3G)**, **Diameter (4G)** y la **Arquitectura Basada en Servicios de 5G (SBA)**.
 
 De todas, SS7 sigue siendo [la amenaza principal](https://www.enea.com/insights/year-in-review-key-insights-from-the-global-signaling-threat-landscape/) y más explotada, a pesar de ser una tecnología en [proceso de retiro](https://ieeexplore.ieee.org/document/11580005) en numerosos países (España incluida). Esto se debe a que los servicios de **Roaming**

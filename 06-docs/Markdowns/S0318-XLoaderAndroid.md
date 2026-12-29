@@ -24,6 +24,22 @@ El análisis se apoya en la APK original y en su exportado de JADX:
 
 ### División de canales de red
 
+#### Direccionamiento del PCAP publicado
+
+Los PCAP finales del estudio se remapearon después de la captura para evitar que las IP privadas de servicios emulados activen reglas de política. Los comandos, datos del APK y ejemplos históricos que aparecen más abajo describen el laboratorio **original**; no se cambian retroactivamente. Para analizar o citar el PCAP final se usan estas direcciones:
+
+| IP del laboratorio original | IP en el PCAP final |
+| --- | --- |
+| `10.230.31.11` | `11.230.31.11` |
+| `10.230.31.20` | `11.230.31.20` |
+| `10.230.31.30` | `11.230.31.30` |
+| `10.230.31.53` | `11.230.31.53` |
+
+La transformación conserva paquetes y contenido salvo las direcciones equivalentes de cabecera y, cuando aplica, DNS o literales de aplicación. El mapa y los hashes están en `02-analysis/metadata/inventario/REMAPEO_IPS_PUBLICAS_20261227.md`. Estas IP públicas son sustitutos sintéticos para capturas aisladas, no atribuciones de los servicios reales.
+
+Al extraer el PCAP de proxy se ajustó el cierre del flujo TCP original a ese tramo: FIN en la trama 8 y RST en la 11. El ajuste no representa una acción adicional del malware.
+
+
 Antes de desarrollar el flujo conviene separar las comunicaciones que podrán aparecer en la captura:
 
 | Canal                             | Uso                                                                                                                                         |

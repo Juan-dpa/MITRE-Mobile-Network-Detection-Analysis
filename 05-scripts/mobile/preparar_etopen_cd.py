@@ -8,7 +8,7 @@ from pathlib import Path
 
 INICIO = re.compile(r"^\s*(alert|drop|reject|log|pass|sdrop)\s+", re.IGNORECASE)
 SID = re.compile(r"\bsid\s*:\s*(\d+)\s*;")
-DELETED = re.compile(r'msg\s*:\s*"(?:ET\s+)?DELETED', re.IGNORECASE)
+DELETED = re.compile(r'\bmsg\s*:\s*"\s*(?:(?:ET|GPL)\s+)?DELETED\b', re.IGNORECASE)
 
 
 def generar(origen):

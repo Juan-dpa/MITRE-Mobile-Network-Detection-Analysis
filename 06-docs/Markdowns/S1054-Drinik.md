@@ -6,6 +6,8 @@ El malware utiliza dos canales complementarios para el mando y control. La evolu
 
 También permite representar [T1407, Download New Code at Runtime](https://attack.mitre.org/techniques/T1407/). El operador puede ordenar la descarga de una aplicación desde una dirección determinada y, por separado, solicitar su instalación si el dispositivo lo permite. Por tanto, la descarga no implica que la aplicación se instale automáticamente, como suele ser el caso si recordamos otros malwares analizados.
 
+El PCAP final de T1481.003 resegmenta ocho tramas TLS que excedían 1514 B. Conserva los bytes del flujo y los SYN; la captura anterior y los hashes constan en `02-analysis/metadata/inventario/DRINIK_RESEGMENTACION_MTU_20261227.md`.
+
 El análisis se apoya en la APK abierta en JADX:
 
 | Artefacto estudiado       | Función                      | SHA-256                                                            |
