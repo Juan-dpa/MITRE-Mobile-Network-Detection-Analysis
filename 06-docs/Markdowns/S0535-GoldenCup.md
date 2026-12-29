@@ -10,6 +10,26 @@ La muestra analizada establece un canal de mando mediante MQTT y puede recibir l
 
 ### Generación del identificador de cliente MQTT
 
+### Captura final del estudio
+
+| Artefacto | Tipo | SHA-256 |
+| --- | --- | --- |
+| `T1407-Download_New_Code_at_Runtime-HTTP1.pcapng` | PCAPNG final | `ae996241fdf54b1677bf319427e7dcb0f6d742191e8ebad5dd36fa7706016d4a` |
+
+El SHA-256 identifica la captura publicada, no la muestra o el simulador.
+
+#### Direccionamiento del PCAP publicado
+
+Los PCAP finales del estudio se remapearon después de la captura para evitar que las IP privadas de servicios emulados activen reglas de política. Los comandos, datos del APK y ejemplos históricos que aparecen más abajo describen el laboratorio **original**; no se cambian retroactivamente. Para analizar o citar el PCAP final se usan estas direcciones:
+
+| IP del laboratorio original | IP en el PCAP final |
+| --- | --- |
+| `10.230.35.20` | `11.230.35.20` |
+| `10.230.35.53` | `11.230.35.53` |
+
+La transformación conserva paquetes y contenido salvo las direcciones equivalentes de cabecera y, cuando aplica, DNS o literales de aplicación. El mapa y los hashes están en `02-analysis/metadata/inventario/REMAPEO_IPS_PUBLICAS_20261227.md`. Estas IP públicas son sustitutos sintéticos para capturas aisladas, no atribuciones de los servicios reales.
+
+
 El servicio `DwnMConn` crea el cliente MQTT con tres elementos: el dominio configurado, el puerto 1883 y un identificador derivado del dispositivo. El método `getClientId()` limita este último valor a 22 caracteres, que es la longitud máxima admitida por la implementación:
 
 ```java

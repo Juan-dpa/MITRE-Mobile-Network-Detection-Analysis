@@ -23,6 +23,14 @@ El paquete `9catbbs.MPPlugin_1.3.deb` contiene dos bibliotecas dinámicas. `MPPl
 </dict>
 ```
 
+### Captura final del estudio
+
+| Artefacto | Tipo | SHA-256 |
+| --- | --- | --- |
+| `T1638-Adversary_in_the_Middle-HTTP.pcapng` | PCAPNG final | `831839ceccb590c1f8559aa7b08ab630f90d9333124e9773754c749dcc963908` |
+
+El SHA-256 identifica la captura publicada, no la muestra o el simulador.
+
 ### Uso de hooks
 
 El inicializador `_logosLocalInit()`, situado en `0x000080dc`, llama a `cert()`. Esta función, localizada en `0x00009490`, obtiene el nombre del proceso actual y selecciona una de dos acciones: si se ejecuta dentro de `SpringBoard`, termina `itunesstored`; si se ejecuta dentro de `itunesstored`, instala los hooks de lectura y escritura TLS. Las direcciones corresponden a la sección ARM64 de `letvCert.dylib` analizada con Ghidra.

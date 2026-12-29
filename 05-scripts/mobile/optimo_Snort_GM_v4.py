@@ -6,6 +6,7 @@ import pandas as pd
 import math
 from collections import defaultdict, Counter
 from parametros_mobile import cargar_totales, carpeta_logs, validar_logs_completos
+from metricas_poda import ordenar_candidatos_agresivos, usabilidad_correlada
 
 
 def calc_metrics(test_sids, atk_data_pcap, leg_data_flow, total_atk_pcaps, total_leg_flows,
@@ -36,9 +37,9 @@ def calc_metrics(test_sids, atk_data_pcap, leg_data_flow, total_atk_pcaps, total
 
 
 def export_removed_sids(filename, removed_set):
-    """Crea un csv con los SIDs eliminados."""
-    sorted_sids = sorted(list(removed_set), key=lambda x: int(x) if str(x).isdigit() else 0)
-    df = pd.DataFrame({'Removed_SID': sorted_sids})
+    """Crea un CSV con los identificadores GID:SID eliminados."""
+    sorted_sids = sorted(removed_set, key=lambda x: tuple(map(int, x.split(":"))))
+    df = pd.DataFrame({'Removed_GID_SID': sorted_sids})
     df.to_csv(filename, index=False)
 
 
@@ -48,19 +49,20 @@ def report_block(rf, title, test_sids, removed_ids, atk_data_pcap, leg_data_flow
     metrics = calc_metrics(test_sids, atk_data_pcap, leg_data_flow, TOTAL_ATK_PCAPS, TOTAL_LEG_FLOWS,
                            atk_alert_counts, leg_alert_counts, atk_diff_counts, leg_diff_counts)
     tp, fn, tn, fp, tpr, tnr, gm, a_tp, a_fp, a_tp_d, a_fp_d = metrics
-    usab = round(a_fp / a_tp, 4) if a_tp > 0 else 0.0
+    usab = usabilidad_correlada(a_fp_d, a_tp_d)
 
     rf.write(f"[{title}]\n")
     rf.write(f"Active Rules: {len(test_sids)}\n")
-    sorted_removed = sorted(list(removed_ids), key=lambda x: int(x) if str(x).isdigit() else 0)
-    rf.write(f"Removed SIDs: {', '.join(str(s) for s in sorted_removed) if removed_ids else 'None'}\n")
+    sorted_removed = sorted(removed_ids, key=lambda x: tuple(map(int, x.split(":"))))
+    rf.write(f"Removed GID:SID: {', '.join(str(s) for s in sorted_removed) if removed_ids else 'None'}\n")
     rf.write(f"Detection Rate (PCAPs): {tpr:.6f}\n")
     rf.write(f"Raw Alerts (Attacks): {a_tp}\n")
     rf.write(f"Diff Alerts/Flow (Attacks): {a_tp_d}\n")
     rf.write(f"Raw Alerts (Legitimate): {a_fp}\n")
     rf.write(f"Diff Alerts/Flow (Legitimate): {a_fp_d}\n")
     rf.write(f"Raw Alerts (Total): {a_tp + a_fp}\n")
-    rf.write(f"Usability (FP_Alerts/TP_Alerts): {usab}\n")
+    rf.write(f"FTTAR (FP_Diff/Flow / TP_Diff/Flow): {usab:.4f}\n" if usab is not None
+             else "FTTAR (FP_Diff/Flow / TP_Diff/Flow): N/A (TP=0)\n")
     rf.write(f"G-Mean: {gm:.6f}\n\n")
 
 
@@ -76,7 +78,7 @@ def main():
 
     TOTAL_ATK_PCAPS, TOTAL_LEG_FLOWS = cargar_totales()
 
-    regex_sid = re.compile(r'\[\*\*\]\s+\[\d+:(\d+):\d+\]')
+    regex_sid = re.compile(r'\[\*\*\]\s+\[(\d+:\d+):\d+\]')
     regex_prio = re.compile(r'\[Priority:\s*(\d+)\]', re.IGNORECASE)
     regex_flujo = re.compile(r'\{(.*?)\}\s+(\S+)\s+->\s+(\S+)')
 
@@ -238,7 +240,7 @@ def main():
                 log_f.write("=== PHASE 2: DIFFERENT ALERTS/FLOW SORTED OPTIMIZATION (G-MEAN) ===\n")
                 # Filtramos las reglas mixtas y las ordenamos de mayor a menor según su impacto en flujos legítimos (Different/Flow)
                 mixed_sids = [sid for sid in sids_activos if sid in sids_ataque and sid in sids_legitimo]
-                candidate_sids = sorted(mixed_sids, key=lambda sid: leg_diff_counts[sid], reverse=True)
+                candidate_sids = ordenar_candidatos_agresivos(mixed_sids, leg_diff_counts)
 
                 history = []
                 current_sids = set(sids_cons)
@@ -262,7 +264,7 @@ def main():
                         log_f.write(f"  [+] IMPROVEMENT FOUND: Removed SID {sid}. New GM: {current_gm:.6f}\n\n")
 
                         history.append({
-                            'Step': iteration_count, 'Removed_SID': sid,
+                            'Step': iteration_count, 'Removed_GID_SID': sid,
                             'TP_PCAPs': m_tp, 'FN_PCAPs': m_fn, 'TN_Flows': m_tn, 'FP_Flows': m_fp,
                             'TPR': round(m_tpr, 6), 'TNR': round(m_tnr, 6), 'G-Mean': round(m_gm, 6),
                             'Alerts_TP': m_a_tp, 'Alerts_FP': m_a_fp, 'Alerts_TP_Diff': m_a_tp_d,
@@ -278,7 +280,7 @@ def main():
                     df_steps = pd.DataFrame(history)
                     df_steps.to_csv(os.path.join(out_dir, "2_GM_Optimization_Steps.csv"), index=False)
                 else:
-                    cols = ['Step', 'Removed_SID', 'TP_PCAPs', 'FN_PCAPs', 'TN_Flows', 'FP_Flows',
+                    cols = ['Step', 'Removed_GID_SID', 'TP_PCAPs', 'FN_PCAPs', 'TN_Flows', 'FP_Flows',
                             'TPR', 'TNR', 'G-Mean', 'Alerts_TP', 'Alerts_FP', 'Alerts_TP_Diff', 'Alerts_FP_Diff',
                             'Total_Alerts']
                     pd.DataFrame(columns=cols).to_csv(os.path.join(out_dir, "2_GM_Optimization_Steps.csv"), index=False)

@@ -8,6 +8,17 @@ La muestra utiliza el mismo protocolo binario tanto con el servidor inicial como
 
 ### Análisis estático
 
+#### Direccionamiento del PCAP publicado
+
+Los PCAP finales del estudio se remapearon después de la captura para evitar que las IP privadas de servicios emulados activen reglas de política. Los comandos, datos del APK y ejemplos históricos que aparecen más abajo describen el laboratorio **original**; no se cambian retroactivamente. Para analizar o citar el PCAP final se usan estas direcciones:
+
+| IP del laboratorio original | IP en el PCAP final |
+| --- | --- |
+| `10.29.9.20` | `11.29.9.20` |
+
+La transformación conserva paquetes y contenido salvo las direcciones equivalentes de cabecera y, cuando aplica, DNS o literales de aplicación. El mapa y los hashes están en `02-analysis/metadata/inventario/REMAPEO_IPS_PUBLICAS_20261227.md`. Estas IP públicas son sustitutos sintéticos para capturas aisladas, no atribuciones de los servicios reales.
+
+
 | Artefacto               | Tipo           | Identificación                                                        | SHA-256                                                            |
 | ----------------------- | -------------- | --------------------------------------------------------------------- | ------------------------------------------------------------------ |
 | `221029-lh8ctsagh2.bin` | APK de Android | Paquete `com.security.patch`; versión 1.0; API mínima 7 y objetivo 17 | `c3e39aa0accae116946ead64339eac1753faf3e39d6df1d8185aae21f6135f37` |

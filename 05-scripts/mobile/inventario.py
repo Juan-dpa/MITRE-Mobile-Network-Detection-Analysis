@@ -6,6 +6,7 @@ from pathlib import Path
 
 
 EXTENSIONES = {".pcap", ".pcapng"}
+ATAQUES_ANTIGUOS = {"labsandroidstudio", "labspython", "phishing", "ss7"}
 
 
 def capturas(raiz):
@@ -13,6 +14,19 @@ def capturas(raiz):
         (p for p in raiz.rglob("*") if p.is_file() and p.suffix.lower() in EXTENSIONES),
         key=lambda p: str(p).lower(),
     )
+
+
+def clasificar(relativo):
+    partes = tuple(parte.lower() for parte in relativo.parts)
+    if partes[:2] == ("clear", "pcaps") or partes[:1] == ("benigno",):
+        return "benigno", "Benigno"
+    if partes[:3] == ("attacks", "pcaps", "new"):
+        return "ataque", "Ataque"
+    if partes[:3] == ("attacks", "pcaps", "old"):
+        return None  # versiones anteriores, fuera del experimento vigente
+    if partes and partes[0] in ATAQUES_ANTIGUOS:
+        return "ataque", relativo.parts[0]
+    raise ValueError(f"PCAP en carpeta no clasificada: {relativo}")
 
 
 def main():
@@ -27,14 +41,22 @@ def main():
     filas = []
     for ruta in capturas(raiz):
         relativo = ruta.relative_to(raiz)
-        categoria = relativo.parts[0]
+        clasificacion = clasificar(relativo)
+        if clasificacion is None:
+            continue
+        tipo, categoria = clasificacion
         filas.append({
-            "tipo": "benigno" if categoria.lower() == "benigno" else "ataque",
+            "tipo": tipo,
             "categoria": categoria,
             "pcap_id": str(relativo.with_suffix("")).replace("\\", "/"),
             "ruta_relativa": str(relativo).replace("\\", "/"),
             "bytes": ruta.stat().st_size,
         })
+
+    ataques = sum(f["tipo"] == "ataque" for f in filas)
+    benignos = sum(f["tipo"] == "benigno" for f in filas)
+    if (ataques, benignos) != (33, 537):
+        raise ValueError(f"Inventario incompleto o mezclado: {ataques} ataques y {benignos} benignos; se esperan 33 y 537")
 
     args.salida.parent.mkdir(parents=True, exist_ok=True)
     with args.salida.open("w", newline="", encoding="utf-8") as f:
@@ -42,8 +64,6 @@ def main():
         escritor.writeheader()
         escritor.writerows(filas)
 
-    ataques = sum(f["tipo"] == "ataque" for f in filas)
-    benignos = len(filas) - ataques
     print(f"Inventariados {ataques} PCAPs de ataque y {benignos} benignos: {args.salida}")
 
 

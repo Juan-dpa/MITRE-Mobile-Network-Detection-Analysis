@@ -1,0 +1,14 @@
+# Fuentes móviles adicionales: utilidad para esta matriz
+
+**Conclusión:** reunir las pequeñas fuentes propuestas por el tutor probablemente daría **cero o casi cero detecciones atribuibles a los 33 PCAP de ataque actuales**, igual que ocurrió con Echap en la corrida histórica. Es una **previsión**, no un resultado medido: estas reglas no se han cargado ni ejecutado en la matriz. Una alerta genérica tampoco demuestra que se haya reconocido el ataque.
+
+`os-mobile.rules` de Talos y las firmas `ET MOBILE_MALWARE` de ET Open **ya forman parte de los paquetes generales usados**. En el paquete Talos hay 8 reglas activas de ese archivo y 153 comentadas; ET Open tiene 1.144 firmas activas con esa etiqueta para Snort y 1.146 para Suricata. Conviene identificarlas en `Rulesets` como subconjuntos incluidos, sin sumarlas de nuevo como variantes independientes.
+
+| Fuente adicional | Reglas de interés | Pronóstico en los PCAP actuales |
+| --- | --- | --- |
+| [Fox-IT Hook/ERMAC](https://gist.github.com/fox-srt/13cb234fe3929943b6baf9bf819a9767) | Dos firmas Suricata: SID 21004440 busca un POST con ruta `/php/…php/`; SID 21004441 examina un paquete WebSocket y requiere `hook.lua`. | No hay muestras Hook/ERMAC. No se espera detección atribuible; la segunda tampoco se puede cargar sin su Lua. |
+| [Artículo Stels](https://www.hill-defense.com/projects/_Pentesting_Tuts/DIY-Cellular-IDS_2013-08-01.pdf) | El profesor señala 14 firmas Snort con IP, dominio, nombre de APK y bytes de Android.Stels; entre los indicadores citados figura la IP 95.211.216.148. | No hay muestras Stels. Los indicadores concretos, publicados en 2013, no permiten esperar una detección de nuestras familias. |
+| [NF-local](https://networkforensic.dk/SNORT/NF-local.zip) | El profesor identifica dos firmas móviles: BLU R1 HD spyware y Ragentek OTA, dentro de una colección Snort más amplia. | No hay muestras de esas familias. No se espera detección atribuible. |
+| [Artículo GIAC, 2012](https://www.giac.org/paper/gcia/2671/monitoring-network-traffic-android-devices/108653) | El profesor señala seis reglas Snort. Entre ellas, SID 9999999 y 9999998 alertan por puertos TCP/UDP fuera de la lista permitida por **aquella red**; el artículo también propone indicadores de malware concreto. | Las firmas específicas no corresponden a nuestras muestras. Las dos reglas de puertos podrían alertar en ataque o benigno, pero medirían una política de 2012, no necesariamente detección de malware. |
+
+**Decisión provisional:** documentar estas fuentes y su falta de correspondencia con el inventario; no incorporarlas retroactivamente a RS1–RS9. Si se quisiera probar un conjunto nuevo, habría que extraer y revisar todas las firmas, resolver dependencias y compatibilidad, validar con `-T` y medirlo como **otra variante**. El número exacto de alertas solo puede conocerse con esa ejecución; no se atribuirían a una técnica sin contrastarlas con los flujos marcados.

@@ -22,7 +22,7 @@ Las combinaciones RS1–RS9 están en `config/rulesets.json`; Echap ocupa RS7. R
 
 ## Inventario y denominador
 
-`inventario/pcaps.csv` contiene 33 capturas de ataque y 537 benignas. `inventario/denominador_benigno.json` registra **101.441 flujos benignos** calculados con TShark: para cada PCAP se cuenta una vez cada combinación de protocolo y par no dirigido de extremos IP:puerto, y luego se suman los 537 recuentos. Es una sola población benigna del estudio. Los logs se mantienen por PCAP para auditoría, pero `resumen_benigno.py` produce una única fila por RS. Los optimizadores Snort Mobile leen el denominador y el número de ataques del inventario.
+`inventario/pcaps.csv` contiene 33 capturas de ataque y 537 benignas. `inventario/denominador_benigno.json` registra **101.441 flujos benignos** calculados con TShark y la definición común detallada en `inventario/RECUENTO_FLUJOS_UNIFICADO.md`. La definición anterior se conserva en `inventario/denominador_benigno_historico_20261206.json`; el cambio de método no alteró el total agregado. Los 537 PCAP se tratan como una sola población benigna. Los logs se mantienen por PCAP para auditoría, pero `resumen_benigno.py` produce una única fila por RS. Los optimizadores Snort Mobile leen el denominador y el número de ataques del inventario.
 
 `codigo/mobile/auditar_home_net.py` comprobó los **34.873.508 paquetes IP** de las 537 capturas benignas: ninguno tiene ambos extremos fuera de `HOME_NET`. Los orígenes externos son respuestas de servidores. El informe está en `inventario/validacion_home_net.json`.
 

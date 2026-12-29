@@ -1,0 +1,50 @@
+{
+  "hallazgo": 18,
+  "criterio": "Excluir msg que empieza por GPL DELETED, ET DELETED o DELETED; conservar fuentes originales y 9 exclusiones incompatibles de Suricata",
+  "motores": {
+    "03-snort": {
+      "fuente_sha256": "cd79b61d890780b5607b155673051dedbf95eb4682e0deae4a9623f7e13db178",
+      "reporte": {
+        "activas": 51368,
+        "descomentadas": 16015,
+        "deleted_excluidas": 2906,
+        "duplicadas": 0,
+        "sin_sid": 0,
+        "total": 67383
+      },
+      "archivos": {
+        "emerging-all-cd.rules": {
+          "reglas_antes": 67519,
+          "reglas_despues": 67383,
+          "sha256_antes": "35b47cf982b6de23df2b04883c0d072fdb03b3ec6d6efbd6ac1998f64a818ec3",
+          "sha256_despues": "09d960bf2ec1d42deafc0f26020d62e8630926faf1f340ce99a4af8246c97dc2"
+        }
+      }
+    },
+    "04-suricata": {
+      "fuente_sha256": "d1fb502181770f8fdee92bb9c34d9dc06645cdc60cb56cb530ca77b446970b2a",
+      "reporte": {
+        "activas": 51835,
+        "descomentadas": 16049,
+        "deleted_excluidas": 3468,
+        "duplicadas": 0,
+        "sin_sid": 0,
+        "total": 67884
+      },
+      "archivos": {
+        "emerging-all-cd.rules": {
+          "reglas_antes": 68020,
+          "reglas_despues": 67884,
+          "sha256_antes": "23bfe677a59bbf8b7c3138fff14e3a5c2bc5b6055ef68c638ac520c732857010",
+          "sha256_despues": "412d7bea895733d1e03ce9a7b10b63d1b6fac548e754bb9aaa8864df47722bd8"
+        },
+        "emerging-all-cd-validado.rules": {
+          "reglas_antes": 68011,
+          "reglas_despues": 67875,
+          "sha256_antes": "c6203683b9b2d9f806ebf9233b8646d740f999412695fe0b00aa280ca88451ef",
+          "sha256_despues": "9d1dff0274f37fbeb75caca59b41c1474421f599cbd137f871f0e96d64bc1aa7"
+        }
+      }
+    }
+  }
+}

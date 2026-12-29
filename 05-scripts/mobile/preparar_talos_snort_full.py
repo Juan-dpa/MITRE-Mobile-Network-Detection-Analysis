@@ -10,13 +10,15 @@ from pathlib import Path
 INICIO = re.compile(r"^\s*(alert|drop|reject|log|pass|sdrop)\s+", re.IGNORECASE)
 SID = re.compile(r"\bsid\s*:\s*(\d+)\s*;")
 GID = re.compile(r"\bgid\s*:\s*(\d+)\s*;")
+MENSAJE_RETIRADA = re.compile(r'\bmsg\s*:\s*"\s*DELETED\b')
 
 
 def preparar(archivo, modo, plataforma, salida, so_dir):
     reglas = []
     vistos = set()
     conteo = {"rules": 0, "so_rules": 0, "preproc_rules": 0, "descomentadas": 0,
-              "deleted_excluidas": 0, "duplicadas": 0, "sin_sid": 0, "so_binarios": 0}
+              "deleted_excluidas": 0, "deleted_mensaje_excluidas": 0,
+              "duplicadas": 0, "sin_sid": 0, "so_binarios": 0}
     so_prefijo = f"so_rules/precompiled/{plataforma}/"
     with tarfile.open(archivo, "r:gz") as tar:
         for miembro in tar.getmembers():
@@ -42,6 +44,9 @@ def preparar(archivo, modo, plataforma, salida, so_dir):
                     continue
                 if Path(nombre).name.lower() == "deleted.rules":
                     conteo["deleted_excluidas"] += 1
+                    continue
+                if MENSAJE_RETIRADA.search(linea):
+                    conteo["deleted_mensaje_excluidas"] += 1
                     continue
                 if descomentada:
                     linea = linea[1:].strip()

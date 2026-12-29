@@ -14,6 +14,26 @@ El análisis se apoya en la APK:
 
 ### Estructura del canal Telegram
 
+### Captura final del estudio
+
+| Artefacto | Tipo | SHA-256 |
+| --- | --- | --- |
+| `T1481.002-Web_Service-HTTP.pcapng` | PCAPNG final | `ea6f48349f4c280565441238dba6b7ae03bcad910b2607e3eaaee9c22e7aabb6` |
+
+El SHA-256 identifica la captura publicada, no la muestra o el simulador.
+
+#### Direccionamiento del PCAP publicado
+
+Los PCAP finales del estudio se remapearon después de la captura para evitar que las IP privadas de servicios emulados activen reglas de política. Los comandos, datos del APK y ejemplos históricos que aparecen más abajo describen el laboratorio **original**; no se cambian retroactivamente. Para analizar o citar el PCAP final se usan estas direcciones:
+
+| IP del laboratorio original | IP en el PCAP final |
+| --- | --- |
+| `10.230.70.20` | `11.230.70.20` |
+| `10.230.70.53` | `11.230.70.53` |
+
+La transformación conserva paquetes y contenido salvo las direcciones equivalentes de cabecera y, cuando aplica, DNS o literales de aplicación. El mapa y los hashes están en `02-analysis/metadata/inventario/REMAPEO_IPS_PUBLICAS_20261227.md`. Estas IP públicas son sustitutos sintéticos para capturas aisladas, no atribuciones de los servicios reales.
+
+
 Los parámetros relevantes del canal se pueden resumir de la siguiente forma:
 
 | Parámetro | Origen en la muestra | Uso en red |

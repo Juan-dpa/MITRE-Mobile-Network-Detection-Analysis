@@ -4,6 +4,20 @@
 
 ### S0539 -- RedAlert 2.0
 
+#### Direccionamiento del PCAP publicado
+
+Los PCAP finales del estudio se remapearon después de la captura para evitar que las IP privadas de servicios emulados activen reglas de política. Los comandos, datos del APK y ejemplos históricos que aparecen más abajo describen el laboratorio **original**; no se cambian retroactivamente. Para analizar o citar el PCAP final se usan estas direcciones:
+
+| IP del laboratorio original | IP en el PCAP final |
+| --- | --- |
+| `10.230.39.10` | `11.230.39.10` |
+| `10.230.39.11` | `11.230.39.11` |
+| `10.230.39.53` | `11.230.39.53` |
+| `192.168.56.20` | `193.168.56.20` |
+
+La transformación conserva paquetes y contenido salvo las direcciones equivalentes de cabecera y, cuando aplica, DNS o literales de aplicación. El mapa y los hashes están en `02-analysis/metadata/inventario/REMAPEO_IPS_PUBLICAS_20261227.md`. Estas IP públicas son sustitutos sintéticos para capturas aisladas, no atribuciones de los servicios reales.
+
+
 [Red Alert 2.0, identificado por MITRE ATT&CK como S0539](https://attack.mitre.org/software/S0539/), es un troyano bancario para Android que puede presentarse como una aplicación legítima, comunicarse con su infraestructura de mando y control (C2) mediante HTTP y superponer plantillas maliciosas sobre otras aplicaciones. La familia y su infraestructura fueron documentadas por ThreatFabric en su [análisis de Red Alert 2.0](https://www.threatfabric.com/blogs/new_android_trojan_targeting_over_60_banks_and_social_apps).  La aplicación (como la gran mayoría de troyanos bancarios) analiza las aplicaciones instaladas en el terminal, para elegir correctamente la plantilla HTML que busca simular y robar credenciales. La muestra contiene una lista extensa de aplicaciones, algunas relacionadas con banca española. Un ejemplo es la aplicación Bbvacontigo. 
 
 ![Aplicación BBVA Contigo incluida entre los objetivos de superposición de Red Alert 2.0.](<images/0305-Apertura-BBVAContigo-BBVA-1024x416.png>){#fig-redalert-bbva fig-alt="Imagen de la aplicación BBVA Contigo utilizada para contextualizar una plantilla objetivo de Red Alert 2.0."}

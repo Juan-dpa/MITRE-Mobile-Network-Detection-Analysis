@@ -12,6 +12,14 @@ La relación que [MITRE ATT&CK establece entre Monokle y T1638](https://attack.m
 
 Por tanto, la parte observable directamente a nivel de red para esta muestra es la creación de una conexión C&C sobre TLS 1.2 hacia un puerto no estándar (se verá más adelante). El comando asociado (`InstallCertificate`) es una preparación de T1638, pero no equivale todavía al MITM. Para demostrar la técnica de forma completa conviene añadir una segunda fase: tráfico TLS de la víctima hacia un servicio legítimo redirigido a un proxy atacante que presente un certificado emitido por la CA instalada.
 
+#### Captura final del estudio
+
+| Artefacto | Tipo | SHA-256 |
+| --- | --- | --- |
+| `T1638-Adversary_in_the_Middle-TLS.pcapng` | PCAPNG final | `5eb456cc4cb508448a5c6dca911cef6f0550f8a9c7a3cfec9e4ee1e485e79f27` |
+
+El SHA-256 identifica la captura publicada, no la muestra o el simulador.
+
 #### Análisis estático de la configuración
 
 | Artefacto | Tipo | Identificación | SHA-256 |

@@ -1,18 +1,34 @@
 import os
 import re
 import argparse
+import json
 from pathlib import Path
 import openpyxl
 from openpyxl.styles import Font, Alignment, PatternFill, Border, Side
 from openpyxl.utils import get_column_letter
 from collections import defaultdict
-from parametros_mobile import cargar_totales, carpeta_logs, validar_logs_completos
+from parametros_mobile import cargar_totales, carpeta_logs, nombres_pcaps, validar_logs_completos
+from campos_palo_alto import alerta as alerta_pa
 
 # --- CONSTANTES GLOBALES ---
 TOTAL_LEG_FLOWS = cargar_totales()[1]
 
 FG_SEV_MAP = {'info': 1, 'low': 2, 'medium': 3, 'high': 4, 'critical': 5}
-FG_RISK_MAP = {'information': 1, 'low': 2, 'medium': 3, 'high': 4, 'elevated': 5}
+FG_RISK_MAP = {'low': 1, 'elevated': 2, 'medium': 3, 'high': 4, 'critical': 5}
+
+
+def nivel_riesgo_fg(valor, archivo):
+    riesgo = valor.lower()
+    if riesgo not in FG_RISK_MAP:
+        raise ValueError(f"apprisk de FortiGate desconocido en {archivo}: {valor!r}")
+    return FG_RISK_MAP[riesgo]
+
+
+def nivel_severidad_fg(valor, archivo):
+    severidad = valor.lower()
+    if severidad not in FG_SEV_MAP:
+        raise ValueError(f"severity de FortiGate desconocida en {archivo}: {valor!r}")
+    return FG_SEV_MAP[severidad]
 
 
 def parse_snort_raw():
@@ -20,7 +36,7 @@ def parse_snort_raw():
     # snort_data[rs_num][flow_id] = [(sid, priority), (sid, priority)...]
     snort_data = defaultdict(lambda: defaultdict(list))
 
-    regex_sid = re.compile(r'\[\*\*\]\s+\[\d+:(\d+):\d+\]')
+    regex_sid = re.compile(r'\[\*\*\]\s+\[(\d+:\d+):\d+\]')
     regex_prio = re.compile(r'\[Priority:\s*(\d+)\]', re.IGNORECASE)
     regex_flujo = re.compile(r'\{(.*?)\}\s+(\S+)\s+->\s+(\S+)')
 
@@ -45,7 +61,7 @@ def parse_snort_raw():
                             m_flujo = regex_flujo.search(line)
 
                             if m_sid and m_prio:
-                                sid = int(m_sid.group(1))
+                                sid = m_sid.group(1)
                                 pri = int(m_prio.group(1))
 
                                 if m_flujo:
@@ -60,14 +76,28 @@ def parse_snort_raw():
     return snort_data
 
 
-def parse_fw_raw(engine_type):
-    """Escanea las carpetas FG/PA/Legitimo y extrae el tráfico agrupado por engine y Session ID global."""
-    # fw_data[session_id] = [(ips_val, ips_sev, app_val, app_sev), ...]
+def parse_fw_raw(engine_type, esperados=None):
+    """Agrupa alertas por archivo de captura y sessionid del firewall."""
+    # fw_data[(ruta_relativa_log, sessionid)] = [(ips_id, ips_nivel, app_id, app_nivel), ...]
     fw_data = defaultdict(list)
     base_path = os.path.join(engine_type, "Legitimo")
 
-    if not os.path.exists(base_path):
-        return fw_data
+    if not os.path.isdir(base_path):
+        return None  # motor aún no ejecutado
+
+    if esperados is None:
+        esperados = {Path(nombre).stem for nombre in nombres_pcaps()["Legitimo"]}
+    logs = sorted(
+        archivo for archivo in Path(base_path).rglob("*")
+        if archivo.is_file() and archivo.suffix.lower() in {".log", ".txt"}
+    )
+    encontrados = [archivo.stem for archivo in logs]
+    if len(encontrados) != len(set(encontrados)) or set(encontrados) != set(esperados):
+        raise ValueError(
+            f"Logs {engine_type} incompletos o sobrantes: faltan "
+            f"{sorted(set(esperados) - set(encontrados))[:5]}, sobran "
+            f"{sorted(set(encontrados) - set(esperados))[:5]}"
+        )
 
     if engine_type == 'FG':
         re_sess = re.compile(r'sessionid=[\'"]?(\d+)', re.IGNORECASE)
@@ -75,54 +105,69 @@ def parse_fw_raw(engine_type):
         re_ips_sev = re.compile(r'severity=[\'"]?([a-zA-Z]+)', re.IGNORECASE)
         re_app_id = re.compile(r'appid=[\'"]?(\d+)', re.IGNORECASE)
         re_app_sev = re.compile(r'apprisk=[\'"]?([a-zA-Z]+)', re.IGNORECASE)
-    else:
-        re_sess = re.compile(r'sessionid=[\'"]?(\d+)', re.IGNORECASE)
-        re_ips_id = re.compile(r'threat_id=[\'"]?([^"\'\s,]+)', re.IGNORECASE)
-        re_ips_sev = re.compile(r'severity_number=[\'"]?(\d+)', re.IGNORECASE)
-        re_app_id = re.compile(r'(?:appid|app)=[\'"]?([^"\'\s,]+)', re.IGNORECASE)
-        re_app_sev = re.compile(r'risk_of_app=[\'"]?(\d+)', re.IGNORECASE)
+    elif engine_type != 'PA':
+        raise ValueError(f"Motor no reconocido: {engine_type}")
 
     for root, dirs, files in os.walk(base_path):
         for f_name in files:
-            if f_name.endswith('.log') or f_name.endswith('.txt'):
+            if Path(f_name).suffix.lower() in {'.log', '.txt'}:
+                ruta_log = os.path.normcase(os.path.relpath(os.path.join(root, f_name), base_path))
+                alertas_en_log = 0
                 with open(os.path.join(root, f_name), 'r', errors='ignore') as file:
                     for line in file:
-                        if ('type="traffic"' in line) or ('type=traffic' in line) or (
-                                'TRAFFIC' in line and engine_type == 'PA'):
+                        if engine_type == 'PA':
+                            pa = alerta_pa(line)
+                            if pa is None:
+                                continue
+                        elif ('type="traffic"' in line) or ('type=traffic' in line):
                             continue
 
-                        # Extracción global (ID único por sesión sin importar fichero)
-                        match_session = re_sess.search(line)
-                        session_id = match_session.group(1) if match_session else None
+                        # El equipo puede reutilizar un sessionid en otra captura.
+                        if engine_type == 'PA':
+                            session_id = pa['sessionid']
+                        else:
+                            match_session = re_sess.search(line)
+                            session_id = match_session.group(1) if match_session else None
                         if not session_id:
                             continue
 
                         ips_val, ips_level = None, 0
-                        m_ips_id = re_ips_id.search(line)
-                        m_ips_sev = re_ips_sev.search(line)
-                        if m_ips_id and m_ips_sev:
-                            ips_raw = m_ips_id.group(1)
-                            ips_val = re.search(r'\((\d+)\)', ips_raw).group(1) if (
-                                        engine_type == 'PA' and '(' in ips_raw) else ips_raw
-                            sev_raw = m_ips_sev.group(1).lower()
-                            ips_level = FG_SEV_MAP.get(sev_raw, 0) if engine_type == 'FG' else int(sev_raw)
+                        if engine_type == 'PA':
+                            if pa['threat_id'] and pa['severity_number']:
+                                ips_val = pa['threat_id']
+                                ips_level = int(pa['severity_number'])
+                        else:
+                            m_ips_id = re_ips_id.search(line)
+                            m_ips_sev = re_ips_sev.search(line)
+                            if m_ips_id and m_ips_sev:
+                                ips_val = m_ips_id.group(1)
+                                ips_level = nivel_severidad_fg(m_ips_sev.group(1), os.path.join(root, f_name))
 
                         app_val, app_level = None, 0
-                        m_app_id = re_app_id.search(line)
-                        m_app_sev = re_app_sev.search(line)
-                        if m_app_id and m_app_sev:
-                            app_val = m_app_id.group(1)
-                            sev_raw = m_app_sev.group(1).lower()
-                            app_level = FG_RISK_MAP.get(sev_raw, 0) if engine_type == 'FG' else int(sev_raw)
+                        if engine_type == 'PA':
+                            if pa['app'] and pa['risk_of_app']:
+                                app_val = pa['app']
+                                app_level = int(pa['risk_of_app'])
+                        else:
+                            m_app_id = re_app_id.search(line)
+                            m_app_sev = re_app_sev.search(line)
+                            if m_app_id and m_app_sev:
+                                app_val = m_app_id.group(1)
+                                app_level = nivel_riesgo_fg(m_app_sev.group(1), os.path.join(root, f_name))
 
                         if ips_val or app_val:
-                            fw_data[session_id].append((ips_val, ips_level, app_val, app_level))
+                            fw_data[(ruta_log, session_id)].append((ips_val, ips_level, app_val, app_level))
+                            alertas_en_log += 1
+
+                if alertas_en_log == 0:
+                    estado = Path(root, f_name + '.estado.json')
+                    if not estado.is_file():
+                        raise ValueError(f"Cero alertas sin estado de ejecución: {Path(root, f_name)}")
+                    datos = json.loads(estado.read_text(encoding='utf-8'))
+                    if datos.get('exit_code') != 0 or type(datos.get('packets_processed')) is not int or datos['packets_processed'] <= 0:
+                        raise ValueError(f"Cero alertas sin paquetes procesados confirmados: {estado}")
 
     return fw_data
-
-
-def format_percentage(value):
-    return f"{value * 100:.4f}%"
 
 
 def main():
@@ -194,10 +239,10 @@ def main():
             col_idx += 1
 
         headers_fw = [
-            f"FG [IPS severity >={min_sev} (Any)]",
+            "Fuera del estudio: FG IPS solo",
             f"FG [IPS severity >={min_sev} (Any)] || [App apprisk >= {min_sev} (Any)]",
-            f"PA [IPS severity >={min_sev} (Any)]",
-            f"PA [IPS severity_number >={min_sev} (Any)] || [App risk_of_app >= {min_sev} (Any)]"
+            f"PA [IPS severity_number >={min_sev} (Any)]",
+            "Fuera del estudio: PA IPS o aplicación"
         ]
 
         for h in headers_fw:
@@ -246,22 +291,26 @@ def main():
                 "N/A",
                 flows_fp,
                 flows_tn,
-                format_percentage(flows_fp / TOTAL_LEG_FLOWS),
-                format_percentage(flows_tn / TOTAL_LEG_FLOWS)
+                flows_fp / TOTAL_LEG_FLOWS,
+                flows_tn / TOTAL_LEG_FLOWS
             ]
             for r_idx, val in enumerate(data_col, start=2):
-                ws.cell(row=r_idx, column=c_idx, value=val).border = border_thin
-                ws.cell(row=r_idx, column=c_idx).alignment = align_center
+                celda = ws.cell(row=r_idx, column=c_idx, value=val)
+                celda.border = border_thin
+                celda.alignment = align_center
+                if r_idx in (8, 9):
+                    celda.number_format = '0.0000%'
 
         # ==========================================
         # 3. CÁLCULO FG y PA (Columnas K a N)
         # ==========================================
         fw_col_start = 11
         for i, engine in enumerate(['FG', 'PA']):
-            if not Path(engine, 'Legitimo').is_dir():
+            if (fg_data if engine == 'FG' else pa_data) is None:
                 for col in (fw_col_start + i * 2, fw_col_start + i * 2 + 1):
                     for row in range(2, 10):
-                        ws.cell(row=row, column=col, value="N/A")
+                        if col == (12 if engine == 'FG' else 13):
+                            ws.cell(row=row, column=col, value="Pendiente")
                 continue
             fw_events_dict = fg_data if engine == 'FG' else pa_data
 
@@ -292,13 +341,18 @@ def main():
                 "N/A",
                 flows_fp_ips,
                 flows_tn_ips,
-                format_percentage(flows_fp_ips / TOTAL_LEG_FLOWS),
-                format_percentage(flows_tn_ips / TOTAL_LEG_FLOWS)
+                flows_fp_ips / TOTAL_LEG_FLOWS,
+                flows_tn_ips / TOTAL_LEG_FLOWS
             ]
 
             for r_idx, val in enumerate(data_ips, start=2):
-                ws.cell(row=r_idx, column=col_ips, value=val).border = border_thin
-                ws.cell(row=r_idx, column=col_ips).alignment = align_center
+                if engine == 'FG':
+                    continue
+                celda = ws.cell(row=r_idx, column=col_ips, value=val)
+                celda.border = border_thin
+                celda.alignment = align_center
+                if r_idx in (8, 9):
+                    celda.number_format = '0.0000%'
 
             # --- Columna IPS || APP ---
             alerts_comp = 0
@@ -340,13 +394,18 @@ def main():
                 len(unique_apps_comp),
                 flows_fp_comp,
                 flows_tn_comp,
-                format_percentage(flows_fp_comp / TOTAL_LEG_FLOWS),
-                format_percentage(flows_tn_comp / TOTAL_LEG_FLOWS)
+                flows_fp_comp / TOTAL_LEG_FLOWS,
+                flows_tn_comp / TOTAL_LEG_FLOWS
             ]
 
             for r_idx, val in enumerate(data_comp, start=2):
-                ws.cell(row=r_idx, column=col_comp, value=val).border = border_thin
-                ws.cell(row=r_idx, column=col_comp).alignment = align_center
+                if engine == 'PA':
+                    continue
+                celda = ws.cell(row=r_idx, column=col_comp, value=val)
+                celda.border = border_thin
+                celda.alignment = align_center
+                if r_idx in (8, 9):
+                    celda.number_format = '0.0000%'
 
         # Ajuste de ancho de columnas
         for col in ws.columns:

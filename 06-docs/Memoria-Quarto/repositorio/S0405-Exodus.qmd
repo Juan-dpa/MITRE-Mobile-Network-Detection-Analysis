@@ -10,6 +10,14 @@ Exodus es una plataforma de espionaje para Android distribuida en dos etapas. [S
 
 El flujo seleccionado se limita a esa transición: el primer componente identifica el dispositivo, se registra ante el C2 y descarga un archivo ZIP que contiene la segunda etapa. El malware por lo tanto implementa a todos los efectos [**T1407 - Download New Code at Runtime**](https://attack.mitre.org/techniques/T1407/). 
 
+#### Captura final del estudio
+
+| Artefacto | Tipo | SHA-256 |
+| --- | --- | --- |
+| `T1407-Download_New_Code_at_Runtime-HTTPS.pcapng` | PCAPNG final | `2ec0e1ad25c75cd8aea2c3a71694c2076c0ce671db8f396dbd49b7caa46dca8a` |
+
+El SHA-256 identifica la captura publicada, no la muestra o el simulador.
+
 #### Análisis estático
 
 | Artefacto | Tipo | Identificación | SHA-256 |

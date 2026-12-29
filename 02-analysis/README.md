@@ -2,6 +2,8 @@
 
 La evidencia de la corrida `matriz-20261206T134649Z` se organiza como en el repositorio de referencia:
 
+La corrida incluye Suricata como exploración histórica. La comparación principal vigente del TFG se limita a Snort frente a FortiGate y Palo Alto; se conservan los datos Suricata para trazabilidad y posible reutilización.
+
 | Etapa | Contenido |
 | --- | --- |
 | [01-logs](01-logs/) | Logs individuales RS por tráfico y motor, hashes y archivo original con estados, manifiestos y logs de base. |

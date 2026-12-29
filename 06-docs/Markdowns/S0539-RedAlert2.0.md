@@ -18,6 +18,20 @@ El análisis estático se apoya en la APK original abierta en JADX:
 
 ### Criterio de lectura del código ofuscado
 
+#### Direccionamiento del PCAP publicado
+
+Los PCAP finales del estudio se remapearon después de la captura para evitar que las IP privadas de servicios emulados activen reglas de política. Los comandos, datos del APK y ejemplos históricos que aparecen más abajo describen el laboratorio **original**; no se cambian retroactivamente. Para analizar o citar el PCAP final se usan estas direcciones:
+
+| IP del laboratorio original | IP en el PCAP final |
+| --- | --- |
+| `10.230.39.10` | `11.230.39.10` |
+| `10.230.39.11` | `11.230.39.11` |
+| `10.230.39.53` | `11.230.39.53` |
+| `192.168.56.20` | `193.168.56.20` |
+
+La transformación conserva paquetes y contenido salvo las direcciones equivalentes de cabecera y, cuando aplica, DNS o literales de aplicación. El mapa y los hashes están en `02-analysis/metadata/inventario/REMAPEO_IPS_PUBLICAS_20261227.md`. Estas IP públicas son sustitutos sintéticos para capturas aisladas, no atribuciones de los servicios reales.
+
+
 La muestra contiene una cantidad elevada de ofuscación y afecta principalmente a los nombres de paquetes, clases, métodos y atributos. Por ejemplo, la clase recuperada como `com.kmc.prod.d.a` contiene el comentario de compilación `DataRtmSender.java`, mientras que sus métodos de envío aparecen como `a(...)`, `b(...)`, `g()`, `h()`, `i()` y `j()`. Los recursos también presentan nombres ofuscados. En general se ha normalizado el código para facilitar la lectura.
 
 ### Estado inicial y planificación

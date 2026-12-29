@@ -4,6 +4,17 @@
 
 ### S0299 -- NotCompatible
 
+#### Direccionamiento del PCAP publicado
+
+Los PCAP finales del estudio se remapearon después de la captura para evitar que las IP privadas de servicios emulados activen reglas de política. Los comandos, datos del APK y ejemplos históricos que aparecen más abajo describen el laboratorio **original**; no se cambian retroactivamente. Para analizar o citar el PCAP final se usan estas direcciones:
+
+| IP del laboratorio original | IP en el PCAP final |
+| --- | --- |
+| `10.29.9.20` | `11.29.9.20` |
+
+La transformación conserva paquetes y contenido salvo las direcciones equivalentes de cabecera y, cuando aplica, DNS o literales de aplicación. El mapa y los hashes están en `02-analysis/metadata/inventario/REMAPEO_IPS_PUBLICAS_20261227.md`. Estas IP públicas son sustitutos sintéticos para capturas aisladas, no atribuciones de los servicios reales.
+
+
 NotCompatible es una familia de malware para Android capaz de utilizar el dispositivo infectado como intermediario entre su infraestructura de control y otros servicios de red, una capacidad documentada en el [análisis publicado por Lookout](https://web.archive.org/web/20160605032711/https://blog.lookout.com/blog/2014/11/19/notcompatible/). 
 
 El comportamiento permite estudiar **T1604 - Proxy Through Victim**, ya que el C2 ordena al teléfono crear conexiones hacia destinos arbitrarios y transporta datos a través de ellas. El segundo canal reproduce de forma inocua **T1428 - Exploitation of Remote Services**, técnica que [MITRE ATT&CK atribuye a NotCompatible](https://attack.mitre.org/software/S0299/). Aquí MITRE comete un error al no incluir **T1604** como procedimiento, pero la correspondencia se sostiene directamente en la implementación de `CONN`, `SEND` y `RECV` de esta variante.

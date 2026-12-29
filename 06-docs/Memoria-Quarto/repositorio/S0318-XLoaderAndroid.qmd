@@ -4,6 +4,22 @@
 
 ### S0318 -- XLoader Android
 
+#### Direccionamiento del PCAP publicado
+
+Los PCAP finales del estudio se remapearon después de la captura para evitar que las IP privadas de servicios emulados activen reglas de política. Los comandos, datos del APK y ejemplos históricos que aparecen más abajo describen el laboratorio **original**; no se cambian retroactivamente. Para analizar o citar el PCAP final se usan estas direcciones:
+
+| IP del laboratorio original | IP en el PCAP final |
+| --- | --- |
+| `10.230.31.11` | `11.230.31.11` |
+| `10.230.31.20` | `11.230.31.20` |
+| `10.230.31.30` | `11.230.31.30` |
+| `10.230.31.53` | `11.230.31.53` |
+
+La transformación conserva paquetes y contenido salvo las direcciones equivalentes de cabecera y, cuando aplica, DNS o literales de aplicación. El mapa y los hashes están en `02-analysis/metadata/inventario/REMAPEO_IPS_PUBLICAS_20261227.md`. Estas IP públicas son sustitutos sintéticos para capturas aisladas, no atribuciones de los servicios reales.
+
+Al extraer el PCAP de proxy se ajustó el cierre del flujo TCP original a ese tramo: FIN en la trama 8 y RST en la 11. El ajuste no representa una acción adicional del malware.
+
+
 XLoader para Android, identificado por MITRE ATT&CK como [S0318](https://attack.mitre.org/software/S0318/), es una familia maliciosa para Android (aunque también existe una versión iOS) relacionada con campañas dirigidas principalmente contra usuarios asiáticos. La muestra estudiada se presenta como una aplicación pornográfica orientada a Corea del Sur y coincide con la variante descrita por [Trend Micro](https://www.trendmicro.com/en_us/research/19/d/new-version-of-xloader-that-disguises-as-android-apps-and-an-ios-profile-holds-new-links-to-fakespy.html). La muestra ha sido seleccionada por su capacidad de resolver la dirección del C2 a partir de una petición a Twitter y por sus capacidades adicionales asociadas a técnicas detectables en red. El uso de cuentas de Twitter para esconder la dirección del servicio de C&C hace que el despliegue de la familia sea especialmente robusto. Algunas cuentas usadas cuando el malware estaba operativo son:
 
 ![Cuentas de Twitter empleadas por XLoader para publicar la dirección de su servidor C2.](<images/TwitterAccountsXLoader.jpg>){#fig-xloader-twitter fig-alt="Captura de las cuentas de Twitter utilizadas por XLoader como dead drop resolver."}

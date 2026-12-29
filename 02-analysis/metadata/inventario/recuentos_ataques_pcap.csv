@@ -15,20 +15,20 @@ S0536-GPlayed-T1407-T1509-preparado.pcap,18,3,5,8,4-59,Tráfico de las cinco con
 S0655-BusyGasper-T1481.002-bidirectional.pcap,2,1,0,1,18+20,Orden y respuesta IRC PRIVMSG
 S1185-LightSpy-T1407-descarga-T1509.pcap,114,16,17,33,streams0-16,16 GET y 96 segmentos de componentes más GET y respuesta de plist auxiliar
 T1430.002_SS7_ATI.pcap,2,1,0,1,23+26,ATI Invoke y respuesta; PSI delegado es contexto del HLR
-T1660_bancomontepio-pt.ltd-preparado.pcapng,10,1,0,1,61+74-77+87+103-105+107,Dos GET raiz y respuestas 403 de una visita bloqueada
-T1660_bienlinea.puntosbi.com-preparado.pcapng,3,1,0,1,428+592+594,GET raiz y dos paquetes de la respuesta principal
-T1660_onlinemenubasvurulari.sbs-preparado.pcapng,3,1,0,1,84+99+100,GET raiz y dos paquetes de la respuesta HTML2
-T1660_projectreal.net-preparado.pcapng,5,1,0,1,1491+1500+1515+1524+1526,Dos GET raiz y respuestas 403 de una visita bloqueada
+T1660_netfli.redi773.com-preparado.pcapng,6,1,0,1,15+22+23+24+25+28,GET / y respuesta HTTP/2 200 con formulario de suplantación Netflix; cabecera y segmentos de DATA de la respuesta principal; se excluye favicon
+T1660_bienlinea.puntosbi.com-preparado.pcapng,3,1,0,1,29+38+40,GET raíz y dos segmentos de la respuesta HTML 200 principal; se excluyen recursos auxiliares
+T1660_onlinemenubasvurulari.sbs-preparado.pcapng,3,1,0,1,30+43+44,GET raíz y dos segmentos de la respuesta HTTP/2 200 principal; se excluyen recursos auxiliares
+T1660_digitalwe.com.br-preparado.pcapng,8,1,0,1,22+27+28+29+31+35+37+39,GET /sad/qpay/login.php y siete segmentos de la respuesta HTTP 200 principal con formulario de suplantación Qantas Money; se excluyen imagen y favicon
 NID-TeleRAT.pcap,169,1,0,1,streams0-4,Paquetes de datos Telegram tras negociación TLS; sondeos repetidos pero una orden y respuesta ejecutada
-S0300-DressCode-T1604-proxy.pcap,17,1,0,1,8-41,Datos C2 SOCKS y SMTP reenviados; se excluye DNS
+S0300-DressCode-T1604-proxy.pcap,17,1,1,2,8-41,Datos C2 SOCKS y SMTP reenviados; T1509 en la conexión SOCKS4/9002; se excluye DNS
 S0539-RedAlert2.0-T1407-descarga-T1509.pcap,9,2,3,5,4+6+7+14+16+17+24+26+27,Tres transacciones HTTP 8060 y dos plantillas descargadas
 S0299-NotCompatible-T1604-proxy.pcap,15,1,0,1,4-37,Datos de los canales de proxy hasta antes de explotación
 S0299-NotCompatible-T1428-explotacion.pcap,2,1,0,1,6+16,USER con vector y comando del backdoor en un intento vsftpd
 S0327-Skygofree-T1481.003-orden-wifi.pcap,3,1,0,1,107+109+127,Petición GCM entrega de orden y confirmación wifiYES
 S0327-Skygofree-T1638-trafico-wifi.pcap,3,1,0,1,10+13+15,POST de credenciales y dos segmentos de respuesta de la web emulada
 S0407-Monokle.pcap,6,2,0,2,21+25+31+35+36+44,Certificado TLS del proxy y petición/respuesta en dos sesiones interceptadas
-S1054-Drinik-T1481.003-one-way.pcap,5,1,0,1,82+84+92+106+120,Orden FCM entrega mtalk y tres mensajes de confirmación al panel
-S1067-FluBot-T1604-proxy.pcap,12,1,0,1,39+41+43+45+55+57+59+61+68+73+75+77,Orden C2 y datos control SOCKS y FTP reenviado
+S1054-Drinik-T1481.003-one-way.pcap,5,1,0,1,90+92+100+114+128,Orden FCM entrega mtalk y tres mensajes de confirmación al panel; tramas actualizadas tras resegmentar sin dividir estos cinco mensajes
+S1067-FluBot-T1604-proxy.pcap,12,1,1,2,39+41+43+45+55+57+59+61+68+73+75+77,Orden C2 y datos control SOCKS y FTP reenviado; T1509 en la conexión SOCKS4/4444
 S1185-LightSpy-T1509-c2.pcap,438,11,0,11,streams0-10,Paquetes de datos después de TLS en once conexiones TCP 50000
 T1430.002_SS7_PSI.pcap,4,2,0,2,23-26,SRI-SM preparatorio y PSI con sus respuestas; dos operaciones T1430.002
 T1430.002_SS7_SMS.pcap,17,3,1,4,56-77,Tres SRI-SM y una secuencia colateral de interceptación SMS con UpdateLocation

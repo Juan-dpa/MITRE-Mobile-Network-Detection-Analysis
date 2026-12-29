@@ -12,6 +12,9 @@ El análisis se apoya en la APK abierta en JADX:
 
 ### División de canales de red
 
+> La dirección del AP local `10.32.7.1` permanece privada en el PCAP final: forma parte de la red Wi-Fi controlada y no representa un servicio externo emulado. Las alertas de política ligadas a esa red se informan por separado.
+
+
 Como ya se ha mencionado, la comunicación funcional no consiste en una única conversación bidireccional. Una separación de los canales usados es:
 
 | Dirección funcional | Transporte | Finalidad |

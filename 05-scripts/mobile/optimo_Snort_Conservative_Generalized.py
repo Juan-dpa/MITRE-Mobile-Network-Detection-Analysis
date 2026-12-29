@@ -9,6 +9,7 @@ from openpyxl.styles import Font, Alignment, PatternFill, Border, Side
 from openpyxl.utils import get_column_letter
 from collections import defaultdict, Counter
 from parametros_mobile import cargar_totales, carpeta_logs, validar_logs_completos
+from metricas_poda import usabilidad_correlada
 
 def calc_metrics(test_sids, atk_data_pcap, leg_data_flow, total_atk_pcaps, total_leg_flows,
                  atk_alert_counts, leg_alert_counts, atk_diff_counts, leg_diff_counts):
@@ -43,7 +44,7 @@ def main():
 
     TOTAL_ATK_PCAPS, TOTAL_LEG_FLOWS = cargar_totales()
 
-    regex_sid = re.compile(r'\[\*\*\]\s+\[\d+:(\d+):\d+\]')
+    regex_sid = re.compile(r'\[\*\*\]\s+\[(\d+:\d+):\d+\]')
     regex_prio = re.compile(r'\[Priority:\s*(\d+)\]', re.IGNORECASE)
     regex_flujo = re.compile(r'\{(.*?)\}\s+(\S+)\s+->\s+(\S+)')
 
@@ -149,18 +150,18 @@ def main():
                 atk_alert_counts, leg_alert_counts, atk_diff_counts, leg_diff_counts
             )
 
-            sorted_removed = sorted(list(removed_sids), key=lambda x: int(x) if str(x).isdigit() else x)
+            sorted_removed = sorted(removed_sids, key=lambda x: (0, *map(int, x.split(":"))) if ":" in x else (1, int(x), 0) if x.isdigit() else (2, 0, x))
             removed_str = ", ".join(str(s) for s in sorted_removed) if sorted_removed else "None"
             removed_count = len(sorted_removed)
             a_tot = a_tp + a_fp
-            usab = round(a_fp / a_tp, 4) if a_tp > 0 else 0.0
+            usab = usabilidad_correlada(a_fp_d, a_tp_d)
 
             resultados_globales[pri_limit][rs] = {
                 'gm': gm,
                 'removed_sids': removed_str,
                 'removed_count': removed_count,
                 'a_tot': a_tot,
-                'tpr': f"{tpr * 100:.2f}%",
+                'tpr': tpr,
                 'a_tp': a_tp,
                 'a_tp_diff': a_tp_d,
                 'a_fp': a_fp,
@@ -206,7 +207,7 @@ def main():
         ("#Alertas TP (Different/Flow)", 'a_tp_diff'),
         ("#Alertas_FP", 'a_fp'),
         ("#Alertas FP (Different/Flow)", 'a_fp_diff'),
-        ("Usabilidad", 'usab')
+        ("FTTAR (alertas correladas FP / TP)", 'usab')
     ]
 
     for pri in escenarios:
@@ -249,10 +250,14 @@ def main():
                 val = ""
                 if rs_name in resultados_globales[pri]:
                     val = resultados_globales[pri][rs_name].get(key, "")
+                if key == 'usab' and val is None:
+                    val = "N/A (TP=0)"
                 
                 val_cell = ws.cell(row=row_offset, column=col_idx, value=val)
                 val_cell.font = font_regular
                 val_cell.border = border_thin
+                if key == 'tpr' and isinstance(val, (int, float)):
+                    val_cell.number_format = '0.00%'
                 
                 # Alineación y formato condicionado por tipo de datos
                 if key == 'removed_sids':

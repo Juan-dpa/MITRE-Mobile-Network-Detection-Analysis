@@ -17,10 +17,6 @@ from xml.etree import ElementTree as ET
 
 StreamET = ET
 
-from openpyxl import load_workbook
-from openpyxl.utils.datetime import to_excel
-
-
 NS = "http://schemas.openxmlformats.org/spreadsheetml/2006/main"
 REL = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
 PKG_REL = "http://schemas.openxmlformats.org/package/2006/relationships"
@@ -109,6 +105,7 @@ def clonar_fila(root, origen, destino):
 
 
 def datos_mobile(fuente):
+    from openpyxl import load_workbook
     wb = load_workbook(fuente, read_only=True, data_only=True)
     tecnicas = {row[1]: row for row in wb["Techniques"].iter_rows(min_row=3, values_only=True) if row[1]}
     subtecnicas = {row[1]: row for row in wb["Subtechniques"].iter_rows(min_row=3, values_only=True) if row[1]}
@@ -128,6 +125,8 @@ def datos_mobile(fuente):
 
 
 def actualizar(entrada, salida, fuente_mitre, inventario, denominador, reglas):
+    from openpyxl import load_workbook
+    from openpyxl.utils.datetime import to_excel
     if entrada.resolve() == salida.resolve():
         raise ValueError("La entrada y la salida deben ser archivos distintos")
     libro_entrada = load_workbook(entrada, read_only=True, data_only=False)
@@ -144,8 +143,9 @@ def actualizar(entrada, salida, fuente_mitre, inventario, denominador, reglas):
     with inventario.open(encoding="utf-8-sig", newline="") as f:
         pcaps = list(csv.DictReader(f))
     benignos = [x for x in pcaps if x["tipo"] == "benigno"]
-    flujos = json.loads(denominador.read_text(encoding="utf-8"))["flujos_benignos"]
-    if len(benignos) != 537 or flujos != 101441:
+    volumen = json.loads(denominador.read_text(encoding="utf-8"))
+    flujos = int(volumen["flujos_benignos"])
+    if len(benignos) != int(volumen["pcaps_benignos"]) or flujos <= 0:
         raise ValueError("Cambió el inventario benigno: recalcular y revisar antes de editar el Excel")
     bytes_benignos = sum(int(x["bytes"]) for x in benignos)
     if len(datos_mobile(fuente_mitre)) != 12:
@@ -159,7 +159,7 @@ def actualizar(entrada, salida, fuente_mitre, inventario, denominador, reglas):
             (6, "Talos Registered\n(por defecto)", "Paquete nativo completo: reglas de texto, SO y preprocesador. Validado con Snort 2.9.20; repetir en VM final.", "registered-full.rules", 16042, "Snort 2.9.20"),
             (7, "ET Open\n(por defecto)", "Reglas ET Open para Snort 2.9; cargadas con -T.", "emerging-all.rules", 51368, "Snort 2.9.20"),
             (8, "Talos Registered\n(máxima CD)", "Variante con reglas comentadas activadas, salvo deleted.rules; incluye SO y preprocesador. Revalidar en VM final.", "registered-full-cd.rules", 54693, "Snort 2.9.20"),
-            (9, "ET Open\n(máxima CD)", "Variante con reglas comentadas activadas y exclusiones documentadas; cargada con -T.", "emerging-all-cd.rules", 67519, "Snort 2.9.20"),
+            (9, "ET Open\n(máxima CD)", "Variante con reglas comentadas activadas y exclusiones documentadas; cargada con -T.", "emerging-all-cd.rules", 67383, "Snort 2.9.20"),
             (10, "Echap (Mobile)", "Indicadores stalkerware traducidos para Snort; 994 reglas de origen, 1.923 reglas resultantes validadas.", "echap.rules", 1923, "Snort 2.9.20"),
         ]
         for r, a, b, c, d, e in filas_snort:
@@ -175,7 +175,7 @@ def actualizar(entrada, salida, fuente_mitre, inventario, denominador, reglas):
             (36, "Talos Registered\n(por defecto)", "Solo reglas de texto compatibles: 45 excluidas, seis avisos de flowbits; SO y preprocesador no transferibles.", "talos-compatible.rules", 10719),
             (37, "ET Open\n(por defecto)", "Paquete Suricata; nueve reglas incompatibles excluidas. Validado con -T.", "emerging-all.rules", 51826),
             (38, "Talos Registered\n(máxima CD)", "Solo reglas de texto compatibles: 542 excluidas; 11 avisos flowbits y 28 avisos replace en modo IDS. Revalidar en VM final.", "talos-compatible-cd.rules", 48872),
-            (39, "ET Open\n(máxima CD)", "Variante CD Suricata; nueve reglas incompatibles excluidas. Validada con -T.", "emerging-all-cd.rules", 68011),
+            (39, "ET Open\n(máxima CD)", "Variante CD Suricata; nueve reglas incompatibles excluidas. Validada con -T.", "emerging-all-cd.rules", 67875),
             (40, "Echap (Mobile)", "Reglas nativas Suricata de indicadores stalkerware; validadas con -T.", "suricata.rules", 994),
         ]
         for r, a, b, c, d in filas_suri:
@@ -207,13 +207,13 @@ def actualizar(entrada, salida, fuente_mitre, inventario, denominador, reglas):
 
         legit = hoja(z, rutas["(B) Legitimo"])
         for cel, valor in {
-            "A3": "537 PCAPs benignos (una población agregada)",
+            "A3": f"{len(benignos)} PCAPs benignos (una población agregada)",
             "B3": descripcion_mobile,
             "C3": f"{bytes_benignos / 1e9:.2f}".replace(".", ",") + f" GB ({bytes_benignos} bytes)",
             "D3": flujos,
             "A6": fuente_mobile,
             "B7": "https://data.mendeley.com/datasets/23v73hh7r5/1",
-            "B8": "537 capturas agregadas; flujos contados por PCAP, protocolo y par no dirigido IP:puerto. E3/F3 pendientes de medición.",
+            "B8": f"{len(benignos)} capturas agregadas; flujos IP bidireccionales por PCAP (TCP/UDP/SCTP por IP:puerto, ICMP por clase e ID, IGMP por tipo). E3/F3 pendientes de medición.",
         }.items():
             escribir(legit, cel, valor)
         modificadas[rutas["(B) Legitimo"]] = serializar_hoja(legit)

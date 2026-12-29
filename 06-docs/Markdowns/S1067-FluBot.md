@@ -16,6 +16,19 @@ El proceso de ingeniería inversa se apoya en la APK contenedora y en el DEX rec
 
 ### Análisis estático de `DexLoader`
 
+#### Direccionamiento del PCAP publicado
+
+Los PCAP finales del estudio se remapearon después de la captura para evitar que las IP privadas de servicios emulados activen reglas de política. Los comandos, datos del APK y ejemplos históricos que aparecen más abajo describen el laboratorio **original**; no se cambian retroactivamente. Para analizar o citar el PCAP final se usan estas direcciones:
+
+| IP del laboratorio original | IP en el PCAP final |
+| --- | --- |
+| `10.106.7.20` | `11.106.7.20` |
+
+La transformación conserva paquetes y contenido salvo las direcciones equivalentes de cabecera y, cuando aplica, DNS o literales de aplicación. El mapa y los hashes están en `02-analysis/metadata/inventario/REMAPEO_IPS_PUBLICAS_20261227.md`. Estas IP públicas son sustitutos sintéticos para capturas aisladas, no atribuciones de los servicios reales.
+
+El PCAP final de proxy usa TCP/4444 para el subcanal SOCKS4, como el escenario descrito abajo. La versión intermedia con TCP/1080 se conserva en `old/`; el cambio y sus hashes figuran en `02-analysis/metadata/inventario/RESTAURACION_PUERTOS_PROXY_20261227.md`. T1509 acompaña a T1604 en esa conexión, como técnica colateral del PCAP.
+
+
 La carga del JSON comienza en la clase `sort.furnace.option.NOyFcUaIeCgFiIcLzDl`, declarada como `Application` en el manifiesto. El método `attachBaseContext(Context)` obtiene primero el directorio privado donde preparará la segunda etapa:
 
 ```java
