@@ -2,7 +2,7 @@
 
 ## Project Structure & Module Organization
 
-`01-traffic/attacks/pcaps/new/` holds the final attack captures; `old/` preserves earlier versions. Benign captures are external, with provenance in `01-traffic/clear/`. `02-analysis/` contains logs, alert CSVs, inventory, validation records, and historical run metadata. Detector configurations and rules live in `03-snort/` and `04-suricata/`. Python execution and analysis code is in `05-scripts/mobile/`, with `test_*.py` tests beside it; `05-scripts/config/` defines ruleset combinations and example settings. `06-docs/` contains the thesis and review records, `07-mitre/` the ATT&CK reference data, and the Mobile workbook sits at the repository root.
+`01-traffic/attacks/pcaps/new/` holds the final attack captures; `old/` preserves earlier versions. Benign captures are external, with provenance in `01-traffic/clear/`. `02-analysis/` contains logs, alert CSVs, inventory, validation records, and historical run metadata. Detector configurations and rules live in `03-snort/` and `04-suricata/`. Python execution and analysis code is in `05-scripts/mobile/`, with `test_*.py` tests beside it; `05-scripts/config/` defines ruleset combinations and example settings. `06-docs/` contains the thesis and review records, `07-mitre/` the ATT&CK reference data, and the Mobile workbook sits at the repository root. `08-web/` contains the local read-only viewer, importer, catalog, calculations, and tests; its SQLite file is generated and ignored.
 
 ## Build, Test, and Development Commands
 
@@ -14,9 +14,11 @@ python3 05-scripts/mobile/matriz_wsl.py --config 05-scripts/config/ejecucion_wsl
 python3 05-scripts/mobile/test_matriz_wsl.py
 python3 05-scripts/mobile/test_volcar_resultados_excel_integrado.py
 git lfs pull
+PYTHONPATH=08-web python3 -m unittest discover -s 08-web/tests -v
 ```
 
 `validar` checks detector configuration and rule loading without replaying traffic. Run a full matrix only against a new results directory after reviewing the inventory and rule versions. See `05-scripts/README.md` for postprocessing and workbook reconstruction.
+See `08-web/README.md` for importing a run and starting the viewer in WSL. Missing results must appear as pending.
 
 ## Coding Style & Naming Conventions
 

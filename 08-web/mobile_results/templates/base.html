@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>{% block title %}Resultados Mobile{% endblock %} · Estudio IDS/IPS</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='app.css') }}">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <div class="shell">
+    <aside class="sidebar" aria-label="Navegación principal">
+      <a class="brand" href="{{ page_url('overview') }}">Resultados <span>Mobile</span></a>
+      <p class="sidebar-note">Estudio IDS/IPS</p>
+      <nav>
+        {% set menu = [('overview','Resumen'), ('attacks','Ataques'), ('legitimate','Tráfico legítimo'), ('rulesets','Rulesets'), ('performance','Rendimiento'), ('pruning','Poda'), ('evidence','Evidencia'), ('metric_dictionary','Métricas')] %}
+        {% for endpoint, label in menu %}
+          <a href="{{ page_url(endpoint) }}" {% if request.endpoint == endpoint or (request.endpoint == 'capture_detail' and endpoint == 'attacks') %}aria-current="page"{% endif %}>{{ label }}</a>
+        {% endfor %}
+      </nav>
+      <p class="sidebar-foot">Consulta local · Solo lectura</p>
+    </aside>
+    <div class="main-wrap">
+      <header class="topbar">
+        <div>
+          <div class="topbar-title">{% block heading %}Resultados Mobile{% endblock %}</div>
+          {% if run %}<div class="topbar-subtitle">{{ run.label }} · {{ run.imported_at[:10] }}</div>{% endif %}
+        </div>
+        {% if runs %}
+        <form action="{{ url_for('overview') }}" method="get" class="run-form">
+          <label for="run-select">Ejecución</label>
+          <select id="run-select" name="run" onchange="this.form.submit()">
+            {% for item in runs %}<option value="{{ item.id }}" {% if run.id == item.id %}selected{% endif %}>{{ item.label }}</option>{% endfor %}
+          </select>
+          <button type="submit" class="screen-reader-only">Cambiar ejecución</button>
+        </form>
+        {% endif %}
+      </header>
+      <main id="contenido" class="content">
+        {% if run %}
+        <div class="run-status">
+          <span class="status {% if run.status == 'report_validated' %}status-ready{% else %}status-pending{% endif %}">
+            {{ 'Informe validado' if run.status == 'report_validated' else 'Solo catálogo · resultados pendientes' }}
+          </span>
+          <span>{{ run.attack_count }} capturas de ataque · {{ run.benign_count }} capturas legítimas</span>
+          {% if selection and selection.motor == 'suricata' %}<span>Suricata · exploratorio</span>{% endif %}
+        </div>
+        <form action="{{ request.path }}" method="get" class="filter-bar" aria-label="Filtros de resultados">
+          <input type="hidden" name="run" value="{{ run.id }}">
+          <label>Motor
+            <select name="motor" {% if not motors %}disabled{% endif %}>
+              {% if not motors %}<option value="">Sin resultados</option>{% endif %}
+              {% for motor in motors %}<option value="{{ motor }}" {% if selection.motor == motor %}selected{% endif %}>{{ motor|capitalize }}</option>{% endfor %}
+            </select>
+          </label>
+          <label>Combinación de reglas
+            <select name="rs">
+              {% for ruleset in rulesets %}<option value="{{ ruleset.code }}" {% if selection.rs == ruleset.code %}selected{% endif %}>{{ ruleset.code }}</option>{% endfor %}
+            </select>
+          </label>
+          <label>Prioridad máxima
+            <select name="priority">
+              {% for level in range(1,5) %}<option value="{{ level }}" {% if selection.priority == level %}selected{% endif %}>≤ {{ level }}</option>{% endfor %}
+            </select>
+          </label>
+          <button type="submit">Aplicar filtros</button>
+        </form>
+        {% endif %}
+        {% block body %}{% endblock %}
+      </main>
+    </div>
+  </div>
+</body>
+</html>

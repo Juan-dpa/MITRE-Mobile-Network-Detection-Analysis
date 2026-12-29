@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% block title %}{{ detail.capture.pcap_name }}{% endblock %}
+{% block heading %}Detalle de captura{% endblock %}
+{% block body %}
+  {% set capture = detail.capture %}
+  <a class="back" href="{{ page_url('attacks') }}">Volver a ataques</a>
+  <h1>{{ capture.pcap_name }}</h1>
+  <p class="intro">{{ capture.editorial.attack_name or 'Captura de ataque' }}</p>
+  <div class="two-columns">
+    <section class="panel"><h2>Ficha del ataque</h2><dl class="detail-grid">
+      <dt>Técnica principal</dt><dd>{% for t in capture.techniques if t.role == 'principal' %}{{ t.technique_id }}{% endfor %}</dd>
+      <dt>Técnicas colaterales</dt><dd>{% for t in capture.techniques if t.role == 'colateral' %}{{ t.technique_id }}{% else %}Ninguna{% endfor %}</dd>
+      <dt>Nivel</dt><dd>{{ capture.editorial.attack_level or 'Pendiente' }}</dd>
+      <dt>Justificación</dt><dd>{{ capture.editorial.attack_level_justification or 'Pendiente' }}</dd>
+      <dt>Validación del PCAP</dt><dd>{{ capture.editorial.pcap_validation or 'Pendiente' }}</dd>
+      <dt>Apto para IDS</dt><dd>{{ capture.editorial.ids_suitable or 'Pendiente' }}</dd>
+      <dt>Apto para FG/PA</dt><dd>{{ capture.editorial.firewall_suitable or 'Pendiente' }}</dd>
+      <dt>Flujos de ataque</dt><dd>{{ capture.editorial.attack_flow_count|count }}</dd>
+      <dt>Mensajes con ataque</dt><dd>{{ capture.editorial.attack_message_count|count }}</dd>
+      <dt>Instancias principales</dt><dd>{{ capture.editorial.principal_instance_count|count }}</dd>
+      <dt>Instancias colaterales</dt><dd>{{ capture.editorial.collateral_instance_count|count }}</dd>
+    </dl></section>
+    <div class="stack"><section class="panel"><h2>Resultado del replay</h2>
+      {% if detail.result %}<dl class="detail-grid"><dt>Alertas brutas</dt><dd>{{ detail.result.alerts|count }}</dd><dt>Flujos alertados</dt><dd>{{ detail.result.alerted_flows|count }}</dd><dt>Firmas distintas</dt><dd>{{ detail.result.unique_signatures|count }}</dd></dl><p class="note">Este resultado no atribuye automáticamente las alertas a la técnica.</p>{% else %}<p class="muted">Pendiente de una corrida auditada.</p>{% endif %}
+      </section><section class="panel"><h2>Procedencia</h2><dl class="detail-grid"><dt>Ruta</dt><dd class="code">{{ capture.path }}</dd><dt>SHA-256 del PCAP</dt><dd class="code">{{ capture.sha256 or 'No disponible' }}</dd><dt>Tamaño</dt><dd>{{ capture.bytes|count }} bytes</dd>{% if detail.replay %}<dt>Log</dt><dd class="code">{{ detail.replay.log_path }}</dd><dt>SHA-256 del log</dt><dd class="code">{{ detail.replay.log_sha256 }}</dd>{% endif %}</dl></section></div>
+  </div>
+  {% if detail.result and detail.result.sid_counts %}<section class="section"><h2>Firmas observadas</h2><div class="table-scroll"><table><thead><tr><th>GID:SID</th><th class="numeric">Alertas</th></tr></thead><tbody>{% for sid,count in detail.result.sid_counts %}<tr><td class="code">{{ sid }}</td><td class="numeric">{{ count }}</td></tr>{% endfor %}</tbody></table></div></section>{% endif %}
+{% endblock %}

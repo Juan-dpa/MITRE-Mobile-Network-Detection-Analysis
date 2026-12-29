@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block title %}Rulesets{% endblock %}
+{% block heading %}Combinaciones de reglas{% endblock %}
+{% block body %}
+  <h1>Rulesets de la matriz</h1>
+  <p class="intro">RS1–RS9 representan combinaciones del pipeline. Las versiones y fechas editoriales se conservaron del libro como contexto histórico; la evidencia de una corrida está en sus archivos y hashes.</p>
+  {% if rulesets %}
+  <div class="table-scroll"><table><thead><tr><th>RS</th><th>Componentes configurados</th><th>Notas editoriales</th></tr></thead><tbody>
+  {% for item in rulesets %}<tr><th scope="row">{{ item.code }}</th><td>{% for member in item.members %}<span class="tag">{{ member }}</span>{% endfor %}</td><td>{% for component in item.editorial %}<div>{{ component.name }}{% if component.engine %} · {{ component.engine }}{% endif %}{% if component.version_historical %} · {{ component.version_historical }}{% endif %}</div>{% else %}<span class="cell-muted">Sin notas editoriales</span>{% endfor %}</td></tr>{% endfor %}
+  </tbody></table></div>
+  {% else %}<div class="empty">Importa el catálogo para consultar las combinaciones.</div>{% endif %}
+{% endblock %}

@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% block title %}Ataques{% endblock %}
+{% block heading %}Capturas de ataque{% endblock %}
+{% block body %}
+  <h1>Capturas y técnicas</h1>
+  <p class="intro">Cada PCAP aparece una sola vez. Las técnicas colaterales se muestran en la misma ficha que la principal.</p>
+  {% if run %}
+  <form class="search-form" method="get" action="{{ url_for('attacks') }}">
+    <input type="hidden" name="run" value="{{ run.id }}"><input type="hidden" name="rs" value="{{ selection.rs }}"><input type="hidden" name="priority" value="{{ selection.priority }}">{% if selection.motor %}<input type="hidden" name="motor" value="{{ selection.motor }}">{% endif %}
+    <label>Buscar PCAP o ataque<input type="text" name="q" value="{{ term }}"></label>
+    <label>Técnica<select name="technique"><option value="">Todas</option>{% for item in techniques %}<option value="{{ item.technique_id }}" {% if item.technique_id == technique %}selected{% endif %}>{{ item.technique_id }}</option>{% endfor %}</select></label>
+    <button type="submit">Filtrar capturas</button>
+  </form>
+  {% if captures %}<div class="table-scroll"><table class="attacks-table"><thead><tr><th>PCAP</th><th>Ataque</th><th>Técnica principal</th><th>Colaterales</th><th>Nivel</th><th class="numeric">Alertas brutas</th></tr></thead><tbody>
+    {% for item in captures %}<tr><th scope="row"><a href="{{ page_url('capture_detail', pcap_id=item.pcap_id) }}">{{ item.pcap_name }}</a></th><td>{{ item.editorial.attack_name or 'Sin nombre editorial' }}</td><td>{% for t in item.techniques if t.role == 'principal' %}<span class="tag">{{ t.technique_id }}</span>{% endfor %}</td><td>{% for t in item.techniques if t.role == 'colateral' %}<span class="tag">{{ t.technique_id }}</span>{% else %}<span class="cell-muted">Ninguna</span>{% endfor %}</td><td>{{ item.editorial.attack_level or '—' }}</td><td class="numeric">{{ results[item.pcap_id].alerts|count if item.pcap_id in results else 'Pendiente' }}</td></tr>{% endfor %}
+  </tbody></table></div>{% else %}<div class="empty">Ninguna captura coincide con los filtros.</div>{% endif %}
+  <p class="note">Una alerta bruta puede corresponder a tráfico de fondo. La ficha de cada PCAP muestra la evidencia disponible.</p>
+  {% else %}<div class="empty">Importa el catálogo para consultar las capturas.</div>{% endif %}
+{% endblock %}

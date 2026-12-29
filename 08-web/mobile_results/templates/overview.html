@@ -1,0 +1,52 @@
+{% extends 'base.html' %}
+{% from '_metric.html' import metric %}
+{% block title %}Resumen{% endblock %}
+{% block heading %}Resumen de la ejecución{% endblock %}
+{% block body %}
+  {% if not run %}
+    <h1>Todavía no hay ejecuciones importadas</h1>
+    <p class="intro">Importa el catálogo o un informe auditado con el comando documentado en <span class="code">08-web/README.md</span>.</p>
+  {% else %}
+    <h1>Resultados del estudio</h1>
+    <p class="intro">Las cifras corresponden a una sola ejecución, motor, combinación RS y prioridad. Las alertas en PCAP de ataque son brutas; su presencia no atribuye por sí sola una técnica.</p>
+    <div class="metrics" aria-label="Cifras principales">
+      {{ metric('PCAP con alerta', snapshot.detected_pcaps, definitions.detected_pcaps) }}
+      {{ metric('Detección por PCAP', snapshot.pcap_detection, definitions.pcap_detection, 'percent') }}
+      {{ metric('Falsos positivos', snapshot.fpr, definitions.fpr, 'percent') }}
+      {{ metric('Media geométrica', snapshot.gm, definitions.gm, 'percent') }}
+    </div>
+    {% if run.status != 'report_validated' %}
+      <div class="empty" role="status"><strong>Resultados pendientes</strong>El inventario y los textos editoriales están disponibles. Importa una corrida nueva y auditada para mostrar alertas y tasas.</div>
+    {% endif %}
+    <div class="two-columns section">
+      <section class="panel" aria-labelledby="det-rs"><h2 id="det-rs">Detección por combinación</h2>
+        {% if snapshot.attack_complete %}
+          <div class="bar-list" role="img" aria-label="Detección por PCAP según combinación RS">
+            {% for row in matrix %}{% if row.pcap_detection is not none %}<div class="bar-row"><span class="bar-label">{{ row.code }}</span><div class="bar-track"><span class="bar-fill" style="width:{{ row.pcap_detection * 100 }}%"></span></div><span class="bar-value">{{ row.pcap_detection|percent }}</span></div>{% endif %}{% endfor %}
+          </div>
+          <p class="note">Porcentaje de PCAP con al menos una alerta bruta. La tabla inferior contiene los valores exactos.</p>
+        {% else %}<p class="muted">La gráfica aparecerá cuando la corrida tenga resultados completos.</p>{% endif %}
+      </section>
+      <section class="panel" aria-labelledby="leg-res"><h2 id="leg-res">Tasa de falsos positivos</h2>
+        {% if snapshot.benign %}
+          <div class="bar-list" role="img" aria-label="FPR por combinación RS; barras escaladas al máximo observado">
+            {% for row in matrix %}{% if row.fpr is not none %}<div class="bar-row"><span class="bar-label">{{ row.code }}</span><div class="bar-track"><span class="bar-fill bar-fill-fp" style="width:{{ (row.fpr / max_fpr * 100) if max_fpr else 0 }}%"></span></div><span class="bar-value">{{ row.fpr|percent }}</span></div>{% endif %}{% endfor %}
+          </div>
+          <p class="note">Barras relativas al FPR mayor ({{ max_fpr|percent }}). Los porcentajes exactos se muestran a la derecha y en la tabla.</p>
+        {% else %}<p class="muted">La gráfica aparecerá cuando la corrida tenga resultados completos.</p>{% endif %}
+        <p class="small muted">{{ run.benign_count|count }} PCAP benignos · {{ run.benign_flow_total|count }} flujos en una sola población.</p>
+        <a href="{{ page_url('legitimate') }}">Examinar el tráfico legítimo</a>
+      </section>
+    </div>
+    <section class="section" aria-labelledby="rs-title"><div class="section-head"><h2 id="rs-title">Comparación de RS</h2><a href="{{ page_url('performance') }}">Ver rendimiento</a></div>
+      <div class="table-scroll"><table><thead><tr><th>Combinación</th><th class="numeric">PCAP con alerta</th><th class="numeric">Detección</th><th class="numeric">Flujos benignos alertados</th><th class="numeric">FPR</th><th class="numeric">GM</th></tr></thead><tbody>
+      {% for row in matrix %}<tr><th scope="row">{{ row.code }}</th><td class="numeric">{{ row.detected_pcaps|count }}</td><td class="numeric">{{ row.pcap_detection|percent }}</td><td class="numeric">{{ row.benign_alerted_flows|count }}</td><td class="numeric">{{ row.fpr|percent }}</td><td class="numeric">{{ row.gm|percent }}</td></tr>{% endfor %}
+      </tbody></table></div>
+    </section>
+    <section class="section" aria-labelledby="tech-title"><div class="section-head"><h2 id="tech-title">Técnicas presentes en el inventario</h2><a href="{{ page_url('attacks') }}">Ver capturas</a></div>
+      <div class="table-scroll"><table><thead><tr><th>Técnica</th><th class="numeric">PCAP asociados</th><th class="numeric">Principal</th><th class="numeric">Colateral</th></tr></thead><tbody>
+      {% for item in techniques %}<tr><th scope="row"><a href="{{ page_url('attacks', technique=item.technique_id) }}">{{ item.technique_id }}</a></th><td class="numeric">{{ item.captures }}</td><td class="numeric">{{ item.principal }}</td><td class="numeric">{{ item.collateral }}</td></tr>{% endfor %}
+      </tbody></table></div><p class="note">Esta tabla cuenta asociaciones del inventario. No atribuye alertas a técnicas.</p>
+    </section>
+  {% endif %}
+{% endblock %}

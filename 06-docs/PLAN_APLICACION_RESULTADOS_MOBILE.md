@@ -4,7 +4,7 @@
 
 Construir, en la rama `codex/migracion-excel-web`, una base de datos reproducible y una web **de consulta** para explorar capturas, técnicas, reglas, alertas, tráfico legítimo y métricas. El servidor se ejecutará en WSL y se abrirá desde el navegador de Windows. Las correcciones de datos se harán en archivos versionados y scripts, no mediante formularios web. La aplicación aceptará varias ejecuciones con el formato vigente del pipeline; rechazará formatos antiguos incompatibles sin interpretarlos por aproximación.
 
-El libro actual queda como referencia durante el desarrollo. Su futuro se decidirá cuando la web esté validada. Esta fase es solo de diseño: no se ha creado código de aplicación ni una base de datos.
+El libro actual queda como referencia durante el desarrollo. Su futuro se decidirá cuando la web esté validada. La implementación vive en `08-web/` de la rama `codex/migracion-excel-web`: ya existe un catálogo editorial versionado, importador SQLite, cálculos, servidor Flask y pruebas. Los resultados nuevos siguen pendientes de una corrida del pipeline sobre los PCAP finales.
 
 ## Inventario que hay que trasladar
 
@@ -53,7 +53,7 @@ La barra superior tendrá un selector de corrida y su estado; **solo se verá un
 
 El **Resumen** tendrá primero el estado y la procedencia de la corrida, luego pocas cifras clave, dos gráficas de detección y FPR y una tabla RS1–RS9. **Ataques y técnicas** mostrará una fila por PCAP con técnica principal y colaterales; al abrir una captura se verán su hash, flujos marcados y alertas. **Tráfico legítimo** mostrará el agregado de la población, con desglose por captura solo para investigar un resultado. El mismo patrón de filtros, estados y explicación de métricas se repetirá en todas las vistas. Se usará una interfaz clara de lectura densa, con azul moderado para navegación y color de estado reservado para `Pendiente`, `REVISAR` y validación; las gráficas, no los adornos, serán el foco visual.
 
-## Orden de trabajo cuando se apruebe implementar
+## Orden de implementación y revisión
 
 1. Catalogar patrones de las 16 000 fórmulas, sus entradas y las excepciones retiradas; extraer los campos editoriales vigentes del Excel a archivos versionados y fijar un contrato de CSV/logs con casos de referencia.
 2. Crear esquema SQLite e importador reproducible, con hashes, estados, detección de duplicados y rechazo de formatos incompatibles.
@@ -63,4 +63,4 @@ El **Resumen** tendrá primero el estado y la procedencia de la corrida, luego p
 
 Durante la implementación se repartirán revisiones acotadas entre subagentes: auditoría de fórmulas, contrato de datos y revisión visual/accesibilidad. Cada aportación se integrará tras revisar sus fuentes y pruebas; no habrá cambios simultáneos sobre el mismo archivo del Excel o sobre la base de datos.
 
-**Criterio de aceptación:** desde una corrida compatible se puede reconstruir todo resultado vigente sin abrir el Excel; cada cifra permite ver qué mide y de qué evidencia procede; repetir una importación no cambia resultados ni mezcla corridas. No se hará push ni se retirará el libro durante esta fase de planificación.
+**Criterio de aceptación:** desde una corrida compatible se puede reconstruir todo resultado vigente sin abrir el Excel; cada cifra permite ver qué mide y de qué evidencia procede; repetir una importación no cambia resultados ni mezcla corridas. Hasta validar una corrida nueva, la web muestra el catálogo y estados pendientes. No se hará push ni se retirará el libro en esta rama sin decidirlo con el usuario.

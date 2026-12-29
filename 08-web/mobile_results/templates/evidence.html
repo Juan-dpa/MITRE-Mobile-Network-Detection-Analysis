@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block title %}Evidencia{% endblock %}
+{% block heading %}Procedencia y evidencia{% endblock %}
+{% block body %}
+  <h1>Fuentes de la ejecución</h1>
+  <p class="intro">La base guarda referencias y hashes. Los PCAP, logs y CSV originales permanecen en sus ubicaciones de origen.</p>
+  {% if run %}
+    <section class="panel"><h2>Identificación</h2><dl class="detail-grid"><dt>Corrida</dt><dd class="code">{{ run.id }}</dd><dt>Estado</dt><dd>{{ 'Informe validado' if run.status == 'report_validated' else 'Solo catálogo' }}</dd><dt>Huella de entradas</dt><dd class="code">{{ run.source_fingerprint }}</dd><dt>Raíz de resultados</dt><dd class="code">{{ run.results_root or 'Pendiente' }}</dd></dl></section>
+    <section class="section"><h2>Archivos de entrada</h2><div class="table-scroll"><table><thead><tr><th>Tipo</th><th>Ruta</th><th>SHA-256</th></tr></thead><tbody>{% for item in sources %}<tr><th scope="row">{{ item.kind }}</th><td class="code">{{ item.path }}</td><td class="code">{{ item.sha256 }}</td></tr>{% endfor %}</tbody></table></div></section>
+    <section class="section"><h2>Replays de la selección</h2>{% if replays %}<p>{{ replays|length }} replays con log referenciado para {{ selection.motor }} y {{ selection.rs }}.</p><div class="table-scroll"><table><thead><tr><th>PCAP</th><th>Estado</th><th>Log</th><th>SHA-256</th></tr></thead><tbody>{% for item in replays %}<tr><td class="code">{{ item.pcap_id }}</td><td>{{ item.status }}</td><td class="code">{{ item.log_path }}</td><td class="code">{{ item.log_sha256 }}</td></tr>{% endfor %}</tbody></table></div>{% else %}<div class="empty">Todavía no hay logs de una corrida válida para esta selección.</div>{% endif %}</section>
+  {% else %}<div class="empty">Importa una ejecución para consultar su procedencia.</div>{% endif %}
+{% endblock %}

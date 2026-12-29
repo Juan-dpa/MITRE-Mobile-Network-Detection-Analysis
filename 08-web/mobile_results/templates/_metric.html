@@ -1,0 +1,12 @@
+{% macro metric(label, value, definition, kind='count') -%}
+<div class="metric">
+  <div class="metric-label">{{ label }} <span class="acronym">{{ definition.acronym }}</span></div>
+  <div class="metric-value">{{ value|percent if kind == 'percent' else value|ratio if kind == 'ratio' else value|count }}</div>
+  <details class="metric-help">
+    <summary>¿Qué mide?</summary>
+    <p>{{ definition.description }}</p>
+    <dl><dt>Numerador</dt><dd>{{ definition.numerator }}</dd><dt>Denominador</dt><dd>{{ definition.denominator }}</dd><dt>Unidad</dt><dd>{{ definition.unit }}</dd></dl>
+    {% if definition.caveat %}<p class="caveat">{{ definition.caveat }}</p>{% endif %}
+  </details>
+</div>
+{%- endmacro %}

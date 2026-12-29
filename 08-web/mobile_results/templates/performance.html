@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% from '_metric.html' import metric %}
+{% block title %}Rendimiento{% endblock %}
+{% block heading %}Rendimiento del detector{% endblock %}
+{% block body %}
+  <h1>Detección y falsos positivos</h1>
+  <p class="intro">Comparación de RS dentro del mismo motor y prioridad. La detección es por PCAP con alerta bruta y el FPR usa flujos de toda la población benigna.</p>
+  {% if run %}
+    <div class="metrics">
+      {{ metric('Detección por PCAP', snapshot.pcap_detection, definitions.pcap_detection, 'percent') }}
+      {{ metric('FPR', snapshot.fpr, definitions.fpr, 'percent') }}
+      {{ metric('Especificidad', snapshot.tnr, definitions.tnr, 'percent') }}
+      {{ metric('Media geométrica', snapshot.gm, definitions.gm, 'percent') }}
+    </div>
+    <section class="section"><h2>Valores por combinación</h2><div class="table-scroll"><table><thead><tr><th>RS</th><th class="numeric">PCAP con alerta</th><th class="numeric">PCAP evaluados</th><th class="numeric">Detección</th><th class="numeric">Flujos FP</th><th class="numeric">Flujos benignos</th><th class="numeric">FPR</th><th class="numeric">GM</th></tr></thead><tbody>
+    {% for row in matrix %}<tr><th scope="row">{{ row.code }}</th><td class="numeric">{{ row.detected_pcaps|count }}</td><td class="numeric">{{ row.evaluated_pcaps|count }}</td><td class="numeric">{{ row.pcap_detection|percent }}</td><td class="numeric">{{ row.benign_alerted_flows|count }}</td><td class="numeric">{{ row.benign_total_flows|count }}</td><td class="numeric">{{ row.fpr|percent }}</td><td class="numeric">{{ row.gm|percent }}</td></tr>{% endfor %}
+    </tbody></table></div></section>
+    <section class="section panel"><h2>Relación de alertas correladas</h2><div class="metrics metrics-single">{{ metric('Relación de alertas correladas', snapshot.fttar, definitions.fttar, 'ratio') }}</div></section>
+  {% else %}<div class="empty">Importa una ejecución para ver el rendimiento.</div>{% endif %}
+{% endblock %}

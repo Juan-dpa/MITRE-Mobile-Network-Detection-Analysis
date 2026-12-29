@@ -1,0 +1,7 @@
+{% extends 'base.html' %}
+{% block title %}Métricas{% endblock %}
+{% block heading %}Diccionario de métricas{% endblock %}
+{% block body %}
+  <h1>Qué mide cada cifra</h1><p class="intro">Las fórmulas vigentes se calculan en código sobre recuentos auditados. Un valor ausente o un denominador cero no se sustituye por cero.</p>
+  <div class="definition-list">{% for key, definition in definitions.items() %}<section class="definition"><h2>{{ definition.name }} · {{ definition.acronym }}</h2><p>{{ definition.description }}</p><dl><dt>Numerador</dt><dd>{{ definition.numerator }}</dd><dt>Denominador</dt><dd>{{ definition.denominator }}</dd><dt>Unidad</dt><dd>{{ definition.unit }}</dd>{% if definition.caveat %}<dt>Interpretación</dt><dd>{{ definition.caveat }}</dd>{% endif %}</dl></section>{% endfor %}</div>
+{% endblock %}

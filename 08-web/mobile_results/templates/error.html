@@ -1,0 +1,4 @@
+{% extends 'base.html' %}
+{% block title %}Error {{ status }}{% endblock %}
+{% block heading %}No se puede abrir esta vista{% endblock %}
+{% block body %}<h1>Error {{ status }}</h1><p>{{ message }}</p><a href="{{ url_for('overview') }}">Volver al resumen</a>{% endblock %}

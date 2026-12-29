@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% from '_metric.html' import metric %}
+{% block title %}Tráfico legítimo{% endblock %}
+{% block heading %}Tráfico legítimo{% endblock %}
+{% block body %}
+  <h1>Una población benigna</h1>
+  <p class="intro">Las capturas fragmentadas se agregan antes de calcular la tasa de falsos positivos. Cada flujo se cuenta una vez en el conjunto de la ejecución.</p>
+  {% if run %}
+    <div class="metrics" aria-label="Métricas de tráfico legítimo">
+      {{ metric('Capturas del conjunto', run.benign_count, definitions.benign_pcaps) }}
+      {{ metric('Flujos evaluados', run.benign_flow_total, definitions.benign_flows) }}
+      {{ metric('Flujos alertados', snapshot.benign.alerted_flows if snapshot.benign else none, definitions.benign_alerted_flows) }}
+      {{ metric('Tasa de falsos positivos', snapshot.fpr, definitions.fpr, 'percent') }}
+    </div>
+    {% if snapshot.benign %}<section class="panel"><h2>Alertas observadas</h2><dl class="detail-grid"><dt>Eventos de alerta</dt><dd>{{ snapshot.benign.alerts|count }}</dd><dt>Firmas distintas</dt><dd>{{ snapshot.benign.unique_signatures|count }}</dd><dt>Alertas distintas por firma y flujo</dt><dd>{{ snapshot.benign.distinct_alerts_per_flow|count }}</dd><dt>Flujos sin alerta</dt><dd>{{ (snapshot.benign.total_flows - snapshot.benign.alerted_flows)|count }}</dd></dl></section>
+    {% else %}<div class="empty"><strong>Resultados pendientes</strong>El denominador está documentado. Falta importar el resultado auditado del motor para obtener los falsos positivos.</div>{% endif %}
+    <section class="section"><h2>Archivos del conjunto</h2><p class="intro">La lista sirve para localizar archivos; no crea una tasa independiente por PCAP.</p>
+      <details class="file-disclosure"><summary>Ver los {{ captures|length|count }} PCAP del conjunto</summary><div class="table-scroll"><table><thead><tr><th>PCAP</th><th>Categoría</th><th class="numeric">Tamaño</th><th>Ruta</th></tr></thead><tbody>
+      {% for item in captures %}<tr><th scope="row">{{ item.pcap_name }}</th><td>{{ item.category }}</td><td class="numeric">{{ item.bytes|count }} B</td><td class="code">{{ item.path }}</td></tr>{% endfor %}
+      </tbody></table></div></details>
+    </section>
+  {% else %}<div class="empty">Importa el catálogo para ver el conjunto legítimo.</div>{% endif %}
+{% endblock %}
